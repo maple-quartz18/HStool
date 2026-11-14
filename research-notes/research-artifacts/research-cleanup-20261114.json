@@ -1,0 +1,4434 @@
+{
+  "authorized_scope": "The118 research-generated build entries inventoried and approved by user; no source/docs/save/game/iOS deletion",
+  "started_unix": 1794639093.611456,
+  "allocated_bytes_before": 24136769536,
+  "targets": [
+    {
+      "path": "build/cd-accelerate-compare",
+      "allocated_bytes_before": 253952,
+      "inode": 1181600,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-active-shader-20261113",
+      "allocated_bytes_before": 3272704,
+      "inode": 1626043,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-air-99749",
+      "allocated_bytes_before": 8347648,
+      "inode": 1175303,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-air-batch-fast-20261110",
+      "allocated_bytes_before": 26406912,
+      "inode": 1177885,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-air-rebuild",
+      "allocated_bytes_before": 319488,
+      "inode": 1177620,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-all-air-20261110",
+      "allocated_bytes_before": 1853509632,
+      "inode": 1213038,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-all-air-20261110-extract.log",
+      "allocated_bytes_before": 4096,
+      "inode": 1213033,
+      "mode": 33188,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-all-air-pilot-20261110",
+      "allocated_bytes_before": 10092544,
+      "inode": 1327777,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-all-air-pilot-20261110.log",
+      "allocated_bytes_before": 4096,
+      "inode": 1327776,
+      "mode": 33188,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-all-air-pilot-pack-20261110",
+      "allocated_bytes_before": 438272,
+      "inode": 1342822,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-all-air-pilot-v2-20261110",
+      "allocated_bytes_before": 10760192,
+      "inode": 1328512,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-all-air-pilot-v2-20261110.log",
+      "allocated_bytes_before": 4096,
+      "inode": 1328511,
+      "mode": 33188,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-all-air-rebuild-20261110",
+      "allocated_bytes_before": 14656798720,
+      "inode": 1329259,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-all-air-rebuild-20261110.log",
+      "allocated_bytes_before": 507904,
+      "inode": 1329258,
+      "mode": 33188,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-all-air-tools-20261110",
+      "allocated_bytes_before": 626688,
+      "inode": 1328507,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-alpha-only-validation-20261113",
+      "allocated_bytes_before": 729088,
+      "inode": 1626215,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-ane-20261110-020757-ane.xml",
+      "allocated_bytes_before": 253952,
+      "inode": 1176243,
+      "mode": 33188,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-ane-20261110-020757-coreml.xml",
+      "allocated_bytes_before": 4096,
+      "inode": 1176242,
+      "mode": 33188,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-ane-hang-system.log",
+      "allocated_bytes_before": 122880,
+      "inode": 1176293,
+      "mode": 33188,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-ane-only-20261110-024831-ane.xml",
+      "allocated_bytes_before": 4096,
+      "inode": 1177415,
+      "mode": 33188,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-ane-only-metalfx-off-20261110-024242-ane.xml",
+      "allocated_bytes_before": 4096,
+      "inode": 1177172,
+      "mode": 33188,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-ane-temporal-only-20261110-025125-ane.xml",
+      "allocated_bytes_before": 69632,
+      "inode": 1177537,
+      "mode": 33188,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-async-callbacks-20261112",
+      "allocated_bytes_before": 991232,
+      "inode": 1616461,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-async-contracts-20261114",
+      "allocated_bytes_before": 126976,
+      "inode": 1730982,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-async-game-adapter-20261114",
+      "allocated_bytes_before": 507904,
+      "inode": 1731004,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-async-host-20261114-results.json",
+      "allocated_bytes_before": 4096,
+      "inode": 1721009,
+      "mode": 33188,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-async-proxy-20261114",
+      "allocated_bytes_before": 200704,
+      "inode": 1731059,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-async-proxy-launch-20261114",
+      "allocated_bytes_before": 20480,
+      "inode": 1731614,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-auto-flicker-20261111.gputrace",
+      "allocated_bytes_before": 3096322048,
+      "inode": 1606631,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-auto-flicker-inventory-20261111.txt",
+      "allocated_bytes_before": 3211264,
+      "inode": 1609077,
+      "mode": 33188,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-auto-present-0.png",
+      "allocated_bytes_before": 2940928,
+      "inode": 1609131,
+      "mode": 33188,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-auto-present-1.png",
+      "allocated_bytes_before": 2949120,
+      "inode": 1609133,
+      "mode": 33188,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-auto-present-comparison-20261111.json",
+      "allocated_bytes_before": 4096,
+      "inode": 1609154,
+      "mode": 33188,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-compute1024-rebuild-20261110.log",
+      "allocated_bytes_before": 45056,
+      "inode": 1186131,
+      "mode": 33188,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-empty-menu-1080p-20261113-capture.log",
+      "allocated_bytes_before": 4096,
+      "inode": 1621515,
+      "mode": 33188,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-empty-menu-1080p-20261113.gputrace",
+      "allocated_bytes_before": 2269573120,
+      "inode": 1617644,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-empty-menu-4k-20261113-capture.log",
+      "allocated_bytes_before": 4096,
+      "inode": 1625555,
+      "mode": 33188,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-exit-writers-20261113",
+      "allocated_bytes_before": 8257536,
+      "inode": 1617217,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-experiment",
+      "allocated_bytes_before": 926810112,
+      "inode": 1144362,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-exposure-independent-20261111",
+      "allocated_bytes_before": 368640,
+      "inode": 1606238,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-fastmath-all-stages-20261110",
+      "allocated_bytes_before": 435085312,
+      "inode": 1553644,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-fastmath-all-stages-package.log",
+      "allocated_bytes_before": 4096,
+      "inode": 1553643,
+      "mode": 33188,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-fastmath-audit-20261110",
+      "allocated_bytes_before": 9064448,
+      "inode": 1575661,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-fastmath-audit-20261110.log",
+      "allocated_bytes_before": 4096,
+      "inode": 1575656,
+      "mode": 33188,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-fastmath-audit-verified-20261110",
+      "allocated_bytes_before": 9064448,
+      "inode": 1575951,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-fastmath-audit-verified-20261110.log",
+      "allocated_bytes_before": 4096,
+      "inode": 1575950,
+      "mode": 33188,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-fastmath-count-fix-default-20261110",
+      "allocated_bytes_before": 2048000,
+      "inode": 1576222,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-fastmath-count-fix-default-20261110.log",
+      "allocated_bytes_before": 4096,
+      "inode": 1576221,
+      "mode": 33188,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-fastmath-fp16-bloom-20261111",
+      "allocated_bytes_before": 1458176,
+      "inode": 1595440,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-fastmath-runtime-smoke",
+      "allocated_bytes_before": 147456,
+      "inode": 1179286,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-file-fastmath-20261110",
+      "allocated_bytes_before": 475136,
+      "inode": 1575548,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-fp16-bounded-srgb-20261111",
+      "allocated_bytes_before": 536576,
+      "inode": 1611427,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-fp16-color-candidates-20261111",
+      "allocated_bytes_before": 704512,
+      "inode": 1594594,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-fp16-color-candidates-v2-20261111",
+      "allocated_bytes_before": 704512,
+      "inode": 1594676,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-fp16-fma-20261111",
+      "allocated_bytes_before": 163840,
+      "inode": 1583569,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-fp16-mips-20261111",
+      "allocated_bytes_before": 163840,
+      "inode": 1583668,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-fp16-mips-selective-20261111",
+      "allocated_bytes_before": 49152,
+      "inode": 1583699,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-fp16-mips-v2-hardened-20261111",
+      "allocated_bytes_before": 69632,
+      "inode": 1583748,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-fps-limit-20261112",
+      "allocated_bytes_before": 376832,
+      "inode": 1615271,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-hstool-205-compatibility-20261114.json",
+      "allocated_bytes_before": 12288,
+      "inode": 1734213,
+      "mode": 33188,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-hstool-205-compatibility-final-20261114.json",
+      "allocated_bytes_before": 12288,
+      "inode": 1734743,
+      "mode": 33188,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-hstool-205-shaders-20261114",
+      "allocated_bytes_before": 56627200,
+      "inode": 1734229,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-jitter-research-20261110",
+      "allocated_bytes_before": 1654784,
+      "inode": 1583127,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-late-candidate-audit-20261113",
+      "allocated_bytes_before": 3235840,
+      "inode": 1626126,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-lighting-ab-20261110",
+      "allocated_bytes_before": 8192,
+      "inode": 1174810,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-lldb-guard-20261112",
+      "allocated_bytes_before": 45056,
+      "inode": 1615889,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-local-shaders-20261110",
+      "allocated_bytes_before": 4956160,
+      "inode": 1179403,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-local-shaders-20261110-final",
+      "allocated_bytes_before": 88481792,
+      "inode": 1179840,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-local-shaders-20261110-v3",
+      "allocated_bytes_before": 18440192,
+      "inode": 1179827,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-local-shaders-multicore-20261110",
+      "allocated_bytes_before": 143044608,
+      "inode": 1180596,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-menu-compare-20261113",
+      "allocated_bytes_before": 12292096,
+      "inode": 1625602,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-menu-dataflow-20261113",
+      "allocated_bytes_before": 51990528,
+      "inode": 1625921,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-menu-hidden-bindings-20261113",
+      "allocated_bytes_before": 6107136,
+      "inode": 1625976,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-menu-lifecycle-20261113",
+      "allocated_bytes_before": 13180928,
+      "inode": 1625956,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-menu-skip-runtime-tests-20261113",
+      "allocated_bytes_before": 167936,
+      "inode": 1626977,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-metalfx-auto-zero-fix-20261111",
+      "allocated_bytes_before": 675840,
+      "inode": 1609934,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-metalfx-settings-research-20261110",
+      "allocated_bytes_before": 1224704,
+      "inode": 1576577,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-metalfx-zero-repro-20261111",
+      "allocated_bytes_before": 61440,
+      "inode": 1609866,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-metalfx409-exposure-20261111",
+      "allocated_bytes_before": 4177920,
+      "inode": 1609277,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-metallib-smoke",
+      "allocated_bytes_before": 86016,
+      "inode": 1175214,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-mouse-guard-20261110",
+      "allocated_bytes_before": 180224,
+      "inode": 1574846,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-msc-research",
+      "allocated_bytes_before": 8192,
+      "inode": 1145508,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-multicore-tests",
+      "allocated_bytes_before": 4096,
+      "inode": 1180335,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-paair-all-roundtrip-20261112",
+      "allocated_bytes_before": 25845760,
+      "inode": 1614903,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-paair-async-cold-20261112-a",
+      "allocated_bytes_before": 3321856,
+      "inode": 1616585,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-paair-container-compare-20261111",
+      "allocated_bytes_before": 8601600,
+      "inode": 1613137,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-paair-container-compare-v2-20261111",
+      "allocated_bytes_before": 31875072,
+      "inode": 1613157,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-paair-container-compare-v3-20261111",
+      "allocated_bytes_before": 31875072,
+      "inode": 1613172,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-paair-guarded-cold-20261112-a",
+      "allocated_bytes_before": 671744,
+      "inode": 1616162,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-paair-guarded-live-20261112-a",
+      "allocated_bytes_before": 20480,
+      "inode": 1616079,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-paair-live-20261112",
+      "allocated_bytes_before": 20480,
+      "inode": 1615797,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-paair-readers-20261112",
+      "allocated_bytes_before": 178540544,
+      "inode": 1613351,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-paair-readers-metal-20261112",
+      "allocated_bytes_before": 8192,
+      "inode": 1613543,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-paair-repack-research-20261112",
+      "allocated_bytes_before": 20480,
+      "inode": 1613932,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-paair-root-20261112",
+      "allocated_bytes_before": 192512,
+      "inode": 1613798,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-paair-roundtrip-205-20261114",
+      "allocated_bytes_before": 4460544,
+      "inode": 1732633,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-paair-roundtrip-205-verified-20261114",
+      "allocated_bytes_before": 26931200,
+      "inode": 1734113,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-plugin-smoke",
+      "allocated_bytes_before": 167936,
+      "inode": 1144483,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-sealed-artifacts-mapping-20261112",
+      "allocated_bytes_before": 688128,
+      "inode": 1614966,
+      "mode": 16832,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-sealed-artifacts-mapping-final-20261112",
+      "allocated_bytes_before": 962560,
+      "inode": 1615046,
+      "mode": 16832,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-sealed-artifacts-mapping-v2-20261112",
+      "allocated_bytes_before": 909312,
+      "inode": 1614989,
+      "mode": 16832,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-sealed-artifacts-references-20261112",
+      "allocated_bytes_before": 5541888,
+      "inode": 1614959,
+      "mode": 16832,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-shader-gaps-20261110",
+      "allocated_bytes_before": 172032,
+      "inode": 1575127,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-shader-trace-20261110",
+      "allocated_bytes_before": 593920,
+      "inode": 1575236,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-signal-chain-20261112",
+      "allocated_bytes_before": 1359872,
+      "inode": 1616281,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-stop-detach-rea-20261112-game-evidence.json",
+      "allocated_bytes_before": 20783104,
+      "inode": 1616810,
+      "mode": 33152,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-stop-detach-rea-20261113-debugserver-evidence.json",
+      "allocated_bytes_before": 45056,
+      "inode": 1616873,
+      "mode": 33152,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-stop-detach-targeted-20261113",
+      "allocated_bytes_before": 704512,
+      "inode": 1616970,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-stop-detach-targeted-20261113-calls.json",
+      "allocated_bytes_before": 8192,
+      "inode": 1616940,
+      "mode": 33188,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-stop-detach-targeted-20261113-debugcheck-callers.json",
+      "allocated_bytes_before": 4096,
+      "inode": 1617101,
+      "mode": 33188,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-stop-detach-targeted-20261113-exit-flag-callers.json",
+      "allocated_bytes_before": 4096,
+      "inode": 1617118,
+      "mode": 33188,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-stop-detach-targeted-20261113-wrappers.json",
+      "allocated_bytes_before": 4096,
+      "inode": 1616961,
+      "mode": 33188,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-texprobe-20261107",
+      "allocated_bytes_before": 24576,
+      "inode": 1144563,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/cd-upscale-cap-tests",
+      "allocated_bytes_before": 0,
+      "inode": 1577833,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/gpudebug-high-research-20261113",
+      "allocated_bytes_before": 10981376,
+      "inode": 1625785,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/history-results-cleanup-20261113",
+      "allocated_bytes_before": 1355776,
+      "inode": 1625868,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/hstool-205-venv",
+      "allocated_bytes_before": 28315648,
+      "inode": 1732644,
+      "mode": 16877,
+      "status": "deleted"
+    },
+    {
+      "path": "build/priority-cleanup-20261113.json",
+      "allocated_bytes_before": 77824,
+      "inode": 1625907,
+      "mode": 33188,
+      "status": "deleted"
+    }
+  ],
+  "protected_before": {
+    "build/coreml-stop-diagnostic-023952.log": {
+      "build/coreml-stop-diagnostic-023952.log": {
+        "mode": 33188,
+        "size": 298,
+        "mtime_ns": 1794249604841008692,
+        "inode": 1176414,
+        "sha256": "d1c23c4cd9add1706dbd9e4804d021d1844adcc88a3b03d09ec0dc6bd37f861e"
+      }
+    },
+    "build/obj": {
+      "build/obj": {
+        "mode": 16877,
+        "size": 768,
+        "mtime_ns": 1793873463522371727,
+        "inode": 550784
+      },
+      "build/obj/MetalFXTemporalTakeover.o": {
+        "mode": 33188,
+        "size": 125448,
+        "mtime_ns": 1793873462112272938,
+        "inode": 786640,
+        "sha256": "444ebb5d7021ed920e8d564a5a5ae71063c059b15ff52795f5d6ea90709d5bb0"
+      },
+      "build/obj/MetalHUDConfig.o": {
+        "mode": 33188,
+        "size": 22848,
+        "mtime_ns": 1793873462299604597,
+        "inode": 786641,
+        "sha256": "1e1471980b13e30791f411f347c0be88c835bee8a08a3a80a491a17d97447d32"
+      },
+      "build/obj/EMUConfig.o": {
+        "mode": 33188,
+        "size": 47080,
+        "mtime_ns": 1793873463521720517,
+        "inode": 786653,
+        "sha256": "3fc02bb30d1034bf7f6081e12f35a361c493cff229e595daaa50b20318c1fbec"
+      },
+      "build/obj/MetalShaderOptions.o": {
+        "mode": 33188,
+        "size": 36080,
+        "mtime_ns": 1793873460585345174,
+        "inode": 786633,
+        "sha256": "b5dae2671c8596e1e948be6abbabee9cc9a27ab4c87d858f8cbef5b652fb69bc"
+      },
+      "build/obj/DeviceModelSpoof.o": {
+        "mode": 33188,
+        "size": 5328,
+        "mtime_ns": 1793873461593758283,
+        "inode": 786639,
+        "sha256": "2e37a8a63136237d56659062119f75ef2994f9976b8fc8d3cf6c50e3ad1fc529"
+      },
+      "build/obj/EMUCodeSwitchForce.o": {
+        "mode": 33188,
+        "size": 15496,
+        "mtime_ns": 1793873463122410343,
+        "inode": 786649,
+        "sha256": "9ee9aaa93a9fdf6331285f6f0d09d5417a752ea0c72853bf96b59c00f662cf2b"
+      },
+      "build/obj/GFXForce.o": {
+        "mode": 33188,
+        "size": 15264,
+        "mtime_ns": 1793873462389927417,
+        "inode": 786642,
+        "sha256": "904a13085984f2dbcb10ffeab20b0e1a186a3b124e116e70dbae4b44b499c207"
+      },
+      "build/obj/KeepAwake.o": {
+        "mode": 33188,
+        "size": 5816,
+        "mtime_ns": 1793873461503242962,
+        "inode": 786638,
+        "sha256": "f1e1b6115896d3f2dd3ff584bdf4ce05f0088cef1bbe393781feee07fa8d7fe2"
+      },
+      "build/obj/EMUAudioProbe.o": {
+        "mode": 33188,
+        "size": 5456,
+        "mtime_ns": 1793873463321753992,
+        "inode": 786651,
+        "sha256": "95c7f6392b305aa2d31a49cd84294be3b3fc379e473cb9e6d51484b25ac8ee0f"
+      },
+      "build/obj/MetalFXProbe.o": {
+        "mode": 33188,
+        "size": 12448,
+        "mtime_ns": 1793873460822923340,
+        "inode": 786635,
+        "sha256": "364220932a095c43f35dda0d5dea43dae8f1d58de72daf6699703a2d0284ef51"
+      },
+      "build/obj/MetalOverlay.o": {
+        "mode": 33188,
+        "size": 18968,
+        "mtime_ns": 1793873461094077720,
+        "inode": 786636,
+        "sha256": "0211f05fefdcb42ad45385e913b746e68fbb91c3fea489ac738de74583a2bea6"
+      },
+      "build/obj/MetalResidency.o": {
+        "mode": 33188,
+        "size": 15920,
+        "mtime_ns": 1793873462751593743,
+        "inode": 786645,
+        "sha256": "32000d47e07a7808b9769c2dd59a385fb947e250f4180e04f2ae0dcdd015ef9b"
+      },
+      "build/obj/EMUHookChain.o": {
+        "mode": 33188,
+        "size": 2624,
+        "mtime_ns": 1793873462833489292,
+        "inode": 786646,
+        "sha256": "3f6e9aaa7f7e07b1d7e68b8b7e7c63c740e3962277b0dd01286d6239fbe1953e"
+      },
+      "build/obj/GameModeAutoFullscreen.o": {
+        "mode": 33188,
+        "size": 16432,
+        "mtime_ns": 1793873462647936804,
+        "inode": 786644,
+        "sha256": "eea0db9912dee1676149e9b725e11b0506289b5eca097f4d7b54585e95964d87"
+      },
+      "build/obj/EMULog.o": {
+        "mode": 33188,
+        "size": 3552,
+        "mtime_ns": 1793873462909780742,
+        "inode": 786647,
+        "sha256": "9ab1cebf6f58fed99b3610e1a8d6d168c40bbd43b1c2060caca4de9b45195da8"
+      },
+      "build/obj/MetalCapture.o": {
+        "mode": 33188,
+        "size": 12480,
+        "mtime_ns": 1793873460698520430,
+        "inode": 786634,
+        "sha256": "adf290b87d4c159c132325fa4b76d04cd373c2b04395a64cf148d9d6e366a9c9"
+      },
+      "build/obj/AnalyticsControl.o": {
+        "mode": 33188,
+        "size": 23040,
+        "mtime_ns": 1793873463011760260,
+        "inode": 786648,
+        "sha256": "f9d93d37e8fab8019f5d341c4d5facba0ff7af16c18bc7bbdc8eb3f4ea53ff5b"
+      },
+      "build/obj/EMUTableProbe.o": {
+        "mode": 33188,
+        "size": 8272,
+        "mtime_ns": 1793873463210687450,
+        "inode": 786650,
+        "sha256": "3e18c514abdeb741ab49ae2ee132d3418a79a563dc2aa501da10c410dfedb19c"
+      },
+      "build/obj/EMUIOReportProbe.o": {
+        "mode": 33188,
+        "size": 15016,
+        "mtime_ns": 1793873463417353576,
+        "inode": 786652,
+        "sha256": "af7d0394b268ccca7ea46b61af6690847d2f3bd9e6782c333df4f7c6bbb8aa35"
+      },
+      "build/obj/GamepadHaptics.o": {
+        "mode": 33188,
+        "size": 23816,
+        "mtime_ns": 1793873461320636398,
+        "inode": 786637,
+        "sha256": "540f2a503f54124df053900d881a07ad6c4256c51c8f2216fdc441b30823d58d"
+      },
+      "build/obj/HiDPIDisable.o": {
+        "mode": 33188,
+        "size": 5384,
+        "mtime_ns": 1793873462558328443,
+        "inode": 786643,
+        "sha256": "ea838d61bc8068a5b1e2002feb13c174d959795ff0119641429180984c754f16"
+      },
+      "build/obj/EMUCodeSwitch.o": {
+        "mode": 33188,
+        "size": 7264,
+        "mtime_ns": 1793106299375896437,
+        "inode": 555546,
+        "sha256": "4116b16383d56dd3b0dbc5abe967b06336f26a0ab42bcb3876f02b919d5b5413"
+      }
+    },
+    "build/ane-stop-diagnostic-023935.log": {
+      "build/ane-stop-diagnostic-023935.log": {
+        "mode": 33188,
+        "size": 293,
+        "mtime_ns": 1794249583785867888,
+        "inode": 1176310,
+        "sha256": "03774cd5ab4a0c7d0a1a918b81e967c73b1048e32a1f28ff322a097d101d1c33"
+      }
+    },
+    "build/.DS_Store": {
+      "build/.DS_Store": {
+        "mode": 33188,
+        "size": 34820,
+        "mtime_ns": 1794601699499575779,
+        "inode": 1625914,
+        "sha256": "1568c320329416c057b64be19f9236cdeb523327bdd52838ca027e9bac9758e1"
+      }
+    },
+    "build/gpu-mem-accounting": {
+      "build/gpu-mem-accounting": {
+        "mode": 16877,
+        "size": 192,
+        "mtime_ns": 1794069380711825995,
+        "inode": 1145460
+      },
+      "build/gpu-mem-accounting/accounting": {
+        "mode": 33261,
+        "size": 51432,
+        "mtime_ns": 1794069342665104425,
+        "inode": 1145463,
+        "sha256": "197e90921e28e2edb3078bfea4fea8b6e98107373922ed37ae31155d2c496070"
+      },
+      "build/gpu-mem-accounting/accounting.m": {
+        "mode": 33188,
+        "size": 2839,
+        "mtime_ns": 1794069337067187816,
+        "inode": 1145461,
+        "sha256": "713548fc3744303b0181778b57392ae06c57aa26e8b2345d721d19eea01dc5a5"
+      },
+      "build/gpu-mem-accounting/accounting2.m": {
+        "mode": 33188,
+        "size": 2940,
+        "mtime_ns": 1794069380538618133,
+        "inode": 1145464,
+        "sha256": "1a236408949e11d5c0bdd6054a101215d4955c8352b956cf138f93a096db8ddd"
+      },
+      "build/gpu-mem-accounting/accounting2": {
+        "mode": 33261,
+        "size": 52008,
+        "mtime_ns": 1794069380711866078,
+        "inode": 1145466,
+        "sha256": "c807d680e569cd1c89502a406d19dfbb1e85651bc279662da4413175ffcce155"
+      }
+    },
+    "build/m6-devicetree-frequency.txt": {
+      "build/m6-devicetree-frequency.txt": {
+        "mode": 33188,
+        "size": 1701649,
+        "mtime_ns": 1794286041051225286,
+        "inode": 1212678,
+        "sha256": "696a5fa41a3abaf36967b9a7091a3b7a52223bec28286af12a73aa5e7aab8ca0"
+      }
+    },
+    "build/emu.dev.cfg": {
+      "build/emu.dev.cfg": {
+        "mode": 33188,
+        "size": 1163,
+        "mtime_ns": 1791048414255040884,
+        "inode": 229411,
+        "sha256": "4c93cb747827b0b1e205d7757d98b042c2c75c2dc033474369f025ff212836a2"
+      }
+    },
+    "build/ipad-codeswitch-console.log": {
+      "build/ipad-codeswitch-console.log": {
+        "mode": 33188,
+        "size": 1055737,
+        "mtime_ns": 1792923900342562564,
+        "inode": 547295,
+        "sha256": "917d8b49720e85af076d8dc0bd3158a30e49da678c27ef14045f4c848e9ee8c4"
+      }
+    },
+    "build/device-cfg": {
+      "build/device-cfg": {
+        "mode": 16877,
+        "size": 96,
+        "mtime_ns": 1793422219109631642,
+        "inode": 668863
+      },
+      "build/device-cfg/emu.cfg": {
+        "mode": 33188,
+        "size": 29016,
+        "mtime_ns": 1793422259747960996,
+        "inode": 668864,
+        "sha256": "807710400144c74b995f6156522795853815998c7b7b5427933c974757a35368"
+      }
+    },
+    "build/emu-sign.keychain": {
+      "build/emu-sign.keychain": {
+        "mode": 33188,
+        "size": 33104,
+        "mtime_ns": 1794533887810177000,
+        "inode": 1626464,
+        "sha256": "9a81447b7c1a30f8990b0d3ae3da8b4980d8334ffa3d65e5fe6733104a83f9c2"
+      }
+    },
+    "build/Yuanshen-7.2.0-1257-injected.ipa": {
+      "build/Yuanshen-7.2.0-1257-injected.ipa": {
+        "mode": 33188,
+        "size": 3147911461,
+        "mtime_ns": 1793874043935152231,
+        "inode": 788448,
+        "sha256": "29d43cfcc02c37a5917dc33fa7af013974eae17857ea96840c76aadc3475f148"
+      }
+    },
+    "build/shaderv3": {
+      "build/shaderv3": {
+        "mode": 16877,
+        "size": 384,
+        "mtime_ns": 1794507070546960464,
+        "inode": 784319
+      },
+      "build/shaderv3/cache": {
+        "mode": 16877,
+        "size": 4704,
+        "mtime_ns": 1793799981981601065,
+        "inode": 785588
+      },
+      "build/shaderv3/emu-recon-m3-verify.log": {
+        "mode": 33188,
+        "size": 81920,
+        "mtime_ns": 1793865126387019950,
+        "inode": 786554,
+        "sha256": "03e7e38a870e9dff063c1656504e5badb1609c0b6299e9b87ab16f5e2a462d2c"
+      },
+      "build/shaderv3/emu-recon-freeze.log": {
+        "mode": 33188,
+        "size": 529413,
+        "mtime_ns": 1793823342000000000,
+        "inode": 786220,
+        "sha256": "3e760f4ad7a4d5e43faeb713a2d87d102cf022c4176b26cc08f4b4a3445dbbcf"
+      },
+      "build/shaderv3/emu-recon-m3-10min-20261105.log": {
+        "mode": 33188,
+        "size": 10695,
+        "mtime_ns": 1793874896052146589,
+        "inode": 788456,
+        "sha256": "0622407be42dbcf3ddb96f85ab9a339f389d86e09732a8fd8c54382525c993a9"
+      },
+      "build/shaderv3/emu.cfg.orig": {
+        "mode": 33188,
+        "size": 30085,
+        "mtime_ns": 1793799188956850900,
+        "inode": 784322,
+        "sha256": "f1ffe6fbf60067832a1a01a1be880b6070f97608697c493278b7903021cb865a"
+      },
+      "build/shaderv3/emu.cfg.discover": {
+        "mode": 33188,
+        "size": 30251,
+        "mtime_ns": 1793824244934464517,
+        "inode": 786226,
+        "sha256": "0a8e51ce2a0e5dc41ef1c56b2c96c7aaec2894bcef247f860972c26da9c77a2d"
+      },
+      "build/shaderv3/emu-recon-discover-ab.log": {
+        "mode": 33188,
+        "size": 541701,
+        "mtime_ns": 1793824599873173919,
+        "inode": 786227,
+        "sha256": "7ed9ea696270b99b65e1a3bc893d1cb45dd95711a192a339015ed6a405f2a43d"
+      },
+      "build/shaderv3/emu.cfg": {
+        "mode": 33188,
+        "size": 30240,
+        "mtime_ns": 1793799188959411777,
+        "inode": 784320,
+        "sha256": "6259428545e2348b5ba049635f32b0d979a8999998a490d0c05393c94b64dfd8"
+      },
+      "build/shaderv3/crashlist-after-m3.json": {
+        "mode": 33188,
+        "size": 156946,
+        "mtime_ns": 1793865126389121252,
+        "inode": 786555,
+        "sha256": "22d239aca2f1e4377278ae078a7919e4a81c8a00decbbc1827ec48bff7c59bed"
+      },
+      "build/shaderv3/emu-recon-takeover.log": {
+        "mode": 33188,
+        "size": 529413,
+        "mtime_ns": 1793824599875909811,
+        "inode": 786228,
+        "sha256": "3e760f4ad7a4d5e43faeb713a2d87d102cf022c4176b26cc08f4b4a3445dbbcf"
+      },
+      "build/shaderv3/cache/ec0542d5c8f56fcbdcd798334f63f212fc2c1ad4559c33d77dea054ecd0dfc27.metallib": {
+        "mode": 33188,
+        "size": 16545,
+        "mtime_ns": 1793799952245278031,
+        "inode": 785728,
+        "sha256": "77d7c87ddf362d19f0b0e2e96a69aa8224697f3488e5c35ff5ab54084f4dcf90"
+      },
+      "build/shaderv3/cache/bccca84bcee328dc75744ad250cde75c6ca26597e61f798d97c93950d63e0be0.metallib": {
+        "mode": 33188,
+        "size": 11857,
+        "mtime_ns": 1793799981756260086,
+        "inode": 785869,
+        "sha256": "7dd5c75beedf97e1bb6d1a76484121df4982d8513cc12c74418976e75306b636"
+      },
+      "build/shaderv3/cache/317eb45ad1d7d420dc70fe79d9c10df26465d1ac79c7886542cf2e4fe88a6e8c.metallib": {
+        "mode": 33188,
+        "size": 6161,
+        "mtime_ns": 1793799950666021342,
+        "inode": 785624,
+        "sha256": "662965b75ed50fde4b5f547d1ee8ff4227547e6be2a40c99897fc9086c9b008f"
+      },
+      "build/shaderv3/cache/f947db8d33eeb5aeb557db05fe50e197fa29ca2150390df3548c2f814cb9f9dd.metallib": {
+        "mode": 33188,
+        "size": 5777,
+        "mtime_ns": 1793799981980764440,
+        "inode": 785877,
+        "sha256": "3dd7de00e00631a65058f7f2bf830012de746f36e9e468a69b0bcff9a9a1c2bf"
+      },
+      "build/shaderv3/cache/2deff1e50d6d5126daa065dab0e2d0db89e20764ede32d9532863f115e435991.metallib": {
+        "mode": 33188,
+        "size": 14305,
+        "mtime_ns": 1793799981381930969,
+        "inode": 785841,
+        "sha256": "99b0fd686efbb9746be817c3b551c2319dd3e794942a439750f434b4cf3a736e"
+      },
+      "build/shaderv3/cache/cca771857cc16a5a00c115a3b4eec53a8bb60875b741f0dd009f832e2e0a365e.metallib": {
+        "mode": 33188,
+        "size": 11377,
+        "mtime_ns": 1793799951891708719,
+        "inode": 785705,
+        "sha256": "3eed221390f8310d8392bedc78e8477b03149d3f1fbbd439da05eda170663108"
+      },
+      "build/shaderv3/cache/673bc98960e77930bc51e161574f72b4f0e55f2023950257982c2a54d995575b.metallib": {
+        "mode": 33188,
+        "size": 6258,
+        "mtime_ns": 1793799981790383567,
+        "inode": 785872,
+        "sha256": "ccc22319e632839a1441d1be763d111f57aa50506aeb4fba9103e6f248b8e190"
+      },
+      "build/shaderv3/cache/75850d28a35d4cd6e8ec8205415a5034cbbf9c8f2b36317d7189b394a369efd0.metallib": {
+        "mode": 33188,
+        "size": 9089,
+        "mtime_ns": 1793799951135286521,
+        "inode": 785659,
+        "sha256": "76cf92f956f4bb78bd503535ff8849969a7a8e17728ef84f152f9b6d6de59a1b"
+      },
+      "build/shaderv3/cache/7e9bb99c2a2a018c728e6a77fb035a477b5454915a3c09b2f7ea38f54c887236.metallib": {
+        "mode": 33188,
+        "size": 5153,
+        "mtime_ns": 1793799951096349704,
+        "inode": 785657,
+        "sha256": "240cdbf62ba5baa694d936a5a867beac7152e231b2bd21b1f16cb1c1259cd609"
+      },
+      "build/shaderv3/cache/ffb185ec1e193854ce2b30874dea44830fff9507417e8c821bfdcc573d01164f.metallib": {
+        "mode": 33188,
+        "size": 5953,
+        "mtime_ns": 1793799952397632796,
+        "inode": 785732,
+        "sha256": "e36e55d98cd63c38d542952e10ada022cd2fa2778ef513e90017177fa4eab379"
+      },
+      "build/shaderv3/cache/e5e9366061da8222630c935889a0527dce2b453b346cc6f160f729cbeebfbb6b.metallib": {
+        "mode": 33188,
+        "size": 16193,
+        "mtime_ns": 1793799952228611978,
+        "inode": 785727,
+        "sha256": "c2a208b7c9f826035732d2218fc328c84b30ea3293f57d31963c371076fdd1da"
+      },
+      "build/shaderv3/cache/1de14933bf0a7c0b7997f2c2cb8925ca68385b9f58104317f28e8efb2a763dac.metallib": {
+        "mode": 33188,
+        "size": 6001,
+        "mtime_ns": 1793799950443196073,
+        "inode": 785613,
+        "sha256": "fb7d167892e50dac05321d363db90a46551be2f3b990a348703a64f3f90f1302"
+      },
+      "build/shaderv3/cache/01a959ce1f1242d317fef4e8ac191411db7c8a6dbcb22b8a35715e0826bd7662.metallib": {
+        "mode": 33188,
+        "size": 11473,
+        "mtime_ns": 1793799950391235331,
+        "inode": 785601,
+        "sha256": "f17bc52d2e7c3e269f331a2de334b325ab2b6ee6dff7e3e498c81c76ab0c6c7d"
+      },
+      "build/shaderv3/cache/1f9de587c6c39b094f3381b90d31cb9dc1c5053fe6897aa6ed1b912ea4f8d1ea.metallib": {
+        "mode": 33188,
+        "size": 16129,
+        "mtime_ns": 1793799981850866897,
+        "inode": 785873,
+        "sha256": "ed19db7df7f6a6b96aa0ebd440def1ddeac474eba3c1614a92ea4961a59dbdfc"
+      },
+      "build/shaderv3/cache/d3994e30f7bc087284d3ca2b5ac95ab0a42ec3e365e7034a735474fdfaadffdb.metallib": {
+        "mode": 33188,
+        "size": 7165,
+        "mtime_ns": 1793799980925456215,
+        "inode": 785811,
+        "sha256": "bbe3c837d580cb27e91d3f1147726eefe331f95c7a242973b0024afa6e65dfb6"
+      },
+      "build/shaderv3/cache/482cf423954395962fa1cd8ae9d10009eaa175b90d1b80b4ec6695bba717c8a9.metallib": {
+        "mode": 33188,
+        "size": 8305,
+        "mtime_ns": 1793799951038670375,
+        "inode": 785651,
+        "sha256": "418fe87794f06034a9ca0e5bd874b0c3bf293d89e3c100ce781e47dbef843138"
+      },
+      "build/shaderv3/cache/bc3000dfb74fcc3f932416ade59dc365692e18b2af5cdb4cf311d9190d3a99d8.metallib": {
+        "mode": 33188,
+        "size": 15505,
+        "mtime_ns": 1793799980592842083,
+        "inode": 785790,
+        "sha256": "654e03f5fa8a16d762eb9579d874918104d4aa6696725be3948fb14891b33830"
+      },
+      "build/shaderv3/cache/e99ff2babed9c67563f7a2dc2df709a12ca24ece7a110e0f087df08c1f4e65b4.metallib": {
+        "mode": 33188,
+        "size": 12561,
+        "mtime_ns": 1793799980680424223,
+        "inode": 785798,
+        "sha256": "847cb81b07f40d4fce25cecd70a2254c8da4791826f25c8671cfa07173016475"
+      },
+      "build/shaderv3/cache/44f3913b5ffd9f5fff020b63a4f4f489c9d881656b7ad41d5e5ae831160dcbc4.metallib": {
+        "mode": 33188,
+        "size": 4673,
+        "mtime_ns": 1793799950749127354,
+        "inode": 785632,
+        "sha256": "6226c2f130d6fea8fa41252dcd3b142612ce3b5624417b77aa124924467a84dd"
+      },
+      "build/shaderv3/cache/792b0bcc3c03f667ad05048b0266b6196d3145007481b0f78093fc5844aab100.metallib": {
+        "mode": 33188,
+        "size": 13441,
+        "mtime_ns": 1793799951349916493,
+        "inode": 785668,
+        "sha256": "43e3ef2e7ceec8edf6e722a5e0ab2c2260201c0f38e26464f7f19e28302a6cbc"
+      },
+      "build/shaderv3/cache/b8f318f156eafdeb98f5888f238ff5dc7713124bb60ac72c27064fbfd276ddc6.metallib": {
+        "mode": 33188,
+        "size": 7681,
+        "mtime_ns": 1793799951688961504,
+        "inode": 785689,
+        "sha256": "fad4a19c6ee2b2e8919689ed3a3d74c6de3ca4a69a079979b71388b7682bf2fd"
+      },
+      "build/shaderv3/cache/d5c7ad446a72c4461060b4b433454b7a51b90cd978a948a7cba9c001bf5dc157.metallib": {
+        "mode": 33188,
+        "size": 4145,
+        "mtime_ns": 1793799951863144784,
+        "inode": 785702,
+        "sha256": "c4737b8fbb46a5f06f5523e7bda809ec1f6fbce1a8107c8b916ccee15991519a"
+      },
+      "build/shaderv3/cache/55dd424a2bbb4120b0db485325b453d2e4ae75048dd11c88bdadff4bcfd4245a.metallib": {
+        "mode": 33188,
+        "size": 6381,
+        "mtime_ns": 1793799951856637196,
+        "inode": 785700,
+        "sha256": "c60419fa5f66c27a23154b2c968e05967c95db08659486ea34984d6cf3d45ff9"
+      },
+      "build/shaderv3/cache/20fc7632562bb8e0b9d059ecfe5613eed02e9ea11efa21294ee4890304a5b62a.metallib": {
+        "mode": 33188,
+        "size": 12951,
+        "mtime_ns": 1793799980476053883,
+        "inode": 785783,
+        "sha256": "c442803d83b9bfc83ad3a84319ad6d0d23ec5a1ad250dcdf7cf050dd3ffb8776"
+      },
+      "build/shaderv3/cache/293cf357b99f27fef7cd9e6e8969346bca79e616eea09dd08fffb67f0fdcc6cc.metallib": {
+        "mode": 33188,
+        "size": 12481,
+        "mtime_ns": 1793799950591447419,
+        "inode": 785617,
+        "sha256": "cae97c22a7ffa02e5d27b33f7460af4c5f216b5babc1a8bfcfa6078f2082abee"
+      },
+      "build/shaderv3/cache/96dc3263c0ba2538a6421e75d924c1e2bccf87da6687223515d6ecd7ae861a8c.metallib": {
+        "mode": 33188,
+        "size": 8273,
+        "mtime_ns": 1793799980079197001,
+        "inode": 785755,
+        "sha256": "d9a549b6193e314d44a45783b3de730352ec781ee22c6d7026ce888a9ec7634a"
+      },
+      "build/shaderv3/cache/b93e92f8d713d6328c516fd2e7733fca9c58f9be60a4b7da827000333d68201c.metallib": {
+        "mode": 33188,
+        "size": 12961,
+        "mtime_ns": 1793799981575079760,
+        "inode": 785861,
+        "sha256": "2fc03c09e8f0031438a9232fc5371ed941d95ccbc6f5649b133ccd0648083c58"
+      },
+      "build/shaderv3/cache/6710c85deaaca9f4130f4e267d5d1e4eea6d58b8eaaf9ba49c9836faee84e17a.metallib": {
+        "mode": 33188,
+        "size": 12929,
+        "mtime_ns": 1793799951051696758,
+        "inode": 785653,
+        "sha256": "5c0d164fad3d241eeff752f34a1dd918bb996e26754c9cd1c9a2c2251496cb35"
+      },
+      "build/shaderv3/cache/37134abdbc953643b95fc5e917e0c6535b56ebb3c2529678d54665be5fa3c5ef.metallib": {
+        "mode": 33188,
+        "size": 16065,
+        "mtime_ns": 1793799950762092321,
+        "inode": 785634,
+        "sha256": "bbd38c12aee2077e54d6971c0eeee2bba9461f0bafd0a51db861d6c26c89c1e1"
+      },
+      "build/shaderv3/cache/a5d09b9496a55faaf20ff81bfaeae31ddb280a5746dc4db8df570eb12fd71ea5.metallib": {
+        "mode": 33188,
+        "size": 15713,
+        "mtime_ns": 1793799951688859337,
+        "inode": 785688,
+        "sha256": "81b9b0bea22fee1e872a3fb066243e4a55d834b8c7ae4086329406bd5e612b63"
+      },
+      "build/shaderv3/cache/1324f448597e26ffb84134f1a7d4411f1ce136c7fdef9e55f82320e87e64e8c6.metallib": {
+        "mode": 33188,
+        "size": 16033,
+        "mtime_ns": 1793799950391432748,
+        "inode": 785604,
+        "sha256": "d3e8db9451eba48e36809aeb2c8da2aa921bc057b805a92a5c50a67f082de3b8"
+      },
+      "build/shaderv3/cache/0fc02f3a13a3283377ad34c0a19ff8e4ad819f7ac9c121c46585e526a5378d97.metallib": {
+        "mode": 33188,
+        "size": 12097,
+        "mtime_ns": 1793799980273868460,
+        "inode": 785767,
+        "sha256": "f7e2d8ca34060f4934d33f6e1f69d22a0555c4f08b90f016ca068bae2e5556cc"
+      },
+      "build/shaderv3/cache/923e3b289872a9b00f2e9d37a1ed469665b1cae67e2588af01e280c9eadcd2f9.metallib": {
+        "mode": 33188,
+        "size": 4561,
+        "mtime_ns": 1793799981048336211,
+        "inode": 785824,
+        "sha256": "4bcb148719dea7c3751070168fa940900bbdd208dfeb7efbb3823e4deb015766"
+      },
+      "build/shaderv3/cache/fee891bed8592dd90147415b2de96c5ab1ec1f83218a248beb56615b6d85ecdc.metallib": {
+        "mode": 33188,
+        "size": 4113,
+        "mtime_ns": 1793799981397974896,
+        "inode": 785843,
+        "sha256": "730e84f301903f731dcae4c135251d272416106d78c0a3b9444a5fd69f7c2651"
+      },
+      "build/shaderv3/cache/dca22d8c065777a49b5c504b6883f563ca889a90241fbfb63c3a919f3a7543eb.metallib": {
+        "mode": 33188,
+        "size": 9473,
+        "mtime_ns": 1793799980362883018,
+        "inode": 785774,
+        "sha256": "704ec7191d89445df0a1b91a52dbc874ec11ba0c355f36a49805c715b536c56f"
+      },
+      "build/shaderv3/cache/8d5262bc1bc89552c2a6426bc19c4015983c90c0500066682fc4e406d34bfefc.metallib": {
+        "mode": 33188,
+        "size": 11857,
+        "mtime_ns": 1793799980464724500,
+        "inode": 785782,
+        "sha256": "9fee7781a9bd8b91cc3483da80345483a84d992be8f456a65affabca5e49650c"
+      },
+      "build/shaderv3/cache/cc9df80ba281b09f1d69883327ededf2b509245515664e372d799b93c04bc298.metallib": {
+        "mode": 33188,
+        "size": 6913,
+        "mtime_ns": 1793799981499273587,
+        "inode": 785854,
+        "sha256": "d4998d3d06baa2d0bf3cb8e2ae24396580306ceeef4ddc9530970a2bb4b2e99c"
+      },
+      "build/shaderv3/cache/37644d2add53a3c378f89041742170f0e8d9a9c5afcc9a57478b91883a543609.metallib": {
+        "mode": 33188,
+        "size": 10833,
+        "mtime_ns": 1793799950768687534,
+        "inode": 785635,
+        "sha256": "1b8cc594e26955e711795eda5813e1b15e10330e2e3b772d59cb1abc43c88bc7"
+      },
+      "build/shaderv3/cache/f5519d02d970087867d92d2788dd1c99758d35d9d6b2110902a1eb809e3b7900.metallib": {
+        "mode": 33188,
+        "size": 15313,
+        "mtime_ns": 1793799981254417511,
+        "inode": 785833,
+        "sha256": "c1b6ab24bab21008ceb724dbbf40d4d02b67ea7646a2737bd2bb29fd1830b8e9"
+      },
+      "build/shaderv3/cache/9bf494914ad7324eb1edfae3445054ddfd1626ea12cf09532d81d681d6687fa1.metallib": {
+        "mode": 33188,
+        "size": 3777,
+        "mtime_ns": 1793799981476275822,
+        "inode": 785852,
+        "sha256": "a9a4a18854c10f414bc3e2a25a2e41150c7ace592e949ec845efce553b1642f6"
+      },
+      "build/shaderv3/cache/b2b805a730bdc728b8a12373316b80d85829f330f746a1c2a00307f4f0008911.metallib": {
+        "mode": 33188,
+        "size": 15921,
+        "mtime_ns": 1793799951784711149,
+        "inode": 785693,
+        "sha256": "7ca1948b833e6c4badb8636621786dbc848dafaa59b1f8586a13902666e76ad0"
+      },
+      "build/shaderv3/cache/46b00c9b57dda445dab20da5e886caaedaf8fc5ae8b50635f77a54c99aec3e49.metallib": {
+        "mode": 33188,
+        "size": 7814,
+        "mtime_ns": 1793799950889207195,
+        "inode": 785643,
+        "sha256": "4c30c0b7fddcff3701b289bd97ff8f6269d92707f4aa4d8ee8a1a95727641738"
+      },
+      "build/shaderv3/cache/91c6535ef6927347793ad1904ccaceeba063aa7f1dd8e0c4e1c7e5ae9acfc0cd.metallib": {
+        "mode": 33188,
+        "size": 12977,
+        "mtime_ns": 1793799951348835367,
+        "inode": 785667,
+        "sha256": "c1c309ab41fa76894f1ae2be144981a3cdf5a1c458d77e8e8cf1f654cbdb3d80"
+      },
+      "build/shaderv3/cache/fac5c5f9a96710bf7a8c31f25b0d37b7498a585f073877f43ca1a53649ce4f1a.metallib": {
+        "mode": 33188,
+        "size": 5985,
+        "mtime_ns": 1793799980382751281,
+        "inode": 785775,
+        "sha256": "e6e251583751337c8dd62bdbb759528bdc20d60e1873a7274a1b25e52c7467aa"
+      },
+      "build/shaderv3/cache/c54e1232ca125442ea529d28a9b8d6dcfe3c4a0bf6c3ee85dfe0935b9f1f76ae.metallib": {
+        "mode": 33188,
+        "size": 12961,
+        "mtime_ns": 1793799980919713211,
+        "inode": 785810,
+        "sha256": "5f3836e9891a49bf826ac57f1c796f41b7c028cd8b97fe27623b01abc5a0f43b"
+      },
+      "build/shaderv3/cache/0333636290970e8539daf579d35878db4ae19148914130d09954bfb76f249166.metallib": {
+        "mode": 33188,
+        "size": 15585,
+        "mtime_ns": 1793799950391432956,
+        "inode": 785602,
+        "sha256": "8b38476120c3f7a685945139145cae877711e7b60291db540abe4500b18c8018"
+      },
+      "build/shaderv3/cache/0075791bb47cb5772e05b5b724aee9fc63424a27ba69aa7e90e557d4b91c1e8e.metallib": {
+        "mode": 33188,
+        "size": 11505,
+        "mtime_ns": 1793799950391084164,
+        "inode": 785603,
+        "sha256": "887ed472b05886599d831111b7d822d13b6f8360bda4806324beff4eedee47a2"
+      },
+      "build/shaderv3/cache/ddec66cab2912484a259cbc46150e3921c496ade4de6d0b77ae9277c1981b111.metallib": {
+        "mode": 33188,
+        "size": 7217,
+        "mtime_ns": 1793799951927690575,
+        "inode": 785709,
+        "sha256": "fc693de38d20b7baaf8c6b7e4a873c09a98973407775ea6380acac1fd9c928e7"
+      },
+      "build/shaderv3/cache/3af303245d34525a25f60358c5c1f0547a89297a235ff685b059e2c01f5f1074.metallib": {
+        "mode": 33188,
+        "size": 15921,
+        "mtime_ns": 1793799950913362461,
+        "inode": 785644,
+        "sha256": "58fea7b77a2816b6de7751a3aaa3f81528fd02ecb06e4c5f8d7eba1cce40636f"
+      },
+      "build/shaderv3/cache/eae3e8168a7ebecfc7623050059ebe4a6a3febb8bdd4e2ca4f2bd866519a1788.metallib": {
+        "mode": 33188,
+        "size": 6257,
+        "mtime_ns": 1793799951983125361,
+        "inode": 785713,
+        "sha256": "9b818bc8faaaa8eb669ed5ee6976cbd7fb3d19d7c7ded5e89f5d8ca45b6c2306"
+      },
+      "build/shaderv3/cache/e7d2d1ccc09b890bcec2c15b53660ae0928786aaa34afd88a22fab9bbc94ab06.metallib": {
+        "mode": 33188,
+        "size": 10433,
+        "mtime_ns": 1793799980228667639,
+        "inode": 785763,
+        "sha256": "4adcacb7e030a630ba9a1e10afc1f30d42eba6db2f30b735519b74b069783697"
+      },
+      "build/shaderv3/cache/b3899487a5e377f2463fb4b78323c19d9019cacfda40e07d0d9b59db1d64c72e.metallib": {
+        "mode": 33188,
+        "size": 14913,
+        "mtime_ns": 1793799951810961958,
+        "inode": 785695,
+        "sha256": "e2fa9bc3f23f3587b611b71c19fda0e2803e7a0b90f6dafa4df7cf9a2a8a189f"
+      },
+      "build/shaderv3/cache/d814c6bd90ffa43c4cbb736076895879bac666a8b2752352863ef846bb1b6d79.metallib": {
+        "mode": 33188,
+        "size": 6733,
+        "mtime_ns": 1793799981418513576,
+        "inode": 785846,
+        "sha256": "81d178d4ce3e61772e9351b85886b9538c4e020e465993570d4fd56a6ab8d72b"
+      },
+      "build/shaderv3/cache/3aa0db4c9090417dea909ffcaf32f398dc2a5690e34bf4ae7fa75d0383217559.metallib": {
+        "mode": 33188,
+        "size": 7153,
+        "mtime_ns": 1793799950651597625,
+        "inode": 785623,
+        "sha256": "1f9614b21596ce329a5cc33538ba7b5b273b61be0c5d09c51b53bda6c2c842f0"
+      },
+      "build/shaderv3/cache/c991b9384df89a4b33c7726a8f79ecb67eac04ecde989605cf2736c1e104fd40.metallib": {
+        "mode": 33188,
+        "size": 13457,
+        "mtime_ns": 1793799952016190674,
+        "inode": 785716,
+        "sha256": "bc656d6bb56e8541f8247a4a94d01d8d1f4d51864303eb7c9d5346f4f7ccb429"
+      },
+      "build/shaderv3/cache/9597606c4b02fa272d11aa78c0a2dbbb467c2f021dbddb624cce6d7727684f63.metallib": {
+        "mode": 33188,
+        "size": 8017,
+        "mtime_ns": 1793799980699408986,
+        "inode": 785799,
+        "sha256": "2160adeb3a0493b707ff6a374aeb65b169f3e8e9e3098dfc32240bdf0abd319a"
+      },
+      "build/shaderv3/cache/598879bf414fa0293c8b2f6e606bfc4edee6c9eae9ca7991e9d9bc8f34a00989.metallib": {
+        "mode": 33188,
+        "size": 15185,
+        "mtime_ns": 1793799979972426307,
+        "inode": 785743,
+        "sha256": "3ad1e153e6f753be8be43b8a4e0ba40e8ec641749b7064a93dc773b9d6d2245e"
+      },
+      "build/shaderv3/cache/b06b6f31fd2f290a767bb74e9334124ba885100d401814c12bd2a5e9ad47da72.metallib": {
+        "mode": 33188,
+        "size": 4977,
+        "mtime_ns": 1793799980731323548,
+        "inode": 785802,
+        "sha256": "862fcfe80e87665ac6093658c737c17b737f678d2873cc88f0dd13e49e47cdc6"
+      },
+      "build/shaderv3/cache/083b6e1e81bd7d7dd1b545a0749ba5b93614e83698870d7c83ec5819b34f31ab.metallib": {
+        "mode": 33188,
+        "size": 12305,
+        "mtime_ns": 1793799980954334942,
+        "inode": 785816,
+        "sha256": "b28766f75d4ea28e33b8275b260f386da835baeeded8d4fd8307aa22ef2c3ca3"
+      },
+      "build/shaderv3/cache/4b887c17ddd0dab533cd6e0feb673f203ab4820e1bd9ea5b353851a19e85c870.metallib": {
+        "mode": 33188,
+        "size": 6305,
+        "mtime_ns": 1793799979972284348,
+        "inode": 785742,
+        "sha256": "7a0fe05c9b47d8a81ed74fd5a168814e8143d795984aad8647acdbf73192a6ae"
+      },
+      "build/shaderv3/cache/bafc22bb2e595c00a4f76ecb55eb03a7d89311fecea8d470aa3473532a002cbc.metallib": {
+        "mode": 33188,
+        "size": 10865,
+        "mtime_ns": 1793799951810269874,
+        "inode": 785694,
+        "sha256": "b84e1378de6656ce2f20258ff6177c16d7aba3bcd4278eedfdb94333e2f32db6"
+      },
+      "build/shaderv3/cache/7a64e76f57ad89fb4a55daabf1a66af8ad1dc7fb16e234ffedd2f8e1d1af1ddc.metallib": {
+        "mode": 33188,
+        "size": 12769,
+        "mtime_ns": 1793799951411516200,
+        "inode": 785674,
+        "sha256": "3178ec25ef2a7e664529c730e9b4d0e1b3a1a55cca1aa45d6b3459409187b667"
+      },
+      "build/shaderv3/cache/aa5096fff0168511ca833d3521c357538bc127923c60ae6a350561b9b157eae3.metallib": {
+        "mode": 33188,
+        "size": 11201,
+        "mtime_ns": 1793799951600610155,
+        "inode": 785683,
+        "sha256": "aa5beded50a17bdad54c102734a7bb2ce30537020bfa60711165fe35b46525bc"
+      },
+      "build/shaderv3/cache/dc6cbff0ad3fb0dc095220cf62f4b51c6ff499dec74daeabe5897b9111560642.metallib": {
+        "mode": 33188,
+        "size": 6977,
+        "mtime_ns": 1793799980293884515,
+        "inode": 785769,
+        "sha256": "f77c862fd1a62a2cd27a90d763a0d934386ea136dc055ea164290dce9097c6e3"
+      },
+      "build/shaderv3/cache/70e5b81233523a8f0271b0a3b3b8f127def8ee4a08a99e20544770b685ce9e4f.metallib": {
+        "mode": 33188,
+        "size": 12769,
+        "mtime_ns": 1793799951271159692,
+        "inode": 785662,
+        "sha256": "ae51b1995ed2a171a3a01bf0930fdbcb88056c0714528679f60e1c0b97f264f7"
+      },
+      "build/shaderv3/cache/a280636dc5fe06188702c6ba966a2862073a5a7903478a2303f4440a36ee3d0d.metallib": {
+        "mode": 33188,
+        "size": 11905,
+        "mtime_ns": 1793799981588290019,
+        "inode": 785863,
+        "sha256": "cfa4a778dee0a96e9fa5f162ae82638b8e97492c1a937f25606ca919351049bd"
+      },
+      "build/shaderv3/cache/ec39e037d81216f31826e87794e1b5a5bf2aebb6797fa66ebdf9bf37b6054808.metallib": {
+        "mode": 33188,
+        "size": 11393,
+        "mtime_ns": 1793799980225242762,
+        "inode": 785762,
+        "sha256": "79b1098a836bdffbdf7406b732cb91c83b6681cefa6d375601f78fa391bf5bda"
+      },
+      "build/shaderv3/cache/a1016da79d86e65387b8872f39412a3a7430d1d1aaa7f22a9fdb0ace8d6b0e3a.metallib": {
+        "mode": 33188,
+        "size": 3089,
+        "mtime_ns": 1793799951371424132,
+        "inode": 785669,
+        "sha256": "9cd7e9a544c053f6e6e9124d70d7bce42bdd915b0253d32d2140b8c82f4b1f5f"
+      },
+      "build/shaderv3/cache/f6cf7801f4993d196f523fedf014eecd3054eb34430858523fbe576c9e2f0b24.metallib": {
+        "mode": 33188,
+        "size": 4961,
+        "mtime_ns": 1793799981672417324,
+        "inode": 785866,
+        "sha256": "6c15a3d47139092b76c1055a9891874143a428a3123b97078e2bbe941320ac25"
+      },
+      "build/shaderv3/cache/02faa3554b8539f300a8b1d68f9dfd4f46ba4fa39084df23f860d501613af0b6.metallib": {
+        "mode": 33188,
+        "size": 6161,
+        "mtime_ns": 1793799950385399202,
+        "inode": 785598,
+        "sha256": "3f9baaf947a499bbce6c03fecc181b1b98b329fd5ee01d769884fb183b13a0a8"
+      },
+      "build/shaderv3/cache/7cc19fb053bfa2c03696a8df07a54687cd00e2a268e0a46384f897cf08d7eade.metallib": {
+        "mode": 33188,
+        "size": 7574,
+        "mtime_ns": 1793799980560255896,
+        "inode": 785788,
+        "sha256": "e31faacf1c4e93c728950ecfe47688cd9faecd68f63e68b55c42072f3a7632b4"
+      },
+      "build/shaderv3/cache/2589773d5496f9d8c90c8db45bf34b8099b335a073a1d61f8d0033eab3910063.metallib": {
+        "mode": 33188,
+        "size": 11057,
+        "mtime_ns": 1793799981454855391,
+        "inode": 785849,
+        "sha256": "4b98d6342da8be0bf1e5151864ee64ec59d8af810bcf1b0207f96f1d796ab462"
+      },
+      "build/shaderv3/cache/981b20670d11dc370a3f759f1fb73de58f4e1c73647e8264aabcb1d7d079dea3.metallib": {
+        "mode": 33188,
+        "size": 10513,
+        "mtime_ns": 1793799980397223873,
+        "inode": 785777,
+        "sha256": "54846df69bc9de284b2657f9b83f49dcece50c4b2a23a811ea92a4942343d473"
+      },
+      "build/shaderv3/cache/9f0266adc1ee2211896d600fddb203952a94b9c25fcc266d4e9dc49d20220e3e.metallib": {
+        "mode": 33188,
+        "size": 16385,
+        "mtime_ns": 1793799951602488615,
+        "inode": 785684,
+        "sha256": "ee8f55a27a4e308f36924fc48ebadcd126d52c7e0b18fa35150c4c4db175d98b"
+      },
+      "build/shaderv3/cache/d150b59ba67ad8c5c80778e8511c6e270febb0fbbea598f6b909078b4c736d14.metallib": {
+        "mode": 33188,
+        "size": 7377,
+        "mtime_ns": 1793799981259066306,
+        "inode": 785834,
+        "sha256": "f0b06b7ea971cc1da757af372db8ee026094bb3c535709c4b4192709c3f9020e"
+      },
+      "build/shaderv3/cache/a0b26b25693779c8d3f7c6ee8535d11d1d073236fcdc8a2365c9cbc047e6822a.metallib": {
+        "mode": 33188,
+        "size": 4225,
+        "mtime_ns": 1793799980062473407,
+        "inode": 785754,
+        "sha256": "1ae5d9fc94018e5d209f36440b7da555b1c2df13f9f84e5c1bd0395b797b0d06"
+      },
+      "build/shaderv3/cache/56ff9bf79370be4e8f5788ee10d09dcfb4f10d9067eab30c67e27a4b220eeed5.metallib": {
+        "mode": 33188,
+        "size": 5825,
+        "mtime_ns": 1793799980028038509,
+        "inode": 785751,
+        "sha256": "ce7d4c8214b94b9bf9e0df5b6a9c198063c9ed0adf12e9a94dc09caccecc15e3"
+      },
+      "build/shaderv3/cache/fbeca24a696d0900b53522020fdf60ffb9ee6cda6dc42fc44444ece03f79393f.metallib": {
+        "mode": 33188,
+        "size": 12449,
+        "mtime_ns": 1793799952301730109,
+        "inode": 785729,
+        "sha256": "bf78f3c8ba9db683cabc1fec5878a8793015e89bd5e0281cd5a70b4587a5c63a"
+      },
+      "build/shaderv3/cache/df381a261a2058e35383e4c2d9c2b0b673f3b5b05ec74b67e38433f3f3a9f79c.metallib": {
+        "mode": 33188,
+        "size": 13633,
+        "mtime_ns": 1793799981866258824,
+        "inode": 785875,
+        "sha256": "2292e95b1776bea700a55aa4f9a4054038e1220d2c932de46a1d187a3a87d322"
+      },
+      "build/shaderv3/cache/6c82d62ad24b75bbe879d7d554ccc46457605ba2193349b4e3b4d313fd06a52d.metallib": {
+        "mode": 33188,
+        "size": 4993,
+        "mtime_ns": 1793799951047525548,
+        "inode": 785652,
+        "sha256": "cc2115b306f0dcc0c0cbe7279f8a93b4d3fc2c179430ede80b468c2d4244dac3"
+      },
+      "build/shaderv3/cache/f6b9e84085a86256eef93f8fda64b166f6c0ffab76a098fde8c772607104ca3b.metallib": {
+        "mode": 33188,
+        "size": 14449,
+        "mtime_ns": 1793799981752100167,
+        "inode": 785868,
+        "sha256": "ca1ae0ceecaceacc8e78251c370bf43b8ace4c4b39f481c7b2b4b60476f5b990"
+      },
+      "build/shaderv3/cache/d2b4930f31cd890f8c4605f08d5714580af7a929d9b16d35833be266fd14d47f.metallib": {
+        "mode": 33188,
+        "size": 7009,
+        "mtime_ns": 1793799981017420233,
+        "inode": 785821,
+        "sha256": "0b802b6b502fa9fdc2a8d664457cc3f57244dfd10c60d1166e5049b5b732c660"
+      },
+      "build/shaderv3/cache/526c65b0f582537ffd7e6bd35ee8c69bfd4f41c2f4d4093fa53007b936840ce5.metallib": {
+        "mode": 33188,
+        "size": 11729,
+        "mtime_ns": 1793799950936427642,
+        "inode": 785646,
+        "sha256": "c830f2932b2245e402a7b772d8050022db57294ff5bed5a6938f705f379ec204"
+      },
+      "build/shaderv3/cache/d36f119731f72442d8c3f0ba39b122b13e863d8a5680b9a5a16f30dc9b35c0e8.metallib": {
+        "mode": 33188,
+        "size": 4273,
+        "mtime_ns": 1793799951842147437,
+        "inode": 785699,
+        "sha256": "6ec6fb742c85c38f2210706399684248870aa1dd64350c067649d44036ab5e97"
+      },
+      "build/shaderv3/cache/89f86a16d1088e5497cfb4ba5f13b678c9066ab8b14a791cfbff3bdc4356bb74.metallib": {
+        "mode": 33188,
+        "size": 6001,
+        "mtime_ns": 1793799979972294015,
+        "inode": 785744,
+        "sha256": "e0202e3387413d3e0412ab16c4f91f8beca40520b558156dde5c5574a3702e3b"
+      },
+      "build/shaderv3/cache/e666a0849fc4cfb59c698e2e8cd88afeb3b1885f208dc11afde5db183598e51c.metallib": {
+        "mode": 33188,
+        "size": 6258,
+        "mtime_ns": 1793799952218501680,
+        "inode": 785726,
+        "sha256": "4d0940a72b74327ea5c936d8e0360bce01ab5ff9cc710e2c91f43eb5e37d1932"
+      },
+      "build/shaderv3/cache/2310a2e442d721e8f981116d9352711e13efe886bdd7a2f451245b74f59a10d4.metallib": {
+        "mode": 33188,
+        "size": 7521,
+        "mtime_ns": 1793799950685065271,
+        "inode": 785626,
+        "sha256": "1f0676dfbf4407ee8e34ad3bbf3f7f286fc70842f48ca096b30326b26e46fadb"
+      },
+      "build/shaderv3/cache/9ad445fbdba3269b046ee5f9294ad06223cf0a2ab93c90b2e180b7c3b90b379e.metallib": {
+        "mode": 33188,
+        "size": 7405,
+        "mtime_ns": 1793799951321211475,
+        "inode": 785665,
+        "sha256": "e035cdca3f56bf98faa571238bf289b74f457ec8009d768c186667020c1d6a14"
+      },
+      "build/shaderv3/cache/3f84a368bb85de852b14fe9331b8c3e4a6593a4cb2a5a085afe5e52dcf422549.metallib": {
+        "mode": 33188,
+        "size": 9713,
+        "mtime_ns": 1793799950730174009,
+        "inode": 785631,
+        "sha256": "3a5f624ed2b8d1ff27f7ad7ce0a7ceb93db7e1fc5dbcf0e09055775c23d9325e"
+      },
+      "build/shaderv3/cache/e049ae188678aa9d4f43c0468e6730471a702b846db8a9b23a23866cbc566c09.metallib": {
+        "mode": 33188,
+        "size": 15505,
+        "mtime_ns": 1793799981344251361,
+        "inode": 785838,
+        "sha256": "a795f17c76fec8db0554d6263389f75260d6fc03375963aef2c8c8f2050019b9"
+      },
+      "build/shaderv3/cache/3a9486227a7ff1d761fac316786029419ec10f32db446627cf3ce1dfd1c41f37.metallib": {
+        "mode": 33188,
+        "size": 13303,
+        "mtime_ns": 1793799950860391177,
+        "inode": 785641,
+        "sha256": "26ee107e9934073e3076e8542256e2b36359192652190880a674c88ac8580b5e"
+      },
+      "build/shaderv3/cache/15fad2aa594edbc217ddc06cdbbc0541fd574a1136cb326edc005de499208290.metallib": {
+        "mode": 33188,
+        "size": 8769,
+        "mtime_ns": 1793799980783108206,
+        "inode": 785804,
+        "sha256": "e7cb47f0d27ef2cae7fd9c3b5ff7d717bcd6725ba611fa3b668da4aeafd0b5ce"
+      },
+      "build/shaderv3/cache/1e3bc9e0b9385f092f2ba5e91f12768c78f00dd7fee3e84a03814c5c975630f2.metallib": {
+        "mode": 33188,
+        "size": 12961,
+        "mtime_ns": 1793799980291621222,
+        "inode": 785768,
+        "sha256": "f5ad034a4cca7cbd890b4e2780c70f6915588559d9f31834076f33268c2fbbbd"
+      },
+      "build/shaderv3/cache/manifest.json": {
+        "mode": 33188,
+        "size": 303,
+        "mtime_ns": 1793799981997577492,
+        "inode": 785733,
+        "sha256": "6ce145c9d557fb09d9bea836078385c14361f37f630d59fb75c1cae7784171e6"
+      },
+      "build/shaderv3/cache/1cbf3ca745142998c3e954c82cea663b468b3ba51c5e32c5912ca0a727b18f8e.metallib": {
+        "mode": 33188,
+        "size": 11473,
+        "mtime_ns": 1793799950570935322,
+        "inode": 785615,
+        "sha256": "44ebd86fb448904d05a784c7cfa73afe3eae493be2c7cebc38d4397fdbced679"
+      },
+      "build/shaderv3/cache/2ebb09f9897d87ca7ca7e3148cccb373a772c5fa77ce20857514a80a1f9b8928.metallib": {
+        "mode": 33188,
+        "size": 4833,
+        "mtime_ns": 1793799980644129825,
+        "inode": 785796,
+        "sha256": "f63202665a68b28da5a64c96275fe55732cb2f42773a65c857a1306f6d36ea93"
+      },
+      "build/shaderv3/cache/8431702be60445be7184d2bf25f8b04072b3e36a7aa945a11f1ebe9095a9e433.metallib": {
+        "mode": 33188,
+        "size": 15969,
+        "mtime_ns": 1793799981899080303,
+        "inode": 785876,
+        "sha256": "fe2587795f16ddc21e713a8139a327118d2e94aa363c65aeb79851083ae749c1"
+      },
+      "build/shaderv3/cache/1db64b5e450e50d606d7b3f802f72be835bb3dd990d9a8daa6c2dfdf3a81dfb2.metallib": {
+        "mode": 33188,
+        "size": 11217,
+        "mtime_ns": 1793799980027143884,
+        "inode": 785750,
+        "sha256": "3fc1b437430362e37929b8ae53866f7e2a49e7fad152b881a059e6d7659cb900"
+      },
+      "build/shaderv3/cache/dc3b31e08aaa589e0c1920c67b2479c0fc9eb751aaa7a62a7adf7113c66bce32.metallib": {
+        "mode": 33188,
+        "size": 12289,
+        "mtime_ns": 1793799981546979701,
+        "inode": 785856,
+        "sha256": "e5634efb74a12f974f802001221ef53772d8ff4ed9b1400f2275638d01843f5b"
+      },
+      "build/shaderv3/cache/d3e036f44d6576be25cbb9d57a21fdd237a6b0ec557476aabdb4387588075ee8.metallib": {
+        "mode": 33188,
+        "size": 10865,
+        "mtime_ns": 1793799981182793632,
+        "inode": 785828,
+        "sha256": "d6d5b02d4f4992bf9753a66388ac5660ed1a4804d972c184acb829ca5e9da704"
+      },
+      "build/shaderv3/cache/d7192b0a1a8027789ca6b7e479a49cd54f79c7447cfc44ecad5d9c750c207f84.metallib": {
+        "mode": 33188,
+        "size": 12161,
+        "mtime_ns": 1793799952034710978,
+        "inode": 785718,
+        "sha256": "3eae840da7f04d72c05843069043285fadf06828438ac1333e49f66125e5e7a3"
+      },
+      "build/shaderv3/cache/1b32fc4eef558c61d2f1987ecdbc1bf20c9704dec625aa991de75f06a5d4b700.metallib": {
+        "mode": 33188,
+        "size": 3969,
+        "mtime_ns": 1793799981435446795,
+        "inode": 785847,
+        "sha256": "0d87d87a7dbb4c9db9ca75ff9d0fbb65959ddf9ad7ee7947f42ef71b7f40f11c"
+      },
+      "build/shaderv3/cache/c1b1089630e01827b877b89aaef1c9f8bbc20975bb90613bde5121c95972b425.metallib": {
+        "mode": 33188,
+        "size": 15585,
+        "mtime_ns": 1793799951927499159,
+        "inode": 785708,
+        "sha256": "519c526626c3f423c903bd8af339e54af4927b2281d6f4cc5d7d8655a7c640a4"
+      },
+      "build/shaderv3/cache/22e69eb2675be4a21610230d33fc89a0bd086ef82d8ead878d6a1aaf7f70c57f.metallib": {
+        "mode": 33188,
+        "size": 11265,
+        "mtime_ns": 1793799979975517392,
+        "inode": 785745,
+        "sha256": "48078777ec1dbc69061753b3b7e6087300d98b5c186b317f2bbcb255a6592d1d"
+      },
+      "build/shaderv3/cache/d4d50f4dcb00bdb5acb4424cf1af5c68a7c23512d90dcbbdf3d3cba4dbc9d045.metallib": {
+        "mode": 33188,
+        "size": 5121,
+        "mtime_ns": 1793799952105285440,
+        "inode": 785721,
+        "sha256": "9023539baa0ee8d66ce1731317c057c91021b7bc7f40e33052470e8e8059c005"
+      },
+      "build/shaderv3/cache/029571a178b2128dfdb0a64f2634a58c3fe59ccc4ce161bfe151630ccf9a9214.metallib": {
+        "mode": 33188,
+        "size": 6097,
+        "mtime_ns": 1793799981557489082,
+        "inode": 785858,
+        "sha256": "9feeab392c24a93d1606fa14b2c2461628557e1d728bb06a06026f85cd5fc92b"
+      },
+      "build/shaderv3/cache/a9779eabec5dc497e2ddc9e85ca45972161fe949617be52c8940417c4477bec3.metallib": {
+        "mode": 33188,
+        "size": 7201,
+        "mtime_ns": 1793799951443087137,
+        "inode": 785677,
+        "sha256": "9ccdbaf3d864547627b4c0789ee2d1b94fef6a439181a8b02ddfabddc71aa01f"
+      },
+      "build/shaderv3/cache/6d09f6a68afc161ee1619a43fc805259c40a225fad4fcd6e4e2f161b9ca9a0d0.metallib": {
+        "mode": 33188,
+        "size": 13441,
+        "mtime_ns": 1793799951266027606,
+        "inode": 785661,
+        "sha256": "a53081c6ef07afd623c2fc00635cda57dc2f69dcd1acd664496c49032f9c990e"
+      },
+      "build/shaderv3/cache/f80e4b780e5bec5cbd08a998d895366872b548e7b911782653f42fcb3c897dd6.metallib": {
+        "mode": 33188,
+        "size": 15633,
+        "mtime_ns": 1793799981244734213,
+        "inode": 785831,
+        "sha256": "66d215ea92b11ff939f06fcf0415b9aaf8a3b4a02ef718d950a70686b8dc0672"
+      },
+      "build/shaderv3/cache/1404cb31780f44e656f707bdd6cdf1f1628a491908d89d1df0fdae5e63ca1590.metallib": {
+        "mode": 33188,
+        "size": 7233,
+        "mtime_ns": 1793799980269306874,
+        "inode": 785766,
+        "sha256": "62628b8bef79ae27bd6b31ba31adb0a042f316c04e04268fc28bc0efc6086125"
+      },
+      "build/shaderv3/cache/c7bc7b21e1e9db71ad7ed57542680fa9be991556738db2b5012ddb1d754d7ce3.metallib": {
+        "mode": 33188,
+        "size": 12769,
+        "mtime_ns": 1793799951997124787,
+        "inode": 785714,
+        "sha256": "6a5733ad1ef32e1e28cd859982a7b4d97e521a6325dfde1aefe6453bb53c8b13"
+      },
+      "build/shaderv3/cache/fbe596caf7a8d0ff00037827b0e08aefdf4754f96a93160a9fb4dd0660558318.metallib": {
+        "mode": 33188,
+        "size": 16385,
+        "mtime_ns": 1793799952340041342,
+        "inode": 785731,
+        "sha256": "bbfee0f53164996d2478438365a5c1d3450487bb5819c37d105baf1f67fc5e67"
+      },
+      "build/shaderv3/cache/fb49bc8e892033540e650a1e7c6b9d635d49ceb27f1a1e2a4a12728915d5991b.metallib": {
+        "mode": 33188,
+        "size": 12113,
+        "mtime_ns": 1793799952210569675,
+        "inode": 785725,
+        "sha256": "276e5381e2de528cf9301e6eca431d015033864fc7527d32682b6188024c53be"
+      },
+      "build/shaderv3/cache/bdd7207b04abcc5b0d9e1e0192b09c140714e3baf2c0359600a96b8b73e4c182.metallib": {
+        "mode": 33188,
+        "size": 10545,
+        "mtime_ns": 1793799981375881590,
+        "inode": 785840,
+        "sha256": "3bd95ddfd943fc0402e4494c195db098e7f2df758a35895c68d74c234f1254a7"
+      },
+      "build/shaderv3/cache/8fc981e1f8cb9d70a6879370d11eb4b4d38d78e938013f1fceb9a801ba46513d.metallib": {
+        "mode": 33188,
+        "size": 7649,
+        "mtime_ns": 1793799951389615561,
+        "inode": 785672,
+        "sha256": "ab697df5e56b78ae040141fc47add14085281286aab059f8c254bf6d20707221"
+      },
+      "build/shaderv3/cache/5a028e73a68a23bf2214c013d544a7db6859df7675bbd22e0d9893a8fcfe9368.metallib": {
+        "mode": 33188,
+        "size": 7345,
+        "mtime_ns": 1793799980995885552,
+        "inode": 785820,
+        "sha256": "d0e1915faef0c15e33c30cc2c475424959ba4fe52b4ce01f92c94d70f2e4eb67"
+      },
+      "build/shaderv3/cache/ecaf6b87048ae303b112a29bd1b96e3489323538838785844c12f6084f04d56d.metallib": {
+        "mode": 33188,
+        "size": 14769,
+        "mtime_ns": 1793799952181207531,
+        "inode": 785723,
+        "sha256": "76d4020745c1549a8c0cc73debb28bd0785befab1377364e790d991819c572ac"
+      },
+      "build/shaderv3/cache/267bdb014b1133fd0385df66642675476d7b9313fd1be5f840df2422e44f00bc.metallib": {
+        "mode": 33188,
+        "size": 11729,
+        "mtime_ns": 1793799950591039960,
+        "inode": 785616,
+        "sha256": "3d7b1dbe3904eace8ba5a2c2edba0c95fab28f2ee49b5d5a7ba0297921eefde4"
+      },
+      "build/shaderv3/cache/304e730144df467e44885000aa1b97fbe86a23f97c79d7b5c76bbd01c8f21a94.metallib": {
+        "mode": 33188,
+        "size": 11489,
+        "mtime_ns": 1793799980607283093,
+        "inode": 785792,
+        "sha256": "34da2b21483e60b0cdae86737c4a859addbd968129a5c55d157990f15857c176"
+      },
+      "build/shaderv3/cache/49609aa37aa321e379e6db26d2d03ee1901668f58a19c56b464a05dfc920eef6.metallib": {
+        "mode": 33188,
+        "size": 12289,
+        "mtime_ns": 1793799980606666051,
+        "inode": 785791,
+        "sha256": "1539b9d4ef5de34a04dd67760c835d63a48b1a1a045c7ce55feb44de77eccc05"
+      },
+      "build/shaderv3/cache/25251ef8a53aa04eeaced7e629cf6a9c579d7c8aa5c3ff5c399d2b88f194f4ca.metallib": {
+        "mode": 33188,
+        "size": 10737,
+        "mtime_ns": 1793799950591386419,
+        "inode": 785618,
+        "sha256": "eae2062ef082de67186b0cd7f32f6c14ce2d2196b0255ecfa3700aadf6075aec"
+      },
+      "build/shaderv3/cache/153a4774760b8cd969b0d06876101f341128f4bc023342633804715da07779a5.metallib": {
+        "mode": 33188,
+        "size": 8593,
+        "mtime_ns": 1793799950385490036,
+        "inode": 785599,
+        "sha256": "bcc90e07d86a9d41e2b79f4dbb0b1b8f3de6999f99aadd870090be5a2c302589"
+      },
+      "build/shaderv3/cache/8138324073d07dc45b1132b476d20c7121fcf3f7afd475938b821c88c23f171b.metallib": {
+        "mode": 33188,
+        "size": 5889,
+        "mtime_ns": 1793799981077862272,
+        "inode": 785826,
+        "sha256": "5e7271810e87b74852788907154ea0095e88e53deb3d899d64866ae3f56e902f"
+      },
+      "build/shaderv3/cache/d1bfad4e441b484f48a4e4227660c608777af08bccfe4d73fa8e019e4999dbfd.metallib": {
+        "mode": 33188,
+        "size": 15185,
+        "mtime_ns": 1793799981551458995,
+        "inode": 785857,
+        "sha256": "0ba848567138f45f8f2e516690044e1f3d27a2e86f8e48f5b59ce536f8b7b4e8"
+      },
+      "build/shaderv3/cache/5f1184a5905aecde98ff43b67b9c312c628702df40daf38a6be130f95231e00d.metallib": {
+        "mode": 33188,
+        "size": 12961,
+        "mtime_ns": 1793799980873744890,
+        "inode": 785806,
+        "sha256": "14e3bb49210ad2842177ba6c4aacf698286d6c33a5508141984ff8e952cf8db9"
+      },
+      "build/shaderv3/cache/69a71332c8d3b11ea9a212a597b5410a409d0a2ada890a3a54caea59f0b118ad.metallib": {
+        "mode": 33188,
+        "size": 11217,
+        "mtime_ns": 1793799980162135263,
+        "inode": 785758,
+        "sha256": "d2bf8f2e42808d8d76da0215c05bb6b6b0a98d0d1890fd937af08f99ab510f12"
+      },
+      "build/shaderv3/cache/fe9c668cd88f69f8174748c107bfb7911008e1a61c426274b1c8ccd289be1913.metallib": {
+        "mode": 33188,
+        "size": 12065,
+        "mtime_ns": 1793799981863116447,
+        "inode": 785874,
+        "sha256": "7a0c01e44cadcd876853b20bf674ed79c0a9cdb76c12e7094af8fb621fbbb36f"
+      },
+      "build/shaderv3/cache/04cdc32fe853a42a1af0430a90c443bc3bfaae7204769f42e0d26a194b272383.metallib": {
+        "mode": 33188,
+        "size": 6465,
+        "mtime_ns": 1793799950390940998,
+        "inode": 785600,
+        "sha256": "de2f6d928a9db89686be2d5fb2e14a0b16441ec0a8fe5d2d4fccedca25985100"
+      },
+      "build/shaderv3/cache/a9abf85f6046948fd4634b8044c9a8198de6646bf0007ca01b46214f802a4fa5.metallib": {
+        "mode": 33188,
+        "size": 4497,
+        "mtime_ns": 1793799980412696383,
+        "inode": 785779,
+        "sha256": "ddb5e2f3922df38e74295a3850e70b8fb357732e1494a15e9ce57301160ff222"
+      },
+      "build/shaderv3/cache/17042ab72588aaa70387709ef1159de7b9496488bfa3cad95675d4273f700ca7.metallib": {
+        "mode": 33188,
+        "size": 13457,
+        "mtime_ns": 1793799950694495861,
+        "inode": 785628,
+        "sha256": "823af619c30babd57617df96226db7265010868a6c690a7401fe57ef9f53c133"
+      },
+      "build/shaderv3/cache/3d454d8852cc2234b26ed89524b6b50834bd7a8bd12d0ca9c57e78aa7670107b.metallib": {
+        "mode": 33188,
+        "size": 12113,
+        "mtime_ns": 1793799950839692288,
+        "inode": 785639,
+        "sha256": "35d2467f92ab70bc79aee7a14d6ff45670563bfe3c9167261bfdd53d6efd812d"
+      },
+      "build/shaderv3/cache/582121469df068a3f85531468cdc0d678146303db12cb75e4a0570cd0fb8cb32.metallib": {
+        "mode": 33188,
+        "size": 15793,
+        "mtime_ns": 1793799981766783218,
+        "inode": 785870,
+        "sha256": "65952940afb5abeb397ab1b5ea0727dfa063431dbd4c0b1ec24efd645d6cdb93"
+      },
+      "build/shaderv3/cache/da932cbb88f45f62d93cf2bcd529d83262f1878185045439606ef5670ab32e33.metallib": {
+        "mode": 33188,
+        "size": 3937,
+        "mtime_ns": 1793799951908444855,
+        "inode": 785706,
+        "sha256": "328286ccd543e17ecf54953fbfcd0757c584b9ddeb8d2433becbb18539a387b7"
+      },
+      "build/shaderv3/cache/aa62916a45b8345930e6a26dd1142f28ac4bff4b078a255ef982b8e6ed184e63.metallib": {
+        "mode": 33188,
+        "size": 4721,
+        "mtime_ns": 1793799951462937275,
+        "inode": 785678,
+        "sha256": "2e2c0e13e180427da0f6f02289237320aa714bd0369c579a58c4fa16fc50a8a1"
+      },
+      "build/shaderv3/cache/c51b846189832b871a3117573b9b0277702aa4feb9dc4578d433620c77d4300e.metallib": {
+        "mode": 33188,
+        "size": 2929,
+        "mtime_ns": 1793799980970437911,
+        "inode": 785817,
+        "sha256": "62644d383d03b0c384d83b9c5e749414d9cfacafe04e8338c7ba821fca1d40a0"
+      },
+      "build/shaderv3/cache/fb0ebf4554568763bfa2bcdcc58a308e82c71f023fe1739fa003ec0b1e6dbc37.metallib": {
+        "mode": 33188,
+        "size": 14241,
+        "mtime_ns": 1793799952301723526,
+        "inode": 785730,
+        "sha256": "007cdd72de9e1d82cc9dbbd07a1aba4924b953216e4b305c101553de23c98f23"
+      },
+      "build/shaderv3/cache/08e06912b667500885a0676d56eb17458b85a31e849643811dcc629d83639085.metallib": {
+        "mode": 33188,
+        "size": 4385,
+        "mtime_ns": 1793799950385395244,
+        "inode": 785597,
+        "sha256": "7ddfa200eb7d64d6739ddba044fd49d3e4b463855fdb8930cf8ec05a67b3bb92"
+      },
+      "build/shaderv3/cache/bd9c3717cb24616d8e04040a35ddf738c4b6ee2ff2dfdee8926c2920c7ad72cf.metallib": {
+        "mode": 33188,
+        "size": 15969,
+        "mtime_ns": 1793799981226250368,
+        "inode": 785830,
+        "sha256": "48671fdc9053ec38f5ecb1882a730283ec8014918252165d7e00b2bc5278c96f"
+      },
+      "build/shaderv3/cache/493aa5d4413824d662d10af97d55852833e234073dddf18bdf5b176ca7a90758.metallib": {
+        "mode": 33188,
+        "size": 12305,
+        "mtime_ns": 1793799980893544611,
+        "inode": 785807,
+        "sha256": "38bfd6a770176f2ba04463a78b804520a37494b47b9b869e50c69c55ef1423e9"
+      },
+      "build/shaderv3/cache/6cd84fead81b38c0dba7db019889bbe1f53b1e468ba7c1232ef30e12ede45036.metallib": {
+        "mode": 33188,
+        "size": 15649,
+        "mtime_ns": 1793799980478494009,
+        "inode": 785784,
+        "sha256": "bc4be069763e5f72f2861d52e7af191920a6ad8c22f961016a1d17bca2def2e3"
+      },
+      "build/shaderv3/cache/9a72648ce80174f58b83ba006584040468b65cbcf00ae4c8d2e0fa1142f3ba89.metallib": {
+        "mode": 33188,
+        "size": 6065,
+        "mtime_ns": 1793799951495381754,
+        "inode": 785681,
+        "sha256": "ad3a019f6312d68b3b59369fc1a87b22c84e8da083415006f26066a0e8909dde"
+      },
+      "build/shaderv3/cache/a6f0dbc8ab528b6567a5ab4635c724ea8cb12d186d5a62af035f08ddf5c2d199.metallib": {
+        "mode": 33188,
+        "size": 16033,
+        "mtime_ns": 1793799951676344413,
+        "inode": 785687,
+        "sha256": "ef7d7b412b9475c1d7458156bb18339d02cfd7af5f16f16223fc5ae03979653e"
+      },
+      "build/shaderv3/cache/0b24243e6ba1a6d2278e3410abbad81d3f3f8053780203255bfb0c22c92d04e6.metallib": {
+        "mode": 33188,
+        "size": 15633,
+        "mtime_ns": 1793799980198475661,
+        "inode": 785760,
+        "sha256": "8ae9cbc837ba6a0b1b38dc708cf4b7e2ee8e76c8442249f0c7da81b74790ec0b"
+      },
+      "build/shaderv3/cache/40072ebcf47638699db314009fdc58511d6a5da00f49f34fd96000af410ae589.metallib": {
+        "mode": 33188,
+        "size": 12769,
+        "mtime_ns": 1793799950982607131,
+        "inode": 785649,
+        "sha256": "233aa55716baf32f2d77a9267ea74c1a9f48b40cf093c8b995a8f8f42ebeef29"
+      },
+      "build/shaderv3/cache/13b00fe1ce61ad82aa5f28d5c8fb5edd785fd5000ecf94006901c3e0e30c876d.metallib": {
+        "mode": 33188,
+        "size": 12593,
+        "mtime_ns": 1793799980926160341,
+        "inode": 785812,
+        "sha256": "18fbfc7cce1512f9b29d5d2d1036ffdf411d6921739b7d0e246145e52d9f2e5c"
+      }
+    },
+    "build/main-entitlements.plist": {
+      "build/main-entitlements.plist": {
+        "mode": 33188,
+        "size": 3747,
+        "mtime_ns": 1790802324576122284,
+        "inode": 246693,
+        "sha256": "9b7c578e81372405e979c9a696191405d0e89c152e2c5910ac0808eb635ee2c8"
+      }
+    },
+    "build/temporal_probe": {
+      "build/temporal_probe": {
+        "mode": 33261,
+        "size": 51472,
+        "mtime_ns": 1792208707581146240,
+        "inode": 246695,
+        "sha256": "f401e798a88fe914e204ad66a852f95b3e6773bfd631b6f6ec0601a3eb1b28c3"
+      }
+    },
+    "build/ipad-console2.log": {
+      "build/ipad-console2.log": {
+        "mode": 33188,
+        "size": 791929,
+        "mtime_ns": 1792210340966566443,
+        "inode": 246696,
+        "sha256": "6ab009028fee63dd90049da8ae46f58cf497e13ebb2080b8b4161f15e475a368"
+      }
+    },
+    "build/m6-fp32-fma-20261110": {
+      "build/m6-fp32-fma-20261110": {
+        "mode": 16877,
+        "size": 288,
+        "mtime_ns": 1794286259262168309,
+        "inode": 1212704
+      },
+      "build/m6-fp32-fma-20261110/bench": {
+        "mode": 33261,
+        "size": 52824,
+        "mtime_ns": 1794286175143911911,
+        "inode": 1212729,
+        "sha256": "d25327462914ba7cfe775379e52a79586d9d2fb3b48536f089e7b90a90d12621"
+      },
+      "build/m6-fp32-fma-20261110/agx.txt": {
+        "mode": 33188,
+        "size": 0,
+        "mtime_ns": 1794286158279497325,
+        "inode": 1212720,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "build/m6-fp32-fma-20261110/results-with-frequency.txt": {
+        "mode": 33188,
+        "size": 24991,
+        "mtime_ns": 1794286260610723540,
+        "inode": 1212754,
+        "sha256": "c0ed089b75671af3582c0ad96ba1d4409d95b12b0d9e037674999aa34d120ecb"
+      },
+      "build/m6-fp32-fma-20261110/results.txt": {
+        "mode": 33188,
+        "size": 2559,
+        "mtime_ns": 1794286138964359343,
+        "inode": 1212710,
+        "sha256": "88998718a57d94eaa72edccdfd087e94ebbba4d29aca9dece873d550599b2e69"
+      },
+      "build/m6-fp32-fma-20261110/frequency-table.json": {
+        "mode": 33188,
+        "size": 1245,
+        "mtime_ns": 1794286190491599956,
+        "inode": 1212735,
+        "sha256": "5a7bbf5ea67b37b02139c3225fe0e1b3e8705a48e6d593fe823d385fc2a55f84"
+      },
+      "build/m6-fp32-fma-20261110/results-repeat.txt": {
+        "mode": 33188,
+        "size": 24991,
+        "mtime_ns": 1794286176440333110,
+        "inode": 1212730,
+        "sha256": "e2be40f2195fc5b72269e03f2a80c24815c8f5320266570dc12a2d4fb3fc6744"
+      },
+      "build/m6-fp32-fma-20261110/powermetrics.txt": {
+        "mode": 33188,
+        "size": 17385,
+        "mtime_ns": 1794286267786859725,
+        "inode": 1212749,
+        "sha256": "58cea823138d49f3f4bbc000526aedbc2ba812e754d96218346779abbe3a1fa6"
+      }
+    },
+    "build/MetalShaderOptions.dylib": {
+      "build/MetalShaderOptions.dylib": {
+        "mode": 33261,
+        "size": 299672,
+        "mtime_ns": 1793873463683593859,
+        "inode": 786654,
+        "sha256": "7a437601d990571afa32a0db9f24eff0731ef63d53165b972f8aa356fe8d19d3"
+      }
+    },
+    "build/sign-entitlements.plist": {
+      "build/sign-entitlements.plist": {
+        "mode": 33188,
+        "size": 3985,
+        "mtime_ns": 1790440911868525624,
+        "inode": 246725,
+        "sha256": "ca1f085bc289272e174e2ff4ab118b518ae6fbf48cf56420a2eab6dde07c6797"
+      }
+    },
+    "build/device": {
+      "build/device": {
+        "mode": 16877,
+        "size": 64,
+        "mtime_ns": 1791269300528993368,
+        "inode": 246726
+      }
+    },
+    "build/main-entitlements.xml": {
+      "build/main-entitlements.xml": {
+        "mode": 33188,
+        "size": 3985,
+        "mtime_ns": 1790802357151297450,
+        "inode": 246729,
+        "sha256": "ca1f085bc289272e174e2ff4ab118b518ae6fbf48cf56420a2eab6dde07c6797"
+      }
+    },
+    "build/ipad-census-20261025.log": {
+      "build/ipad-census-20261025.log": {
+        "mode": 33188,
+        "size": 940,
+        "mtime_ns": 1792931931451516883,
+        "inode": 548717,
+        "sha256": "b6cf7a8c517c550ef2611a208a853b95f1882e1e650603c03d9ea8231b8b3ec9"
+      }
+    },
+    "build/sign": {
+      "build/sign": {
+        "mode": 16877,
+        "size": 128,
+        "mtime_ns": 1790936075596150041,
+        "inode": 246730
+      },
+      "build/sign/key.pem": {
+        "mode": 33152,
+        "size": 1828,
+        "mtime_ns": 1790936075597106218,
+        "inode": 246731,
+        "sha256": "7f5f9e2433855ae9f147d2c51fe607bd4c437ef37cdb4a135caba8a56a0733d6"
+      },
+      "build/sign/cert.pem": {
+        "mode": 33152,
+        "size": 2309,
+        "mtime_ns": 1790936075591008544,
+        "inode": 246732,
+        "sha256": "2150b7981bac9fb56ad264e07f0ef4079b439c2936160e5d628f23f33eb335c3"
+      }
+    },
+    "build/.fl26129BF7": {
+      "build/.fl26129BF7": {
+        "mode": 33060,
+        "size": 0,
+        "mtime_ns": 1794533887808043424,
+        "inode": 1626463,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "build/m6-ioreg-frequency.txt": {
+      "build/m6-ioreg-frequency.txt": {
+        "mode": 33188,
+        "size": 56600,
+        "mtime_ns": 1794286025287583653,
+        "inode": 1212668,
+        "sha256": "c35adf13028f8c0097f8709e63430e2762c8ea797949046855a6bf49abedb63b"
+      }
+    },
+    "build/metal-hud-insights-20261110": {
+      "build/metal-hud-insights-20261110": {
+        "mode": 16877,
+        "size": 576,
+        "mtime_ns": 1794265409214197835,
+        "inode": 1212109
+      },
+      "build/metal-hud-insights-20261110/FramePacing-layout.json": {
+        "mode": 33188,
+        "size": 754,
+        "mtime_ns": 1794265204388476941,
+        "inode": 1212279,
+        "sha256": "f0a002936dd79d828eb800f2dbf88357feee3e4e100e81bc5df9c84c0c41595e"
+      },
+      "build/metal-hud-insights-20261110/provider-images.json": {
+        "mode": 33188,
+        "size": 152,
+        "mtime_ns": 1794263621700938086,
+        "inode": 1212209,
+        "sha256": "97231311476013bb7e163b231bd0614607dde50befe76c69f7842cd51cf62902"
+      },
+      "build/metal-hud-insights-20261110/MetalTools-strings.txt": {
+        "mode": 33188,
+        "size": 233163,
+        "mtime_ns": 1794263252588346882,
+        "inode": 1212120,
+        "sha256": "b55997c2f8420367266fb439eb1d7beccc4dca1b570f02db45c06cac69dd3168"
+      },
+      "build/metal-hud-insights-20261110/FramePacing-strings.txt": {
+        "mode": 33188,
+        "size": 72615,
+        "mtime_ns": 1794263628440415322,
+        "inode": 1212214,
+        "sha256": "3ff45dae050f74ac835774c0df438ee464c5289c956cb56a92ce684bab359bcb"
+      },
+      "build/metal-hud-insights-20261110/FramePacing-TEXT.bin": {
+        "mode": 33188,
+        "size": 244856,
+        "mtime_ns": 1794265204387243994,
+        "inode": 1212278,
+        "sha256": "00d59f7a07eb18039e51b5a4c82a3cca1ffe0970472affed14810ebca83502ec"
+      },
+      "build/metal-hud-insights-20261110/framepacing-disassemble.s": {
+        "mode": 33188,
+        "size": 115,
+        "mtime_ns": 1794265241527033727,
+        "inode": 1212289,
+        "sha256": "5620884895eac0cb8a39e6a82df81b64c50a459761ae90ba189b3e03ecc10332"
+      },
+      "build/metal-hud-insights-20261110/MetalTools-cfstrings.txt": {
+        "mode": 33188,
+        "size": 126709,
+        "mtime_ns": 1794263298593004460,
+        "inode": 1212140,
+        "sha256": "e63d6846a96854418feffdc66cd85b8b6cd4f8d84062667655ffcdb17f0d5da7"
+      },
+      "build/metal-hud-insights-20261110/framepacing-disassemble.o": {
+        "mode": 33188,
+        "size": 161344,
+        "mtime_ns": 1794265252248776145,
+        "inode": 1212294,
+        "sha256": "9466c5828c3bdb34df46eb96bc74136990cdb25dec5544e817224aadf5f21072"
+      },
+      "build/metal-hud-insights-20261110/compiler-branch-disassembly.txt": {
+        "mode": 33188,
+        "size": 2270,
+        "mtime_ns": 1794265409225312531,
+        "inode": 1212343,
+        "sha256": "33505eac88a03a499900103c1be083fd954216913b4302373e7f98f0e7e84ba6"
+      },
+      "build/metal-hud-insights-20261110/FramePacing-code.bin": {
+        "mode": 33188,
+        "size": 160964,
+        "mtime_ns": 1794265226629914355,
+        "inode": 1212284,
+        "sha256": "0705d52723e3e50d77dacf9824556eae5a20fe5138f4b4463e29bc640600f621"
+      },
+      "build/metal-hud-insights-20261110/service-methods.json": {
+        "mode": 33188,
+        "size": 11995,
+        "mtime_ns": 1794265341841922140,
+        "inode": 1212320,
+        "sha256": "32805a8b905bc9d938c85b54382d47639d6d450d16697ee4558be475448dbfdd"
+      },
+      "build/metal-hud-insights-20261110/perfcheck-strings.txt": {
+        "mode": 33188,
+        "size": 4755,
+        "mtime_ns": 1794263597099584294,
+        "inode": 1212199,
+        "sha256": "c92af0e3a104193f6aa6bf54b5486ac0676b064ddf0a3ea012527c83efb9b15a"
+      },
+      "build/metal-hud-insights-20261110/libMTLHud.dylib-cfstrings.txt": {
+        "mode": 33188,
+        "size": 24394,
+        "mtime_ns": 1794263298595226489,
+        "inode": 1212141,
+        "sha256": "55e0cdc71a6ba16fa6ae0b39564051e52c971a88c574e00737190064adcb499b"
+      },
+      "build/metal-hud-insights-20261110/MetalMetrics-strings.txt": {
+        "mode": 33188,
+        "size": 81,
+        "mtime_ns": 1794263327867266955,
+        "inode": 1212154,
+        "sha256": "8faa5ea29e574b38405b5b87954bd6dc949d6e358f262f2490e705480ea82b89"
+      },
+      "build/metal-hud-insights-20261110/Metal-strings.txt": {
+        "mode": 33188,
+        "size": 158270,
+        "mtime_ns": 1794263282606820822,
+        "inode": 1212135,
+        "sha256": "c7ea02c412f1f8edfda1b03b1447610e5b897e8c0767f4314ea4bf3c3a689d90"
+      },
+      "build/metal-hud-insights-20261110/hud-strings.txt": {
+        "mode": 33188,
+        "size": 33123,
+        "mtime_ns": 1794263230634895282,
+        "inode": 1212110,
+        "sha256": "1c21907fdbd2fdf4bddd897ad8322cf5e71e949f3a45d4688f2e4e3afcee07ec"
+      }
+    },
+    "build/Feather-2.9.0-signed.ipa": {
+      "build/Feather-2.9.0-signed.ipa": {
+        "mode": 33188,
+        "size": 14152938,
+        "mtime_ns": 1793469179619780235,
+        "inode": 709473,
+        "sha256": "eff971507d2691c7e40a2ea4209da3438fcccbbc0ad24ba67155fc7e1e46f2fd"
+      }
+    },
+    "tools/HStool": {
+      "tools/HStool": {
+        "mode": 16877,
+        "size": 2016,
+        "mtime_ns": 1794638638939880857,
+        "inode": 1144263
+      },
+      "tools/HStool/__pycache__": {
+        "mode": 16877,
+        "size": 1984,
+        "mtime_ns": 1794638705708903273,
+        "inode": 1626013
+      },
+      "tools/HStool/save.py": {
+        "mode": 33188,
+        "size": 11901,
+        "mtime_ns": 1794416556296551349,
+        "inode": 1613536,
+        "sha256": "2e099d6263c821797dc91e029a712ccdf659dcede8e818575d7c2feb96581520"
+      },
+      "tools/HStool/test_multicore.py": {
+        "mode": 33188,
+        "size": 5026,
+        "mtime_ns": 1794407521546464274,
+        "inode": 1612063,
+        "sha256": "1b36b84c02b557b431d20be4f17fe35cb974a2d771307d4c18562ce7ad7610c1"
+      },
+      "tools/HStool/research_shader_gaps.py": {
+        "mode": 33188,
+        "size": 3197,
+        "mtime_ns": 1794407401322856852,
+        "inode": 1612055,
+        "sha256": "85651daca862524353c3ebfe5b2dcda5edbfe31b4a0bd84802aeb4878c85ab5e"
+      },
+      "tools/HStool/pamt.py": {
+        "mode": 33188,
+        "size": 8359,
+        "mtime_ns": 1794040256120985121,
+        "inode": 1144269,
+        "sha256": "0013419906fc1144884e8f5cdda41d3d89024db3f179963e3bf8bbc917bd60ee"
+      },
+      "tools/HStool/test_air_dispatch.m": {
+        "mode": 33188,
+        "size": 8937,
+        "mtime_ns": 1794407272037968115,
+        "inode": 1612069,
+        "sha256": "c7d772e0df600a6a6210706bc4ca1959a0a4e16931f27bb377df89735d1788f1"
+      },
+      "tools/HStool/fp16_fma_bench.m": {
+        "mode": 33188,
+        "size": 195,
+        "mtime_ns": 1794407272037531029,
+        "inode": 1612067,
+        "sha256": "a42cb966df71f71b2be42ccc6d9d5eca1aa55c91af60c5c972b3cb0e81a401d1"
+      },
+      "tools/HStool/compatibility.py": {
+        "mode": 33188,
+        "size": 5553,
+        "mtime_ns": 1794638689216149358,
+        "inode": 1734167,
+        "sha256": "7427eb1ac11c7df2e803c30892393e46699b836af30dfb13d62c52b5d7e6dd79"
+      },
+      "tools/HStool/compare_f32.h": {
+        "mode": 33188,
+        "size": 720,
+        "mtime_ns": 1794407272037314904,
+        "inode": 1612065,
+        "sha256": "1b6afa226bbfc4b605e44601a12e160cf4a6fda900ecd0f9ad7d609f9d46b136"
+      },
+      "tools/HStool/trace_shader_readers.py": {
+        "mode": 33188,
+        "size": 4562,
+        "mtime_ns": 1794414698810546485,
+        "inode": 1613341,
+        "sha256": "d951904d0a8038e2ed718487f52b62dc660001df53dde45fe57cc65f824bb87b"
+      },
+      "tools/HStool/requirements.txt": {
+        "mode": 33188,
+        "size": 35,
+        "mtime_ns": 1794638474689996206,
+        "inode": 1734168,
+        "sha256": "c518aff882752760525cce2f7d0c87223a659b72e6dac329b45c93a0b4ca19c1"
+      },
+      "tools/HStool/make_fp16_bounded_color.py": {
+        "mode": 33188,
+        "size": 8299,
+        "mtime_ns": 1794407307116897986,
+        "inode": 1612049,
+        "sha256": "61617c475ff205f8d1445fd657686a568af47df9d51abf04734068b9de7f9c89"
+      },
+      "tools/HStool/save_challenges.py": {
+        "mode": 33188,
+        "size": 20617,
+        "mtime_ns": 1794491459488224508,
+        "inode": 1615229,
+        "sha256": "f88a64e2f684367bcfd882f53fff0dfd2934b784d9025095b0ba74fa7af579df"
+      },
+      "tools/HStool/inspect_air.py": {
+        "mode": 33188,
+        "size": 4188,
+        "mtime_ns": 1794405762624899070,
+        "inode": 1611613,
+        "sha256": "319f1286a981816d3f49644fb44303456bca0131cf88eb34dd957d0301e4eda4"
+      },
+      "tools/HStool/rebuild_air_experiment.py": {
+        "mode": 33188,
+        "size": 2062,
+        "mtime_ns": 1794407361927599501,
+        "inode": 1612054,
+        "sha256": "e1be3e10d21b2fba461278084f665fec148499f5f826ac64fffc83ff23041e84"
+      },
+      "tools/HStool/paz.py": {
+        "mode": 33188,
+        "size": 6397,
+        "mtime_ns": 1794638515972649118,
+        "inode": 1144270,
+        "sha256": "e0982343e97de58629086dd1bec46a1ab8e015d8442404c9ac20c649d1acef39"
+      },
+      "tools/HStool/_shader_workers.py": {
+        "mode": 33188,
+        "size": 5481,
+        "mtime_ns": 1794405547105207254,
+        "inode": 1611615,
+        "sha256": "b0419f2ec3d1ff6cef419453c9fda24127bc086d957ac028b7f42def5de59c1a"
+      },
+      "tools/HStool/paair_repack.py": {
+        "mode": 33188,
+        "size": 3018,
+        "mtime_ns": 1794416226116005642,
+        "inode": 1613919,
+        "sha256": "e26438b292f1565e14b3d6eea6e63c1f8d6bb05ead9c370a64de4d445bd58f17"
+      },
+      "tools/HStool/audit_fastmath_changes.py": {
+        "mode": 33188,
+        "size": 5199,
+        "mtime_ns": 1794407307116355610,
+        "inode": 1612045,
+        "sha256": "419d1dc7cb842ce43694685c068d2b40ff3fdaea5a8d6c92d8a452c0b95ddfd0"
+      },
+      "tools/HStool/fastmath_smoke.metal": {
+        "mode": 33188,
+        "size": 183,
+        "mtime_ns": 1794407272038568700,
+        "inode": 1612073,
+        "sha256": "0461c2794f86bc311066e9b07171a4400ec56ece8f5903b1f705d1e961b06713"
+      },
+      "tools/HStool/test_metalfx_exposure_zero.m": {
+        "mode": 33188,
+        "size": 6392,
+        "mtime_ns": 1794407272038334783,
+        "inode": 1612071,
+        "sha256": "96920d6122fb9cefaf2bdb0bb11112fbc0631d331919460eaa8bb132b51d5355"
+      },
+      "tools/HStool/save_artifacts.py": {
+        "mode": 33188,
+        "size": 12668,
+        "mtime_ns": 1794422086948573733,
+        "inode": 1614219,
+        "sha256": "5f6ade6a9275a548f207067df6b83d3a66f51c7364bd46861946742792e04656"
+      },
+      "tools/HStool/paair_roundtrip.py": {
+        "mode": 33188,
+        "size": 4780,
+        "mtime_ns": 1794638515972850619,
+        "inode": 1614895,
+        "sha256": "eb87a032ae7b797a377ab29db5680635d5d024c909792d859a4b10e3cd42eb50"
+      },
+      "tools/HStool/test_compare_f32.c": {
+        "mode": 33188,
+        "size": 3310,
+        "mtime_ns": 1794407272037419737,
+        "inode": 1612066,
+        "sha256": "2b668e29f5d967bc2d078047d28e46226ecca20aa79223543c9d9e07b0f55b57"
+      },
+      "tools/HStool/save_roundtrip.py": {
+        "mode": 33188,
+        "size": 5267,
+        "mtime_ns": 1794415106988940985,
+        "inode": 1613699,
+        "sha256": "d8a970f19f6b57fe9adffb2bf6030f54f0ec1e336f58e897164525c13f3ce52e"
+      },
+      "tools/HStool/__init__.py": {
+        "mode": 33188,
+        "size": 1395,
+        "mtime_ns": 1794638515972377117,
+        "inode": 1144264,
+        "sha256": "3f0b99a52ece9e07ba2034b48efe86a1e0699911d7cc0791020861fc6d044bad"
+      },
+      "tools/HStool/make_fp16_color_candidates.py": {
+        "mode": 33188,
+        "size": 8462,
+        "mtime_ns": 1794407307117020236,
+        "inode": 1612050,
+        "sha256": "c7bc364a02ccf6c4b6aa913f4e7fa25d4252f6bc5bf3a7641ef7555d4cedabff"
+      },
+      "tools/HStool/test_fp16_color_candidates.py": {
+        "mode": 33188,
+        "size": 1972,
+        "mtime_ns": 1794407272036850652,
+        "inode": 1612062,
+        "sha256": "fac4aca013f0cb29162bd9eb277e18789daf246a57aa535ef0bb3e9975b2d114"
+      },
+      "tools/HStool/paair_root.py": {
+        "mode": 33188,
+        "size": 5863,
+        "mtime_ns": 1794415430847877954,
+        "inode": 1613791,
+        "sha256": "d2655e62883ae93a383ca0803cd33c1492a4f2edc6e33e34e299d0899d5cd281"
+      },
+      "tools/HStool/test_fastmath_rewrite.py": {
+        "mode": 33188,
+        "size": 2355,
+        "mtime_ns": 1794407272036308441,
+        "inode": 1612060,
+        "sha256": "4a3d1d44b38459d4055aa1db0404dc6c83e96789dab228cb1e7a38f558df3f77"
+      },
+      "tools/HStool/trace_arm64_dataflow.py": {
+        "mode": 33188,
+        "size": 5211,
+        "mtime_ns": 1794414901049427225,
+        "inode": 1613643,
+        "sha256": "07e10f68f69678aaaf6c196fb58db7ee4d9023cdca36153649518169fe7e5a01"
+      },
+      "tools/HStool/fp32_fma_bench.m": {
+        "mode": 33188,
+        "size": 5581,
+        "mtime_ns": 1794407272037657113,
+        "inode": 1612068,
+        "sha256": "bd3b4306e1a8aff68e3674e0f3fc4339d2359a48feed8629145fc1389045a306"
+      },
+      "tools/HStool/select_compute_air.py": {
+        "mode": 33188,
+        "size": 3488,
+        "mtime_ns": 1794407401328074156,
+        "inode": 1612057,
+        "sha256": "f13b0d1aadbef613ff5a2da06942db256dbeca6c3a3e000602fdfb3add75804b"
+      },
+      "tools/HStool/test_all_air.py": {
+        "mode": 33188,
+        "size": 1845,
+        "mtime_ns": 1794407272036036398,
+        "inode": 1612059,
+        "sha256": "84c901b5998ec6f00bc1054e30c4d6fb0236ef2c16aa4fb7bad0906d0418ab6b"
+      },
+      "tools/HStool/compare_f32.c": {
+        "mode": 33188,
+        "size": 2118,
+        "mtime_ns": 1794407272037101903,
+        "inode": 1612064,
+        "sha256": "75d093a057438387c48d33ed24c17bc45d65e9c7155d66d8a820524ca1d5f474"
+      },
+      "tools/HStool/select_all_air.py": {
+        "mode": 33188,
+        "size": 5011,
+        "mtime_ns": 1794407401327863406,
+        "inode": 1612056,
+        "sha256": "7e1cd69f8d7c1177fb5ef61207425a265d1521ef71b3faf7f6f0029a638cd03a"
+      },
+      "tools/HStool/research_sealed_artifacts.py": {
+        "mode": 33188,
+        "size": 17912,
+        "mtime_ns": 1794423844067969116,
+        "inode": 1614942,
+        "sha256": "10dc07fe9f7edd9c4539863c0d42a9df0f85ae232312317d20490c453c59a3bb"
+      },
+      "tools/HStool/read_image_strings.py": {
+        "mode": 33188,
+        "size": 2156,
+        "mtime_ns": 1794407361927218958,
+        "inode": 1612053,
+        "sha256": "2b36d57e21f426e14cd9ac02589147d74484089a7e2814cf11506f703fb02d25"
+      },
+      "tools/HStool/inplace_probe.py": {
+        "mode": 33188,
+        "size": 11265,
+        "mtime_ns": 1794041845025268796,
+        "inode": 1144335,
+        "sha256": "001b371dc80f605beeb95970b14087dc1a61bee819f2a80103276e4be173817c"
+      },
+      "tools/HStool/crypto.py": {
+        "mode": 33188,
+        "size": 4905,
+        "mtime_ns": 1794040220988851565,
+        "inode": 1144267,
+        "sha256": "e6d2a5dfeee48350ef63ad9bb514548ab34003077ec75f46ff862c30f235b9ba"
+      },
+      "tools/HStool/_offline_cli.py": {
+        "mode": 33188,
+        "size": 3396,
+        "mtime_ns": 1794491223649541265,
+        "inode": 1612092,
+        "sha256": "3044203e422a131afb91a80aaec2a5f8bee62dc26595097da7ab2ccd80d6310c"
+      },
+      "tools/HStool/vfs.py": {
+        "mode": 33188,
+        "size": 3281,
+        "mtime_ns": 1794040240802173153,
+        "inode": 1144268,
+        "sha256": "e179ab85b1a6a9796b8cb15f296c0acee620bea7e98c34f59bd708d4afdc75f6"
+      },
+      "tools/HStool/test_fp16_bounded_color.py": {
+        "mode": 33188,
+        "size": 3794,
+        "mtime_ns": 1794407272036711984,
+        "inode": 1612061,
+        "sha256": "09e87d950b1ba8db5b642cdbddc14bd1982e334b3c72cd79000dcf87b5fa9d85"
+      },
+      "tools/HStool/try_fp16_mips.py": {
+        "mode": 33188,
+        "size": 4437,
+        "mtime_ns": 1794407307117869572,
+        "inode": 1612058,
+        "sha256": "fe866b79daf66a615d9ccca7836cf9256c80740ddacc8388af641a40b78faf60"
+      },
+      "tools/HStool/pathc.py": {
+        "mode": 33188,
+        "size": 4630,
+        "mtime_ns": 1794040317076660886,
+        "inode": 1144271,
+        "sha256": "dc303873a7dc25cce51742f0860717e6fbb9c74e3272289fe018141328543dde"
+      },
+      "tools/HStool/package_fastmath.py": {
+        "mode": 33188,
+        "size": 3657,
+        "mtime_ns": 1794407307117167862,
+        "inode": 1612051,
+        "sha256": "afd6271db51b25f978427827c9fd3edf71bb9f877a96b05f4f7de8fed0c83b91"
+      },
+      "tools/HStool/analyze_local_shaders.py": {
+        "mode": 33188,
+        "size": 4918,
+        "mtime_ns": 1794638515973100494,
+        "inode": 1611616,
+        "sha256": "27c678aa330030dd5de73308a571403ed634847158dffbea4f634678c43e151d"
+      },
+      "tools/HStool/package_link_optimized_candidates.py": {
+        "mode": 33188,
+        "size": 5992,
+        "mtime_ns": 1794407307117328320,
+        "inode": 1612052,
+        "sha256": "5f6f34bc9f7d9b0c83db06ab0c602ccf0619f6af18ad9be6ce72920f4ac5d0b8"
+      },
+      "tools/HStool/papgt.py": {
+        "mode": 33188,
+        "size": 7371,
+        "mtime_ns": 1794041130090145300,
+        "inode": 1144322,
+        "sha256": "0a63e6a8b8ec6e5f0dd40c41772f069878d2aa8b0a0d14c7cfeb79a9a4cf7bf7"
+      },
+      "tools/HStool/COMPATIBILITY.md": {
+        "mode": 33188,
+        "size": 2278,
+        "mtime_ns": 1794638638939938148,
+        "inode": 1734735,
+        "sha256": "feb4829357f01c5f406e4f8fb2ce1b7ffbcfaa3207da9945a5e45729ec91e690"
+      },
+      "tools/HStool/validate_air_library.m": {
+        "mode": 33188,
+        "size": 2181,
+        "mtime_ns": 1794407272038455200,
+        "inode": 1612072,
+        "sha256": "5fc4e83a925d297753e138f6eb8d3b1e1f7a9654112bf1221ade9dc5669ea0fd"
+      },
+      "tools/HStool/static_info.py": {
+        "mode": 33188,
+        "size": 3079,
+        "mtime_ns": 1794423856406467211,
+        "inode": 1614782,
+        "sha256": "76a8250a91d836adadc81819146d257d12407071b1d32d426a8ba01fd72c8ca1"
+      },
+      "tools/HStool/compare_shader_containers.py": {
+        "mode": 33188,
+        "size": 11501,
+        "mtime_ns": 1794411092879072391,
+        "inode": 1613120,
+        "sha256": "1783b606f4f55c58e0afb09cd7f04b76bbedbcd8972a2627b325554deadef39b"
+      },
+      "tools/HStool/build_metalfx_auto_zero_fix.py": {
+        "mode": 33188,
+        "size": 2722,
+        "mtime_ns": 1794407272032151007,
+        "inode": 1612047,
+        "sha256": "2989b971cd6f706ea78ecb78a395156680af15a63221f2f52bf7c16c105808e7"
+      },
+      "tools/HStool/trace_blob_calls.py": {
+        "mode": 33188,
+        "size": 1845,
+        "mtime_ns": 1794414578759527708,
+        "inode": 1613477,
+        "sha256": "e04e3ace9d99ec4ab3f2168832d409869cb7c829ab70cc43def261c87c32c3e8"
+      },
+      "tools/HStool/SAVE_READONLY.md": {
+        "mode": 33188,
+        "size": 12202,
+        "mtime_ns": 1794491415622676491,
+        "inode": 1613598,
+        "sha256": "10482346eeb7cdaa63c3a775c5e374d143a965d9d76bc6ca9835833efd58f468"
+      },
+      "tools/HStool/test_fp16_dispatch.m": {
+        "mode": 33188,
+        "size": 217,
+        "mtime_ns": 1794407272038223199,
+        "inode": 1612070,
+        "sha256": "5588108f399cb4bb8318726f148137abc2004192d3eb7de942724a2a08955eee"
+      },
+      "tools/HStool/__main__.py": {
+        "mode": 33188,
+        "size": 22788,
+        "mtime_ns": 1794638474689918539,
+        "inode": 1144272,
+        "sha256": "5addecbe8ae20598dbe4e0d183e43c9cdbc1d3ffdcd7fd56221c6b30941acf5e"
+      },
+      "tools/HStool/_multicore.py": {
+        "mode": 33188,
+        "size": 3890,
+        "mtime_ns": 1794405547104564127,
+        "inode": 1611614,
+        "sha256": "363d9bc4bab5bad85ef449595c386bb453280760121fb92a5f9468fffc000964"
+      },
+      "tools/HStool/diagnose_air_counts.py": {
+        "mode": 33188,
+        "size": 3922,
+        "mtime_ns": 1794407307116735902,
+        "inode": 1612048,
+        "sha256": "52aedda613f7fb4d2eb393726fa25113ca31391f47335ecfbdc86ef10b16a571"
+      },
+      "tools/HStool/batch_rebuild_air.py": {
+        "mode": 33188,
+        "size": 10117,
+        "mtime_ns": 1794407401328256740,
+        "inode": 1612046,
+        "sha256": "2935d001140adfc226f5d93d03d4ae129138769e504c80ebff243f0c75a71a18"
+      },
+      "tools/HStool/__pycache__/crypto.cpython-314.pyc": {
+        "mode": 33188,
+        "size": 9508,
+        "mtime_ns": 1794638407641190089,
+        "inode": 1734100,
+        "sha256": "61264645dc4cc5fc41ea76ef4c757103ab7cfc51783ef46a60ea807a56489b0e"
+      },
+      "tools/HStool/__pycache__/trace_arm64_dataflow.cpython-314.pyc": {
+        "mode": 33188,
+        "size": 10433,
+        "mtime_ns": 1794638575794859561,
+        "inode": 1734209,
+        "sha256": "4558f2e53e5d5b1959553a358cec62bc849982ec644427c743839355d8c8b26f"
+      },
+      "tools/HStool/__pycache__/save_artifacts.cpython-314.pyc": {
+        "mode": 33188,
+        "size": 18898,
+        "mtime_ns": 1794638574878231276,
+        "inode": 1734190,
+        "sha256": "2ae6fada9addb0374ed81c6e256771daf9181f41526a826b8970087c169440f9"
+      },
+      "tools/HStool/__pycache__/trace_arm64_dataflow.cpython-315.pyc": {
+        "mode": 33188,
+        "size": 10504,
+        "mtime_ns": 1794619854836317889,
+        "inode": 1731006,
+        "sha256": "0a1c9e91a233f453366fb6c355689383e57d57d18f8b6adcb4473f949ebe0446"
+      },
+      "tools/HStool/__pycache__/save_roundtrip.cpython-314.pyc": {
+        "mode": 33188,
+        "size": 9991,
+        "mtime_ns": 1794638574879146904,
+        "inode": 1734191,
+        "sha256": "6885623cbedb2f78d238cbb01154440ae54da04864e561a862ba8bd363bfb7dd"
+      },
+      "tools/HStool/__pycache__/crypto.cpython-315.pyc": {
+        "mode": 33188,
+        "size": 9670,
+        "mtime_ns": 1794512373417165238,
+        "inode": 1626071,
+        "sha256": "c0fbcb0dc0ec480eab9f17cc4242c0c4f35a32d9e7dbe5e5b5d776f887f28582"
+      },
+      "tools/HStool/__pycache__/pathc.cpython-315.pyc": {
+        "mode": 33188,
+        "size": 8627,
+        "mtime_ns": 1794512373425721437,
+        "inode": 1626074,
+        "sha256": "7ab0226449e7357a9cfd12cfbf2ab2153cad8ce597d801c137a24740091385b6"
+      },
+      "tools/HStool/__pycache__/save.cpython-314.pyc": {
+        "mode": 33188,
+        "size": 22716,
+        "mtime_ns": 1794638574876229770,
+        "inode": 1734189,
+        "sha256": "b6c513d37d3afbee6b197a7192b56ec8368f84b54797708ea40713e9d4952d49"
+      },
+      "tools/HStool/__pycache__/pathc.cpython-314.pyc": {
+        "mode": 33188,
+        "size": 8464,
+        "mtime_ns": 1794638407645021726,
+        "inode": 1734103,
+        "sha256": "8c76fa6477c0f807a247b5007a5c987646d547265e2fdc63d231b41598fa9471"
+      },
+      "tools/HStool/__pycache__/select_compute_air.cpython-314.pyc": {
+        "mode": 33188,
+        "size": 6880,
+        "mtime_ns": 1794638575051002799,
+        "inode": 1734195,
+        "sha256": "4c24de9cc43123561ae14ac122de0864f9d154acafa520e831de12406cf5e744"
+      },
+      "tools/HStool/__pycache__/try_fp16_mips.cpython-314.pyc": {
+        "mode": 33188,
+        "size": 8140,
+        "mtime_ns": 1794638575477420566,
+        "inode": 1734204,
+        "sha256": "75fd03d659d29a15712e6145a90b78c19ced4d603616a0b290345b1706583324"
+      },
+      "tools/HStool/__pycache__/read_image_strings.cpython-314.pyc": {
+        "mode": 33188,
+        "size": 4691,
+        "mtime_ns": 1794638575925274737,
+        "inode": 1734212,
+        "sha256": "2aa08c28ec515d861c91696869c94f7b23bd756982c49264b867cf28e8a76732"
+      },
+      "tools/HStool/__pycache__/audit_fastmath_changes.cpython-314.pyc": {
+        "mode": 33188,
+        "size": 11027,
+        "mtime_ns": 1794638575175555038,
+        "inode": 1734198,
+        "sha256": "7c6e7f9180aa9b0fe4b3e9100bcf7992e949c930590dbf7295487add64a51874"
+      },
+      "tools/HStool/__pycache__/_offline_cli.cpython-314.pyc": {
+        "mode": 33188,
+        "size": 4105,
+        "mtime_ns": 1794638407659381357,
+        "inode": 1734107,
+        "sha256": "3289d188ce2415a64f802d689e8de42499ca3ccfbf87855e315b3547b3cf805d"
+      },
+      "tools/HStool/__pycache__/vfs.cpython-314.pyc": {
+        "mode": 33188,
+        "size": 4981,
+        "mtime_ns": 1794638407641831674,
+        "inode": 1734101,
+        "sha256": "6b9c5e05684fe1d800a59740b67d415ed2480e2414f85039566277337d55b875"
+      },
+      "tools/HStool/__pycache__/vfs.cpython-315.pyc": {
+        "mode": 33188,
+        "size": 5084,
+        "mtime_ns": 1794512373417999862,
+        "inode": 1626072,
+        "sha256": "e7d6badcd25a7406c9c89531b85607283459dda04d1485755b648183971a1e62"
+      },
+      "tools/HStool/__pycache__/_offline_cli.cpython-315.pyc": {
+        "mode": 33188,
+        "size": 4110,
+        "mtime_ns": 1794512373440253547,
+        "inode": 1626076,
+        "sha256": "32f743282727d68c6a6d7fc0e3bbc320e03bf378632f3260cd37d1986a9e3cab"
+      },
+      "tools/HStool/__pycache__/analyze_local_shaders.cpython-315.pyc": {
+        "mode": 33188,
+        "size": 10506,
+        "mtime_ns": 1794512373451012911,
+        "inode": 1626077,
+        "sha256": "226fc7c2da693ca8c665cee0a87230cf1c5b59b64188c7bccc546ce1d703846d"
+      },
+      "tools/HStool/__pycache__/static_info.cpython-314.pyc": {
+        "mode": 33188,
+        "size": 7587,
+        "mtime_ns": 1794638574937657721,
+        "inode": 1734193,
+        "sha256": "a6123132ec7ba2e7646dac084db711817de304ce05db390ecfed5b0a37f84f62"
+      },
+      "tools/HStool/__pycache__/compare_shader_containers.cpython-314.pyc": {
+        "mode": 33188,
+        "size": 22289,
+        "mtime_ns": 1794638575711459456,
+        "inode": 1734207,
+        "sha256": "f05ba226055d05242a378fef9fc2ab8ac8263b83619de29b07dc898cd00763c7"
+      },
+      "tools/HStool/__pycache__/paair_root.cpython-315.pyc": {
+        "mode": 33188,
+        "size": 14454,
+        "mtime_ns": 1794637770655035614,
+        "inode": 1732631,
+        "sha256": "fa908b303dffd07dc7746db7d97a7a0d78296d353f13a9e0729d6fe5ba075538"
+      },
+      "tools/HStool/__pycache__/paair_root.cpython-314.pyc": {
+        "mode": 33188,
+        "size": 14295,
+        "mtime_ns": 1794638407688903120,
+        "inode": 1734110,
+        "sha256": "c9c3045b2f6be2e5c96b22e6c3d14b58406db6a7dc5e1d0df379f560739093e9"
+      },
+      "tools/HStool/__pycache__/save_challenges.cpython-314.pyc": {
+        "mode": 33188,
+        "size": 33025,
+        "mtime_ns": 1794638574870256875,
+        "inode": 1734188,
+        "sha256": "6a609e1a5c6635b6974c8d9845e1544ceb06ba51585ec6e0818a43f8fd77bcfc"
+      },
+      "tools/HStool/__pycache__/analyze_local_shaders.cpython-314.pyc": {
+        "mode": 33188,
+        "size": 10510,
+        "mtime_ns": 1794638574734982975,
+        "inode": 1734177,
+        "sha256": "5db361b43fb8f0acf2251dd5b57dbb3fa66f335100786392885bc64cd6c65285"
+      },
+      "tools/HStool/__pycache__/_shader_workers.cpython-315.pyc": {
+        "mode": 33188,
+        "size": 9325,
+        "mtime_ns": 1794512373478252592,
+        "inode": 1626078,
+        "sha256": "4d3fccbfd87871ba0df264437df58a9c6244cfec50deee69931fee1ec0f7ac43"
+      },
+      "tools/HStool/__pycache__/paair_repack.cpython-315.pyc": {
+        "mode": 33188,
+        "size": 5932,
+        "mtime_ns": 1794637770657294413,
+        "inode": 1732632,
+        "sha256": "08cf07f5ba816cea21d511c6e77ea4f0f7e63591bdff893bcb7399187b9d5425"
+      },
+      "tools/HStool/__pycache__/inspect_air.cpython-314.pyc": {
+        "mode": 33188,
+        "size": 6821,
+        "mtime_ns": 1794638574755136958,
+        "inode": 1734181,
+        "sha256": "c0555b9c9a182ef29cbeb2a3ce1c4c94b61dba157c962d454493d196dfee9b25"
+      },
+      "tools/HStool/__pycache__/inspect_air.cpython-315.pyc": {
+        "mode": 33188,
+        "size": 6858,
+        "mtime_ns": 1794512373479040883,
+        "inode": 1626079,
+        "sha256": "005a1903ff9e52551fe3c860f0e007c261c9938db7933e75cae3cb2c0a1c1420"
+      },
+      "tools/HStool/__pycache__/paair_repack.cpython-314.pyc": {
+        "mode": 33188,
+        "size": 5926,
+        "mtime_ns": 1794638407690625583,
+        "inode": 1734111,
+        "sha256": "baf9da95ace59425de61fe91b4b6b9ba07aa0a856f45d04362cc4f2513f00747"
+      },
+      "tools/HStool/__pycache__/batch_rebuild_air.cpython-314.pyc": {
+        "mode": 33188,
+        "size": 17190,
+        "mtime_ns": 1794638575103334428,
+        "inode": 1734197,
+        "sha256": "78e24145d478f8f5c5d3c1759f93d45176b6ed2bdeeade44ae6cbb4a33b4973d"
+      },
+      "tools/HStool/__pycache__/package_link_optimized_candidates.cpython-314.pyc": {
+        "mode": 33188,
+        "size": 11840,
+        "mtime_ns": 1794638575331010088,
+        "inode": 1734201,
+        "sha256": "2bd3e6c34cf7d9597f0ebae45697c9a1e8cc678c3a10a18219793a8cc5aa2d5c"
+      },
+      "tools/HStool/__pycache__/_shader_workers.cpython-314.pyc": {
+        "mode": 33188,
+        "size": 9203,
+        "mtime_ns": 1794638574754258038,
+        "inode": 1734180,
+        "sha256": "06adfdc45b477cc976dba2975484bd2a368d7f3336e17784f5530a42030190d3"
+      },
+      "tools/HStool/__pycache__/paz.cpython-315.pyc": {
+        "mode": 33188,
+        "size": 8781,
+        "mtime_ns": 1794512373428652309,
+        "inode": 1626075,
+        "sha256": "1fd932665cb863dce4b39a7d3bcfa6fd6946c66ed74f5fa8f91d2161e8531d8f"
+      },
+      "tools/HStool/__pycache__/paz.cpython-314.pyc": {
+        "mode": 33188,
+        "size": 9817,
+        "mtime_ns": 1794638574720937054,
+        "inode": 1734176,
+        "sha256": "bfae3dd3526c249d13c51cded9372774f095d9c18c11dc621d50758077b7b88a"
+      },
+      "tools/HStool/__pycache__/make_fp16_bounded_color.cpython-314.pyc": {
+        "mode": 33188,
+        "size": 15058,
+        "mtime_ns": 1794638575434361759,
+        "inode": 1734203,
+        "sha256": "8ed2a0d8391aff4e145d4ae5e62ba3c171578818c2a8a1326e292267a4dca4a7"
+      },
+      "tools/HStool/__pycache__/pamt.cpython-315.pyc": {
+        "mode": 33188,
+        "size": 15100,
+        "mtime_ns": 1794512373413280075,
+        "inode": 1626070,
+        "sha256": "0cfe9f27ceb00df93a67d86bea00f1ff781574dc876adada2aa6383331410e8c"
+      },
+      "tools/HStool/__pycache__/_multicore.cpython-315.pyc": {
+        "mode": 33188,
+        "size": 7326,
+        "mtime_ns": 1794509317867970001,
+        "inode": 1626018,
+        "sha256": "23639f935e161ce07dbbe023f517f8c10405d344e92344de58a7626f199991b0"
+      },
+      "tools/HStool/__pycache__/paair_roundtrip.cpython-315.pyc": {
+        "mode": 33188,
+        "size": 9813,
+        "mtime_ns": 1794637770628950904,
+        "inode": 1732630,
+        "sha256": "1ed40d9ead86fed4e22276d6228d84268885f23ed5c88b8e1c5e968eb8dc24be"
+      },
+      "tools/HStool/__pycache__/paair_roundtrip.cpython-314.pyc": {
+        "mode": 33188,
+        "size": 9781,
+        "mtime_ns": 1794638574784771846,
+        "inode": 1734185,
+        "sha256": "6c5a329eb5ccb01bdc5417f39659302362ab8bf719e946a652644798e6e033cc"
+      },
+      "tools/HStool/__pycache__/_multicore.cpython-314.pyc": {
+        "mode": 33188,
+        "size": 7252,
+        "mtime_ns": 1794638407667058465,
+        "inode": 1734109,
+        "sha256": "6c656f82cbf7aa8ddd52afe8edbef84c4e224c842a33a702619ba148a22e488a"
+      },
+      "tools/HStool/__pycache__/pamt.cpython-314.pyc": {
+        "mode": 33188,
+        "size": 14754,
+        "mtime_ns": 1794638407636768616,
+        "inode": 1734099,
+        "sha256": "2a2904a284219798cff87113211091980cf810c675ea03a021c87589abfd4c64"
+      },
+      "tools/HStool/__pycache__/research_sealed_artifacts.cpython-314.pyc": {
+        "mode": 33188,
+        "size": 29502,
+        "mtime_ns": 1794638574932116036,
+        "inode": 1734192,
+        "sha256": "05fd3758a0822aff0aef3299f6b98df7d257d74822218aee3373f8dbf675acb7"
+      },
+      "tools/HStool/__pycache__/make_fp16_color_candidates.cpython-314.pyc": {
+        "mode": 33188,
+        "size": 16675,
+        "mtime_ns": 1794638575381158043,
+        "inode": 1734202,
+        "sha256": "48ccc08d0dd7735cfcf5f911ab16beb836d5082bfab7862ed0b3a84ba1540207"
+      },
+      "tools/HStool/__pycache__/diagnose_air_counts.cpython-314.pyc": {
+        "mode": 33188,
+        "size": 9169,
+        "mtime_ns": 1794638575225229992,
+        "inode": 1734199,
+        "sha256": "e28327ef198f02aa533e6750c8fb213fdd8005a79ea0df37e05c837e680f3312"
+      },
+      "tools/HStool/__pycache__/rebuild_air_experiment.cpython-314.pyc": {
+        "mode": 33188,
+        "size": 3400,
+        "mtime_ns": 1794638575515754275,
+        "inode": 1734205,
+        "sha256": "cf7b92008350f0d0ed1a04122f3f46fd92382c0503ba8a2bb8b04d842f191b85"
+      },
+      "tools/HStool/__pycache__/__main__.cpython-315.pyc": {
+        "mode": 33188,
+        "size": 36341,
+        "mtime_ns": 1794512373408203997,
+        "inode": 1626069,
+        "sha256": "b81149028a10265972abe586bfdb6de013bc3e9ec52594bb0cce8149d79f6b2a"
+      },
+      "tools/HStool/__pycache__/papgt.cpython-314.pyc": {
+        "mode": 33188,
+        "size": 13251,
+        "mtime_ns": 1794638407643711722,
+        "inode": 1734102,
+        "sha256": "55804ee1afc878114987e23e285b443e7e941c8152f41e8736a81c870cddda5e"
+      },
+      "tools/HStool/__pycache__/select_all_air.cpython-314.pyc": {
+        "mode": 33188,
+        "size": 9723,
+        "mtime_ns": 1794638574991856439,
+        "inode": 1734194,
+        "sha256": "8ebd35a081fb0d1f4df52700ad9a79146415f4b59ce1be481f466ece5e4b57fb"
+      },
+      "tools/HStool/__pycache__/__init__.cpython-314.pyc": {
+        "mode": 33188,
+        "size": 1622,
+        "mtime_ns": 1794638574708928807,
+        "inode": 1734173,
+        "sha256": "7b154bfebc02bb83d1c9de23713843edb5206523c9c20d872a69ab7ab9e91e67"
+      },
+      "tools/HStool/__pycache__/papgt.cpython-315.pyc": {
+        "mode": 33188,
+        "size": 13645,
+        "mtime_ns": 1794512373423534856,
+        "inode": 1626073,
+        "sha256": "7577232c333dd2216c4c97a9d881d4a009befd8bdbcfea49dfac03b905fecc9a"
+      },
+      "tools/HStool/__pycache__/__init__.cpython-315.pyc": {
+        "mode": 33188,
+        "size": 1364,
+        "mtime_ns": 1794509317856199680,
+        "inode": 1626014,
+        "sha256": "037fa5f4554971d76bc7f3fe59ee0cbe4c1d4036b0a9413fe0bbec50ac45d399"
+      },
+      "tools/HStool/__pycache__/research_shader_gaps.cpython-314.pyc": {
+        "mode": 33188,
+        "size": 7011,
+        "mtime_ns": 1794638575551846101,
+        "inode": 1734206,
+        "sha256": "930cbe325b59bdaa30445b5149bb71a24e8589cfa365e6d0ea2c18486ac38dd9"
+      },
+      "tools/HStool/__pycache__/compatibility.cpython-314.pyc": {
+        "mode": 33188,
+        "size": 11721,
+        "mtime_ns": 1794638705708837398,
+        "inode": 1734742,
+        "sha256": "1abacba858b29ca1785eb11e9b1c67a310ce7b2ae0237ce42e491500e81340dd"
+      },
+      "tools/HStool/__pycache__/__main__.cpython-314.pyc": {
+        "mode": 33188,
+        "size": 36409,
+        "mtime_ns": 1794638574711943358,
+        "inode": 1734174,
+        "sha256": "86e724d87a528568ee27e5258b6c5468226ee9391322431fa4a91aa44e9db901"
+      },
+      "tools/HStool/__pycache__/trace_shader_readers.cpython-315.pyc": {
+        "mode": 33188,
+        "size": 8960,
+        "mtime_ns": 1794509317867197127,
+        "inode": 1626017,
+        "sha256": "a95abf8bec4f801f0cf521809399d1b05ff1487eb490019c287cf2457dcb7e4c"
+      },
+      "tools/HStool/__pycache__/trace_blob_calls.cpython-314.pyc": {
+        "mode": 33188,
+        "size": 4968,
+        "mtime_ns": 1794638575841010045,
+        "inode": 1734211,
+        "sha256": "57f3ec2c387840ab7701fbc47cdaa2fccf68f616d3de7a99205bbd950c6086db"
+      },
+      "tools/HStool/__pycache__/trace_blob_calls.cpython-315.pyc": {
+        "mode": 33188,
+        "size": 5018,
+        "mtime_ns": 1794509317857308803,
+        "inode": 1626015,
+        "sha256": "3978dbcb682eca5c2b4983e15d5f30c3ea646757478cc2c9383f5af0d834d47f"
+      },
+      "tools/HStool/__pycache__/trace_shader_readers.cpython-314.pyc": {
+        "mode": 33188,
+        "size": 8871,
+        "mtime_ns": 1794638575798510407,
+        "inode": 1734210,
+        "sha256": "7beb502b43eecf60c520731c1ed4401b0c8c9de86e89c01b483435b6f19ca2dc"
+      },
+      "tools/HStool/__pycache__/build_metalfx_auto_zero_fix.cpython-314.pyc": {
+        "mode": 33188,
+        "size": 4565,
+        "mtime_ns": 1794638575759825739,
+        "inode": 1734208,
+        "sha256": "e95ce7cb121aebe4ca31e114a02deb9efe49b51d76e1080970d533e127c04335"
+      },
+      "tools/HStool/__pycache__/package_fastmath.cpython-314.pyc": {
+        "mode": 33188,
+        "size": 7073,
+        "mtime_ns": 1794638575285185147,
+        "inode": 1734200,
+        "sha256": "0f1a001a35dc6fe58fe3e1585ff9d56a215ff0fc57ca50f9eb3057d3378bf1ac"
+      }
+    },
+    "tools/cd_plugin": {
+      "tools/cd_plugin": {
+        "mode": 16877,
+        "size": 1664,
+        "mtime_ns": 1794636651890393650,
+        "inode": 1144476
+      },
+      "tools/cd_plugin/__pycache__": {
+        "mode": 16877,
+        "size": 96,
+        "mtime_ns": 1794549791397512262,
+        "inode": 1626648
+      },
+      "tools/cd_plugin/async_ticket_fixture.h": {
+        "mode": 33188,
+        "size": 2102,
+        "mtime_ns": 1794619543796567921,
+        "inode": 1730978,
+        "sha256": "4a68873d59eded036bc53a24bf6e766f5f4d1cd3f0d91585708b9903305d4e11"
+      },
+      "tools/cd_plugin/test_async_render_proxy.m": {
+        "mode": 33188,
+        "size": 5491,
+        "mtime_ns": 1794621500641810854,
+        "inode": 1731057,
+        "sha256": "5344e00838d1ce6711e65c56b74872d184a147b51c5faccbe92c8b4311f3dcea"
+      },
+      "tools/cd_plugin/test_shader_trace.m": {
+        "mode": 33188,
+        "size": 4566,
+        "mtime_ns": 1794294916975270915,
+        "inode": 1575263,
+        "sha256": "ef953120fcedd64a8f6f19c1a7d570cb18f223178569440e3def56fd015d7751"
+      },
+      "tools/cd_plugin/METALLIB-CAPTURE.md": {
+        "mode": 33188,
+        "size": 2670,
+        "mtime_ns": 1794253483591029243,
+        "inode": 1175258,
+        "sha256": "c2274af3d62fda6357597c0ba894602ac9eff8d4a646c6a7d0ef0ca2f20096a1"
+      },
+      "tools/cd_plugin/test_fix_upscale_cap.py": {
+        "mode": 33188,
+        "size": 14191,
+        "mtime_ns": 1794636592398480792,
+        "inode": 1577827,
+        "sha256": "06ab70d0fbee2fa8436c40f25c23163fe3406d3213e162298a01908e3a99da23"
+      },
+      "tools/cd_plugin/read_exposure_live.py": {
+        "mode": 33188,
+        "size": 11764,
+        "mtime_ns": 1794390467227998370,
+        "inode": 1606515,
+        "sha256": "c5c076866916851152e42569c963ca2e1848ca9968987f13bb58ffda1fa6113d"
+      },
+      "tools/cd_plugin/async_render_proxy.h": {
+        "mode": 33188,
+        "size": 1186,
+        "mtime_ns": 1794621381195677373,
+        "inode": 1731053,
+        "sha256": "31eafc47e85b65784eaaa5439f4e9a8198384b112b5b5c56527665e53db33909"
+      },
+      "tools/cd_plugin/test_signal_chain_host.c": {
+        "mode": 33188,
+        "size": 1313,
+        "mtime_ns": 1794494315990184378,
+        "inode": 1616270,
+        "sha256": "202dd74c1a55d837718bd90a8c447e9bb21243c141929d8d7c05600620f8b61a"
+      },
+      "tools/cd_plugin/test_metalfx_auto_zero_fix.py": {
+        "mode": 33188,
+        "size": 3309,
+        "mtime_ns": 1794407307118017114,
+        "inode": 1610081,
+        "sha256": "546eed31156ced591bc7569f8ba664f6fa05bae324deac96e04de83b24a0edd5"
+      },
+      "tools/cd_plugin/test_hud_jitter_fix.py": {
+        "mode": 33188,
+        "size": 4944,
+        "mtime_ns": 1794326094889778416,
+        "inode": 1583274,
+        "sha256": "4b9544ae2e8e40d1cc6d3dd9b2bdea4a4bc35d7b21c13f16c9deaa390838931d"
+      },
+      "tools/cd_plugin/hud_jitter_fix.h": {
+        "mode": 33188,
+        "size": 4966,
+        "mtime_ns": 1794326014745516827,
+        "inode": 1583254,
+        "sha256": "3131f882589396eaa1f0453e76a547df33067651c3ec42aa6ea8dd734db9430d"
+      },
+      "tools/cd_plugin/menu_skip_control.py": {
+        "mode": 33188,
+        "size": 2144,
+        "mtime_ns": 1794549645350995068,
+        "inode": 1626644,
+        "sha256": "dc981c11d39b9e3aec594059b77429c95b6feeaef32f8d2b5c175e8d0d046563"
+      },
+      "tools/cd_plugin/test_mouse_guard.c": {
+        "mode": 33188,
+        "size": 478,
+        "mtime_ns": 1794292655123312183,
+        "inode": 1574841,
+        "sha256": "f000278e3c50c1494ab1366899505844da06c9b2db36ff9ff224f13b7a473185"
+      },
+      "tools/cd_plugin/test_menu_skip.m": {
+        "mode": 33188,
+        "size": 7163,
+        "mtime_ns": 1794549936957344801,
+        "inode": 1626638,
+        "sha256": "ea3d14a63af8f888fb870084cddab24aa66d8341a797e41ace702b2639b5165a"
+      },
+      "tools/cd_plugin/test_fps_limit.m": {
+        "mode": 33188,
+        "size": 1673,
+        "mtime_ns": 1794491271571183129,
+        "inode": 1615249,
+        "sha256": "c4198917b3ebd9e77763b6b4e69dc9cace5b1c4a3fdb072533eda47c0b4222d5"
+      },
+      "tools/cd_plugin/test_lldb_guard_host.c": {
+        "mode": 33188,
+        "size": 662,
+        "mtime_ns": 1794492583979255376,
+        "inode": 1615881,
+        "sha256": "17320dc514bb05a2e9a330181bab3efe346656e67e1c59ff0fb7e1af71d22274"
+      },
+      "tools/cd_plugin/test_exposure_independent.m": {
+        "mode": 33188,
+        "size": 1978,
+        "mtime_ns": 1794380942419296243,
+        "inode": 1606233,
+        "sha256": "c7b7f2276fdf8ca897e41433dc5e7d3c0c5e6a7d277d604a8e8cafd300c6660c"
+      },
+      "tools/cd_plugin/test_async_ticket_contract.m": {
+        "mode": 33188,
+        "size": 1847,
+        "mtime_ns": 1794619543796709713,
+        "inode": 1730980,
+        "sha256": "f65eb5a077f7fe6ea18dd8198b4739cafb22a88c78351b86f7f25bdec4c0c975"
+      },
+      "tools/cd_plugin/test_menu_skip.py": {
+        "mode": 33188,
+        "size": 4029,
+        "mtime_ns": 1794550181209023490,
+        "inode": 1626974,
+        "sha256": "38ca488b0af163818dcfc10ef9d9cbd54b17e78cdd33649534b69bb1d513aa88"
+      },
+      "tools/cd_plugin/run.sh": {
+        "mode": 33261,
+        "size": 11310,
+        "mtime_ns": 1794636629012167721,
+        "inode": 1144480,
+        "sha256": "ce8917bc0ad28afbdba7856e831e26f476742f7c5b815f32fe5cd71be9b31b00"
+      },
+      "tools/cd_plugin/async_render_proxy.m": {
+        "mode": 33188,
+        "size": 5758,
+        "mtime_ns": 1794621437187644009,
+        "inode": 1731054,
+        "sha256": "35821db9fbfe6c799c0429df1948a5b8d036b4d43f54ac186eafdbcc3a08962c"
+      },
+      "tools/cd_plugin/cd_plugin.dylib": {
+        "mode": 33261,
+        "size": 154544,
+        "mtime_ns": 1794491340101742572,
+        "inode": 1615706,
+        "sha256": "99ecf38d63f48d9772bc0a7402a37e475140dcb2305e819e0db020ea42ea6b2f"
+      },
+      "tools/cd_plugin/test_async_hosts.py": {
+        "mode": 33188,
+        "size": 2455,
+        "mtime_ns": 1794619565274428523,
+        "inode": 1730981,
+        "sha256": "419723970ad2ce1ba1b7290aefcc010a1f775984efeb14c416ba28d67189addf"
+      },
+      "tools/cd_plugin/test_lldb_guard.py": {
+        "mode": 33188,
+        "size": 4290,
+        "mtime_ns": 1794492676277870282,
+        "inode": 1615883,
+        "sha256": "33b4b8d1a1c2da8d19ca974ce078be8fdcebbc7d5bba6919db93e7ea05ccd6cc"
+      },
+      "tools/cd_plugin/build.sh": {
+        "mode": 33261,
+        "size": 797,
+        "mtime_ns": 1794326014745386576,
+        "inode": 1144479,
+        "sha256": "7b256a16c9ab3d4e00f2cac1813961d5e769ec3c01ac7084c25733643ecbdede"
+      },
+      "tools/cd_plugin/run_paair_test.py": {
+        "mode": 33188,
+        "size": 2818,
+        "mtime_ns": 1794493733817412977,
+        "inode": 1615872,
+        "sha256": "6a716366af0df3f7e1c2032828100b5dd029c455aae08503f98a4cb04222a36a"
+      },
+      "tools/cd_plugin/test_async_callbacks_host.c": {
+        "mode": 33188,
+        "size": 1565,
+        "mtime_ns": 1794494869097177274,
+        "inode": 1616451,
+        "sha256": "925a4fe55914b6b123805e2daabf73430059f6ac5ac4d0480bf4bf6fc26beb7f"
+      },
+      "tools/cd_plugin/test_async_proxy_launch.py": {
+        "mode": 33188,
+        "size": 2388,
+        "mtime_ns": 1794636651890558068,
+        "inode": 1731613,
+        "sha256": "1d67774df9628988eff41acf87bd0941153942240a03657c94b66913265efcb9"
+      },
+      "tools/cd_plugin/fps_limit.h": {
+        "mode": 33188,
+        "size": 3642,
+        "mtime_ns": 1794491326250727983,
+        "inode": 1615236,
+        "sha256": "246342e46fb7b156392bbbde4d388a6e4c4e8469abb7b610b790ac2c78d4c0c0"
+      },
+      "tools/cd_plugin/test_menu_skip_pso.m": {
+        "mode": 33188,
+        "size": 2342,
+        "mtime_ns": 1794550038367350439,
+        "inode": 1626646,
+        "sha256": "8a6661fb7096702a9da2a7f9630f21ad980e3d48fc7643db422e50c29c1df8bf"
+      },
+      "tools/cd_plugin/test_async_proxy.py": {
+        "mode": 33188,
+        "size": 2749,
+        "mtime_ns": 1794621500642206355,
+        "inode": 1731058,
+        "sha256": "8d80d9c8ff2811c2f9cd6261d22e8f499c9e569ad9553b261e1fe2b6709077f9"
+      },
+      "tools/cd_plugin/fix_upscale_cap.py": {
+        "mode": 33188,
+        "size": 4649,
+        "mtime_ns": 1794311352461660513,
+        "inode": 1577826,
+        "sha256": "f1af0493b425a9c0bdc27e5802aca63c30d957e17be9d55cbec53a2cdbdfe1e0"
+      },
+      "tools/cd_plugin/menu_skip.h": {
+        "mode": 33188,
+        "size": 13277,
+        "mtime_ns": 1794549975235562936,
+        "inode": 1626635,
+        "sha256": "26da6ee39b3e16a5a4ec5f446a3f43e91f47a698f8a9b9feb3ac134bb72e1d27"
+      },
+      "tools/cd_plugin/test_async_callbacks_worker.py": {
+        "mode": 33188,
+        "size": 4156,
+        "mtime_ns": 1794494951027553050,
+        "inode": 1616452,
+        "sha256": "c69f563be5ebed32e57a0b1bd69fa8d9f7cd93374d1a4c038b37d056f33bfb68"
+      },
+      "tools/cd_plugin/test_signal_chain_worker.py": {
+        "mode": 33188,
+        "size": 3554,
+        "mtime_ns": 1794494492764200771,
+        "inode": 1616271,
+        "sha256": "641707b84f8dc5f138ebeff791f632faa4206d09a6b2b03c7d6e684ee4a8c19d"
+      },
+      "tools/cd_plugin/lldb_test_guard.py": {
+        "mode": 33188,
+        "size": 8519,
+        "mtime_ns": 1794494999011786752,
+        "inode": 1615871,
+        "sha256": "e51f0acd49dfb95586d61b8772a23b97e32b6bcfd5e52a1bdce9dec49b47dafd"
+      },
+      "tools/cd_plugin/debug_upscale_startup.py": {
+        "mode": 33188,
+        "size": 15476,
+        "mtime_ns": 1794310702158239360,
+        "inode": 1577123,
+        "sha256": "326f310b057a643ffccd0f628c93078bd8a34ba3be35a11e26f2cfc04a8c74ed"
+      },
+      "tools/cd_plugin/test_async_render_pso.m": {
+        "mode": 33188,
+        "size": 4093,
+        "mtime_ns": 1794619461756786248,
+        "inode": 1720948,
+        "sha256": "5c15605a4705c484ce115c93ff183c4e431a4254750cbab35bcb5e7fcfb79c53"
+      },
+      "tools/cd_plugin/metalfx_auto_zero_fix.h": {
+        "mode": 33188,
+        "size": 7575,
+        "mtime_ns": 1794393136864766292,
+        "inode": 1609995,
+        "sha256": "757d97e78f671f442ca7286bcaa422cfc49c0353f70e1bb2e39ed6bb405e8f22"
+      },
+      "tools/cd_plugin/test_lldb_guard_worker.py": {
+        "mode": 33188,
+        "size": 1678,
+        "mtime_ns": 1794492676277821115,
+        "inode": 1615882,
+        "sha256": "c202f62ba5365487a5c78b9e5e4da523dc596a94bb63d22623e3a02189bb9fad"
+      },
+      "tools/cd_plugin/test_paair_live.py": {
+        "mode": 33188,
+        "size": 14293,
+        "mtime_ns": 1794495123470680385,
+        "inode": 1615765,
+        "sha256": "8eb6a77a0f5eb74169e5125cd77f5dbcf670522a198e59f3e16ea1ccd449c421"
+      },
+      "tools/cd_plugin/test_menu_skip_control.py": {
+        "mode": 33188,
+        "size": 1462,
+        "mtime_ns": 1794549848518967531,
+        "inode": 1626969,
+        "sha256": "557db61f592df67dfdd88d15c2862c932443acaaa107e22e8293f614aacaea46"
+      },
+      "tools/cd_plugin/hud_jitter_period.h": {
+        "mode": 33188,
+        "size": 1535,
+        "mtime_ns": 1794325979550922557,
+        "inode": 1583253,
+        "sha256": "0fe5c0b4478f4b7b80f851edb1bb36ed991c690e249c9384060f0c5e2d218e86"
+      },
+      "tools/cd_plugin/test_async_callbacks.py": {
+        "mode": 33188,
+        "size": 4212,
+        "mtime_ns": 1794494869098007443,
+        "inode": 1616453,
+        "sha256": "f783eff28f66ae68c03d479f4f7e7392046d51834174b3030382cdbf142257af"
+      },
+      "tools/cd_plugin/test_metallib_capture.m": {
+        "mode": 33188,
+        "size": 1867,
+        "mtime_ns": 1794251340885017740,
+        "inode": 1175208,
+        "sha256": "167c9a7d0e2df141cf96d89979c154d79ce24edfbcca35b3985f01e368d17719"
+      },
+      "tools/cd_plugin/test_signal_chain.py": {
+        "mode": 33188,
+        "size": 4787,
+        "mtime_ns": 1794494492769485082,
+        "inode": 1616276,
+        "sha256": "d12833b81fa66c231f96e682c651495b5ebd295c650cf296201d1094a695e2e4"
+      },
+      "tools/cd_plugin/async_proxy_launch.m": {
+        "mode": 33188,
+        "size": 5319,
+        "mtime_ns": 1794636459070481320,
+        "inode": 1731129,
+        "sha256": "da7843b92129b172c39e7fa4601df3878538859d4e16c7d218b39ef82ebb8d7e"
+      },
+      "tools/cd_plugin/cd_plugin.m": {
+        "mode": 33188,
+        "size": 172057,
+        "mtime_ns": 1794549467217809681,
+        "inode": 1146494,
+        "sha256": "ec1ae9610251d09ce27dcdd9b083abf6a9dc2cbba3229d20d52e577e0a846ddf"
+      },
+      "tools/cd_plugin/build_async_proxy.sh": {
+        "mode": 33188,
+        "size": 654,
+        "mtime_ns": 1794636459070848654,
+        "inode": 1731132,
+        "sha256": "ab9e8fda684a3b428dc8d3d962ce67e53b68a488756241462b3f6a8ac75c9165"
+      },
+      "tools/cd_plugin/__pycache__/fix_upscale_cap.cpython-315.pyc": {
+        "mode": 33188,
+        "size": 8682,
+        "mtime_ns": 1794549791397457178,
+        "inode": 1626649,
+        "sha256": "bb11b6cdac6685ae4263d3bd9431b792bc936cf218d73c53235e70d2d0901874"
+      }
+    },
+    "docs": {
+      "docs": {
+        "mode": 16877,
+        "size": 832,
+        "mtime_ns": 1794310299677002466,
+        "inode": 229335
+      },
+      "docs/cd-accelerate-output-analysis-20261110.md": {
+        "mode": 33188,
+        "size": 6175,
+        "mtime_ns": 1794256158094596239,
+        "inode": 1181637,
+        "sha256": "3a37930f679ac45e1ffa4dda9ef3348899058d8024981bfdd6ac2962c2f36532"
+      },
+      "docs/cd-air-ane-research-20261110.md": {
+        "mode": 33188,
+        "size": 5763,
+        "mtime_ns": 1794251457394675382,
+        "inode": 1177592,
+        "sha256": "e8cb7540b0c79b88deab8e091f3539fa9f38e21fdc3006f4389ec89c5ea49d52"
+      },
+      "docs/metalfx-temporal-takeover.md": {
+        "mode": 33188,
+        "size": 18146,
+        "mtime_ns": 1792914592776174764,
+        "inode": 229336,
+        "sha256": "2e9b041c1ff95b319fa76a9a2e17a8f40d435fe136042904e840811e4effe699"
+      },
+      "docs/metalfx-spatial-colorspace.md": {
+        "mode": 33188,
+        "size": 13656,
+        "mtime_ns": 1791543553490169883,
+        "inode": 229337,
+        "sha256": "0c6d1a1417a7f6c24023a2d784d046e2bcc1a6708503b6a4eae3492b0299edb1"
+      },
+      "docs/cd-metalfx-settings-persistence-20261110.md": {
+        "mode": 33188,
+        "size": 17874,
+        "mtime_ns": 1794310299677425506,
+        "inode": 1577747,
+        "sha256": "60a59124886557b02d27026df9636a3ec1ecc74fc94d2a410dc22b7d937692be"
+      },
+      "docs/cd-air-count-diagnosis-20261110.md": {
+        "mode": 33188,
+        "size": 6276,
+        "mtime_ns": 1794261930917792699,
+        "inode": 1210538,
+        "sha256": "3859a0d611bc0fc5c4fbb839c866974c75869cc361575b513669a3b912a4b452"
+      },
+      "docs/cd-fastmath-full-audit-20261110.md": {
+        "mode": 33188,
+        "size": 3303,
+        "mtime_ns": 1794297968687751710,
+        "inode": 1576480,
+        "sha256": "bb6e077615510fb5895c12da5f732f1692b993a6f624800b2efe1e83312477af"
+      },
+      "docs/cd-shader-runtime-gaps-20261110.md": {
+        "mode": 33188,
+        "size": 12324,
+        "mtime_ns": 1794298128324174373,
+        "inode": 1575149,
+        "sha256": "dedee150bcd9be3f1c8205453c683f056491b5906d479d7abc3cad078113267c"
+      },
+      "docs/cd-all-shader-fastmath-20261110.md": {
+        "mode": 33188,
+        "size": 6500,
+        "mtime_ns": 1794298128324043081,
+        "inode": 1368209,
+        "sha256": "df96639d7206f1d6e9308dc320096dfbe7c3e515f4e5a582e41c8d101f99c4e3"
+      },
+      "docs/cd-local-shaders-20261110.md": {
+        "mode": 33188,
+        "size": 4093,
+        "mtime_ns": 1794254511543571162,
+        "inode": 1180243,
+        "sha256": "c32e42967f64aae7025878ea305c284d173cf6c9b1da888cc7c5eea2ca5d78f2"
+      },
+      "docs/cd-fastmath-air-rebuild-20261110.md": {
+        "mode": 33188,
+        "size": 6419,
+        "mtime_ns": 1794254797615847295,
+        "inode": 1177766,
+        "sha256": "19a403f4945ec21c0ece05f34a60e49441f897936d6c765d6c3aed1081be2c02"
+      },
+      "docs/cd-fastmath-batch-20261110.md": {
+        "mode": 33188,
+        "size": 7798,
+        "mtime_ns": 1794254511543708495,
+        "inode": 1179178,
+        "sha256": "ddc0deb397c4fa54310f3c3d16d9444c955043c3ca68bd2b781f86549c863c28"
+      },
+      "docs/metal-hud-insights-20261110.md": {
+        "mode": 33188,
+        "size": 6744,
+        "mtime_ns": 1794265430567645115,
+        "inode": 1212164,
+        "sha256": "ca03e1dcf9c158dc9076cefa1061a6b1c80ba0fbe33fb3cf71621b3f9a157175"
+      },
+      "docs/yuanshen-modification-plan.md": {
+        "mode": 33188,
+        "size": 24897,
+        "mtime_ns": 1794504837095958599,
+        "inode": 229338,
+        "sha256": "d4dd4cdf8b50de57acd1574b1181c2d1db29e11bc46f794f743a6d51b39fc6c2"
+      },
+      "docs/cd-lightweight-fastmath-20261110.md": {
+        "mode": 33188,
+        "size": 2140,
+        "mtime_ns": 1794289820620268168,
+        "inode": 1209329,
+        "sha256": "05ad3518f5df80ef607d6285164489cbefc80d7727f07b6410853f6f6c92beb3"
+      },
+      "docs/cd-mouse-guard-alias-fix-20261110.md": {
+        "mode": 33188,
+        "size": 2606,
+        "mtime_ns": 1794292714400784008,
+        "inode": 1574883,
+        "sha256": "4836ea6b9b3ee18dbc74dece15ac1638ad587f461a181a63049388d4706bf167"
+      },
+      "docs/yuanshen-ipa-packaging-20261011.md": {
+        "mode": 33188,
+        "size": 36187,
+        "mtime_ns": 1793789891984783270,
+        "inode": 229339,
+        "sha256": "acd9abc4935d79533db6b43b1e94418bc91f3533c5ac85833e619c8bb3ff51ab"
+      },
+      "docs/scskiller-shader-prewarm-lessons-20261105.md": {
+        "mode": 33188,
+        "size": 8740,
+        "mtime_ns": 1793956877352799139,
+        "inode": 798350,
+        "sha256": "afa32d7badcf181982387dde8165f6140d2838337983bf0b2fa5ef8b91614f66"
+      },
+      "docs/m6-fp32-fma-measurement-20261110.md": {
+        "mode": 33188,
+        "size": 4396,
+        "mtime_ns": 1794286302532677903,
+        "inode": 1212740,
+        "sha256": "2e9eb4ba4b9e34762fa197f2095ad655612b8f31566a0b9b8a379638235f8447"
+      },
+      "docs/cp2077-ipad-port-notes-20261009.md": {
+        "mode": 33188,
+        "size": 32798,
+        "mtime_ns": 1793886496131482057,
+        "inode": 229340,
+        "sha256": "d99f663a1959bcf4289164b80a187f1e934b2314fc8917a3e1b2cdf22c923e34"
+      },
+      "docs/cd-shader-multicore-resume-20261110.md": {
+        "mode": 33188,
+        "size": 5077,
+        "mtime_ns": 1794254511543322870,
+        "inode": 1181572,
+        "sha256": "8e0463ec8dfd375fb71df134cc7ebe939d43fd2f8c73eed76fad72f053956483"
+      },
+      "docs/cd-gpu-flops-requirements-20261110.md": {
+        "mode": 33188,
+        "size": 2886,
+        "mtime_ns": 1794286302533019654,
+        "inode": 1212459,
+        "sha256": "5673dd31c2f889fd69a6cc2839c990fe84256b800dc566e8180958ad1adbafec"
+      },
+      "docs/cd-fastmath-closeout-20261110.md": {
+        "mode": 33188,
+        "size": 3123,
+        "mtime_ns": 1794298128329406407,
+        "inode": 1576504,
+        "sha256": "fbb1da585b33b1fc2ff4cca827c62016f47a63327da77d1fe9337fa4f6b68dd4"
+      },
+      "docs/cd-compute1024-20261110.md": {
+        "mode": 33188,
+        "size": 4473,
+        "mtime_ns": 1794259587991527459,
+        "inode": 1188624,
+        "sha256": "4a190d4f4ad4fd0ff522a6208814220379c8ab6ed225caee7ce8e123408b74ed"
+      }
+    },
+    "analysis": {
+      "analysis": {
+        "mode": 16877,
+        "size": 128,
+        "mtime_ns": 1794507070545765710,
+        "inode": 229191
+      },
+      "analysis/console-20261018-shader-cache": {
+        "mode": 16877,
+        "size": 256,
+        "mtime_ns": 1792329049075960966,
+        "inode": 457526
+      },
+      "analysis/metalfx": {
+        "mode": 16877,
+        "size": 160,
+        "mtime_ns": 1794507070545940878,
+        "inode": 229192
+      },
+      "analysis/console-20261018-shader-cache/emu-recon-20261018.log": {
+        "mode": 33188,
+        "size": 70050,
+        "mtime_ns": 1792323643000000000,
+        "inode": 458096,
+        "sha256": "aee48c70797a5eeff803fcd17983342ce5918aa8c71d160222e8f042a4eb1ca1"
+      },
+      "analysis/console-20261018-shader-cache/ys_console13.log": {
+        "mode": 33188,
+        "size": 401584,
+        "mtime_ns": 1792327743426412250,
+        "inode": 457527,
+        "sha256": "604189997ee374c3ede1c45e3ff9def4bce3816a9372452268a9121c0b56038e"
+      },
+      "analysis/console-20261018-shader-cache/README.md": {
+        "mode": 33188,
+        "size": 2029,
+        "mtime_ns": 1792327784989793703,
+        "inode": 457528,
+        "sha256": "da7342ca78a1cb231efcc971dd0541947f4d4484cff18c0cc9571d7d79328e5c"
+      },
+      "analysis/console-20261018-shader-cache/emu-compat-20261018.log": {
+        "mode": 33188,
+        "size": 12240,
+        "mtime_ns": 1792328532000000000,
+        "inode": 458097,
+        "sha256": "f11f977168cd8e4ff95b2a4fb8d5c8621e1650cafadf9c847aad027eb4ab8985"
+      },
+      "analysis/console-20261018-shader-cache/ys_console14_ios27.log": {
+        "mode": 33188,
+        "size": 417910,
+        "mtime_ns": 1792328346583899534,
+        "inode": 457534,
+        "sha256": "eb8de4ea9aff5cff54d44fa4f231d5fe01b7b96ce76e3fc0d80bd52762b8154d"
+      },
+      "analysis/console-20261018-shader-cache/ys_console15_player_mode.log": {
+        "mode": 33188,
+        "size": 410922,
+        "mtime_ns": 1792328602915713618,
+        "inode": 457936,
+        "sha256": "7cbd97f30d88f8ed24210d704c4b7995254d0aa1741c0d59f5d752329a09feb5"
+      },
+      "analysis/metalfx/metallib-src": {
+        "mode": 16872,
+        "size": 64,
+        "mtime_ns": 1792135673920470834,
+        "inode": 229193
+      },
+      "analysis/metalfx/Resources": {
+        "mode": 16877,
+        "size": 672,
+        "mtime_ns": 1794507070546072212,
+        "inode": 229194
+      },
+      "analysis/metalfx/metallib-ir.ll": {
+        "mode": 33188,
+        "size": 5714256,
+        "mtime_ns": 1792135716376291275,
+        "inode": 229261,
+        "sha256": "2d2497d6db0b36492054c2225119bea7fc47b6516b2fcc79b87b6cd0b1702262"
+      },
+      "analysis/metalfx/Resources/ubf_ane.mtlpackage": {
+        "mode": 16877,
+        "size": 128,
+        "mtime_ns": 1792134204518762469,
+        "inode": 229195
+      },
+      "analysis/metalfx/Resources/dbf.mtlpackage": {
+        "mode": 16877,
+        "size": 128,
+        "mtime_ns": 1792134204537009358,
+        "inode": 229205
+      },
+      "analysis/metalfx/Resources/dbf_ane.mtlpackage": {
+        "mode": 16877,
+        "size": 128,
+        "mtime_ns": 1792134204547751904,
+        "inode": 229214
+      },
+      "analysis/metalfx/Resources/BridgeSupport": {
+        "mode": 16877,
+        "size": 128,
+        "mtime_ns": 1792134204549860954,
+        "inode": 229221
+      },
+      "analysis/metalfx/Resources/brnet_ane.mtlpackage": {
+        "mode": 16877,
+        "size": 128,
+        "mtime_ns": 1792134204552360773,
+        "inode": 229225
+      },
+      "analysis/metalfx/Resources/sacneh.mtlpackage": {
+        "mode": 16877,
+        "size": 128,
+        "mtime_ns": 1792134204557492018,
+        "inode": 229234
+      },
+      "analysis/metalfx/Resources/brnet.mtlpackage": {
+        "mode": 16877,
+        "size": 128,
+        "mtime_ns": 1792134204562622547,
+        "inode": 229244
+      },
+      "analysis/metalfx/Resources/ubf.mtlpackage": {
+        "mode": 16877,
+        "size": 128,
+        "mtime_ns": 1792134204567078352,
+        "inode": 229254
+      },
+      "analysis/metalfx/Resources/default.metallib": {
+        "mode": 33188,
+        "size": 1314644,
+        "mtime_ns": 1792134204534155965,
+        "inode": 229203,
+        "sha256": "9cb63dc0f7805f91e41d512ceb70ba081ab6f9bcd3a9747816bc44f4465667f7"
+      },
+      "analysis/metalfx/Resources/emit_sacneh_constants.dat": {
+        "mode": 33188,
+        "size": 200,
+        "mtime_ns": 1792134204536461830,
+        "inode": 229204,
+        "sha256": "4e308ad9fc8450ee8b016226ec5980fc3f1d6366632e2dfd544868fd612171e1"
+      },
+      "analysis/metalfx/Resources/emit_tbbrnet_nhwc_q_constants.dat": {
+        "mode": 33188,
+        "size": 288576,
+        "mtime_ns": 1792134204543213606,
+        "inode": 229212,
+        "sha256": "9250a45553b53a0d16c10e04683d884ffe4e99b3abeb98fb0c3ef99b98064bf0"
+      },
+      "analysis/metalfx/Resources/emit_sbbrnet_nhwc_q_constants.dat": {
+        "mode": 33188,
+        "size": 26560,
+        "mtime_ns": 1792134204547370076,
+        "inode": 229213,
+        "sha256": "4a268b0cf3722f2e46aff771557f8fa9426bcf621be692cd18231e1f21c3f665"
+      },
+      "analysis/metalfx/Resources/emit_v41_nhwc_constants.dat": {
+        "mode": 33188,
+        "size": 169136,
+        "mtime_ns": 1792134204552134991,
+        "inode": 229224,
+        "sha256": "ec536c843e54fafa7b589a8892093b959328823fde9a4f4aea8a649faa60d87b"
+      },
+      "analysis/metalfx/Resources/emit_v41_nchw_constants.dat": {
+        "mode": 33188,
+        "size": 169088,
+        "mtime_ns": 1792134204557125092,
+        "inode": 229233,
+        "sha256": "810b4f7b1bd4a66709238f713cd2063d93aa3e923a0d89628c62d2a75c30c3e6"
+      },
+      "analysis/metalfx/Resources/emit_ubfnet_v3_2_constants.dat": {
+        "mode": 33188,
+        "size": 305272,
+        "mtime_ns": 1792134204560055256,
+        "inode": 229241,
+        "sha256": "cefc8d885886dbdc2980c787975e72068896d5e6ea786a3b3c8ddb1779b928a3"
+      },
+      "analysis/metalfx/Resources/emit_v35_constants.dat": {
+        "mode": 33188,
+        "size": 156832,
+        "mtime_ns": 1792134204561826348,
+        "inode": 229242,
+        "sha256": "8e1b7a8d6793dc1cb615a33391794369b352f0e5b1b64ddcbafce4aa28634f24"
+      },
+      "analysis/metalfx/Resources/emit_dbfnet_v3_2_constants.dat": {
+        "mode": 33188,
+        "size": 399374,
+        "mtime_ns": 1792134204562386155,
+        "inode": 229243,
+        "sha256": "dc2e0ba7ca0897fee7d4f2c2a6bafe4762a8540801cfcd4e1819b3505865dfaf"
+      },
+      "analysis/metalfx/Resources/Info.plist": {
+        "mode": 33188,
+        "size": 1396,
+        "mtime_ns": 1792134204566630483,
+        "inode": 229252,
+        "sha256": "3d10eadc30d0246809c75b3cdcd4e1a4d01e549fc94d86762850ba57543f2c04"
+      },
+      "analysis/metalfx/Resources/version.plist": {
+        "mode": 33188,
+        "size": 457,
+        "mtime_ns": 1792134204566857338,
+        "inode": 229253,
+        "sha256": "18de9e33ccb48492ef839502835237bc642e006aaa0228220a406119b9d14e44"
+      },
+      "analysis/metalfx/Resources/ubf_ane.mtlpackage/library.mpsgraphpackage": {
+        "mode": 16877,
+        "size": 224,
+        "mtime_ns": 1792134204520773768,
+        "inode": 229197
+      },
+      "analysis/metalfx/Resources/ubf_ane.mtlpackage/manifest.json": {
+        "mode": 33188,
+        "size": 211,
+        "mtime_ns": 1792134204518676639,
+        "inode": 229196,
+        "sha256": "1c4f0636584179fdaa2c5b22dd9c3d2f5572aa7d770f6a48b1b2ef93c540da33"
+      },
+      "analysis/metalfx/Resources/ubf_ane.mtlpackage/library.mpsgraphpackage/model_0.mpsgraph": {
+        "mode": 33188,
+        "size": 4154,
+        "mtime_ns": 1792134204519611716,
+        "inode": 229198,
+        "sha256": "485d4b34f4d45f280bb1226174cb547abdf2c7bc59612e87a5c80c825ead5195"
+      },
+      "analysis/metalfx/Resources/ubf_ane.mtlpackage/library.mpsgraphpackage/model_1.mpsgraph": {
+        "mode": 33188,
+        "size": 5320,
+        "mtime_ns": 1792134204520004272,
+        "inode": 229199,
+        "sha256": "c804924d6dc1b6492ea3912378836a25a8181ea95e8649d68061cc42d187977d"
+      },
+      "analysis/metalfx/Resources/ubf_ane.mtlpackage/library.mpsgraphpackage/reflection.fb": {
+        "mode": 33188,
+        "size": 212,
+        "mtime_ns": 1792134204520453215,
+        "inode": 229200,
+        "sha256": "e2da96e786251e2f5c4ddb6fbf160a1ccdf3c76a426f06ea4586221af010ef4a"
+      },
+      "analysis/metalfx/Resources/ubf_ane.mtlpackage/library.mpsgraphpackage/manifest.plist": {
+        "mode": 33188,
+        "size": 2524,
+        "mtime_ns": 1792134204520690441,
+        "inode": 229201,
+        "sha256": "cf6da8c54d50b1643e2db2da52d156712aceec0580e710e17231d5c46df30923"
+      },
+      "analysis/metalfx/Resources/ubf_ane.mtlpackage/library.mpsgraphpackage/resources.bin": {
+        "mode": 33188,
+        "size": 304860,
+        "mtime_ns": 1792134204523062825,
+        "inode": 229202,
+        "sha256": "892d06105957f395c414a99ed3b017f5a327f8a1c87bb31cb5b1b30cdd8130e0"
+      },
+      "analysis/metalfx/Resources/dbf.mtlpackage/library.mpsgraphpackage": {
+        "mode": 16877,
+        "size": 192,
+        "mtime_ns": 1792134204538465381,
+        "inode": 229207
+      },
+      "analysis/metalfx/Resources/dbf.mtlpackage/manifest.json": {
+        "mode": 33188,
+        "size": 211,
+        "mtime_ns": 1792134204536927819,
+        "inode": 229206,
+        "sha256": "1c4f0636584179fdaa2c5b22dd9c3d2f5572aa7d770f6a48b1b2ef93c540da33"
+      },
+      "analysis/metalfx/Resources/dbf.mtlpackage/library.mpsgraphpackage/model_0.mpsgraph": {
+        "mode": 33188,
+        "size": 3730,
+        "mtime_ns": 1792134204537374973,
+        "inode": 229208,
+        "sha256": "89a8ae22edfc1e95e01e58ae5aa3aa0db420ec7c2204f056c00218456030e961"
+      },
+      "analysis/metalfx/Resources/dbf.mtlpackage/library.mpsgraphpackage/reflection.fb": {
+        "mode": 33188,
+        "size": 212,
+        "mtime_ns": 1792134204538099647,
+        "inode": 229209,
+        "sha256": "e064324568ab3ea5fda7fc88b7087e6572589e7ed25a34447f589b726a583516"
+      },
+      "analysis/metalfx/Resources/dbf.mtlpackage/library.mpsgraphpackage/manifest.plist": {
+        "mode": 33188,
+        "size": 2792,
+        "mtime_ns": 1792134204538377047,
+        "inode": 229210,
+        "sha256": "56688a6decaf0ba81eb46cd943acf0cec8488344f56bdb3cd8f83be3bdca9ddb"
+      },
+      "analysis/metalfx/Resources/dbf.mtlpackage/library.mpsgraphpackage/resources.bin": {
+        "mode": 33188,
+        "size": 399086,
+        "mtime_ns": 1792134204540181160,
+        "inode": 229211,
+        "sha256": "5ca84191e8c085054b5f51c63b42a015a7f0fa05b525ca2ca818fc5e63722b34"
+      },
+      "analysis/metalfx/Resources/dbf_ane.mtlpackage/library.mpsgraphpackage": {
+        "mode": 16877,
+        "size": 192,
+        "mtime_ns": 1792134204548873305,
+        "inode": 229216
+      },
+      "analysis/metalfx/Resources/dbf_ane.mtlpackage/manifest.json": {
+        "mode": 33188,
+        "size": 211,
+        "mtime_ns": 1792134204547564626,
+        "inode": 229215,
+        "sha256": "1c4f0636584179fdaa2c5b22dd9c3d2f5572aa7d770f6a48b1b2ef93c540da33"
+      },
+      "analysis/metalfx/Resources/dbf_ane.mtlpackage/library.mpsgraphpackage/model_0.mpsgraph": {
+        "mode": 33188,
+        "size": 3730,
+        "mtime_ns": 1792134204548501372,
+        "inode": 229217,
+        "sha256": "89a8ae22edfc1e95e01e58ae5aa3aa0db420ec7c2204f056c00218456030e961"
+      },
+      "analysis/metalfx/Resources/dbf_ane.mtlpackage/library.mpsgraphpackage/reflection.fb": {
+        "mode": 33188,
+        "size": 212,
+        "mtime_ns": 1792134204548649907,
+        "inode": 229218,
+        "sha256": "e064324568ab3ea5fda7fc88b7087e6572589e7ed25a34447f589b726a583516"
+      },
+      "analysis/metalfx/Resources/dbf_ane.mtlpackage/library.mpsgraphpackage/manifest.plist": {
+        "mode": 33188,
+        "size": 2792,
+        "mtime_ns": 1792134204548781514,
+        "inode": 229219,
+        "sha256": "56688a6decaf0ba81eb46cd943acf0cec8488344f56bdb3cd8f83be3bdca9ddb"
+      },
+      "analysis/metalfx/Resources/dbf_ane.mtlpackage/library.mpsgraphpackage/resources.bin": {
+        "mode": 33188,
+        "size": 399086,
+        "mtime_ns": 1792134204549403429,
+        "inode": 229220,
+        "sha256": "5ca84191e8c085054b5f51c63b42a015a7f0fa05b525ca2ca818fc5e63722b34"
+      },
+      "analysis/metalfx/Resources/BridgeSupport/MetalFX.bridgesupport": {
+        "mode": 33188,
+        "size": 5530,
+        "mtime_ns": 1792134204549758911,
+        "inode": 229222,
+        "sha256": "1518261551e7a951203a236b86f0269db5cc5ad0dbf0eec5c5f09520f9844ddd"
+      },
+      "analysis/metalfx/Resources/BridgeSupport/MetalFX.arm64e.bridgesupport": {
+        "mode": 33188,
+        "size": 5530,
+        "mtime_ns": 1792134204549907565,
+        "inode": 229223,
+        "sha256": "1518261551e7a951203a236b86f0269db5cc5ad0dbf0eec5c5f09520f9844ddd"
+      },
+      "analysis/metalfx/Resources/brnet_ane.mtlpackage/library.mpsgraphpackage": {
+        "mode": 16877,
+        "size": 224,
+        "mtime_ns": 1792134204556243420,
+        "inode": 229227
+      },
+      "analysis/metalfx/Resources/brnet_ane.mtlpackage/manifest.json": {
+        "mode": 33188,
+        "size": 211,
+        "mtime_ns": 1792134204552300096,
+        "inode": 229226,
+        "sha256": "1c4f0636584179fdaa2c5b22dd9c3d2f5572aa7d770f6a48b1b2ef93c540da33"
+      },
+      "analysis/metalfx/Resources/brnet_ane.mtlpackage/library.mpsgraphpackage/model_0.mpsgraph": {
+        "mode": 33188,
+        "size": 7648,
+        "mtime_ns": 1792134204554028630,
+        "inode": 229228,
+        "sha256": "dd750691c0219a895326c0667939ee29b3c6ffb7b6270594a8d7b1d24f00c5bd"
+      },
+      "analysis/metalfx/Resources/brnet_ane.mtlpackage/library.mpsgraphpackage/model_1.mpsgraph": {
+        "mode": 33188,
+        "size": 9907,
+        "mtime_ns": 1792134204555600524,
+        "inode": 229229,
+        "sha256": "869e4aa8e2b6bed9a81a7c5a33558af09b1432dc124cd1f144535b7421c2c33c"
+      },
+      "analysis/metalfx/Resources/brnet_ane.mtlpackage/library.mpsgraphpackage/reflection.fb": {
+        "mode": 33188,
+        "size": 212,
+        "mtime_ns": 1792134204555899382,
+        "inode": 229230,
+        "sha256": "3f42ad3ad507991411410b18687648e597d5917d0dc1dfffbd7bed3ffd457aea"
+      },
+      "analysis/metalfx/Resources/brnet_ane.mtlpackage/library.mpsgraphpackage/manifest.plist": {
+        "mode": 33188,
+        "size": 8966,
+        "mtime_ns": 1792134204556143522,
+        "inode": 229231,
+        "sha256": "1515dbf10c3925d559afd3e76425239d943d9d2a477de8bf81fa2e560359bfe6"
+      },
+      "analysis/metalfx/Resources/brnet_ane.mtlpackage/library.mpsgraphpackage/resources.bin": {
+        "mode": 33188,
+        "size": 334272,
+        "mtime_ns": 1792134204556683302,
+        "inode": 229232,
+        "sha256": "073dbb17d61d91ed1aa830f33ce13a0262f349c2088b64f89cdd68f8a920fd40"
+      },
+      "analysis/metalfx/Resources/sacneh.mtlpackage/library.mpsgraphpackage": {
+        "mode": 16877,
+        "size": 192,
+        "mtime_ns": 1792134204559473753,
+        "inode": 229236
+      },
+      "analysis/metalfx/Resources/sacneh.mtlpackage/manifest.json": {
+        "mode": 33188,
+        "size": 210,
+        "mtime_ns": 1792134204557419419,
+        "inode": 229235,
+        "sha256": "6534be6d6c60df1a2bda7deb6a5ec05faf3c669b267ebd2f91c927d28d339115"
+      },
+      "analysis/metalfx/Resources/sacneh.mtlpackage/library.mpsgraphpackage/model_0.mpsgraph": {
+        "mode": 33188,
+        "size": 1127,
+        "mtime_ns": 1792134204557728171,
+        "inode": 229237,
+        "sha256": "e3ed0c3124522fd701d3a1b9cf6c3e844c27704bbc434dbef2976e1f764e6621"
+      },
+      "analysis/metalfx/Resources/sacneh.mtlpackage/library.mpsgraphpackage/reflection.fb": {
+        "mode": 33188,
+        "size": 228,
+        "mtime_ns": 1792134204557925463,
+        "inode": 229238,
+        "sha256": "8b2fad1bee8ea3a420b72d53a20101ac3432fa64f41a70c1b80ee0e6dcc65f20"
+      },
+      "analysis/metalfx/Resources/sacneh.mtlpackage/library.mpsgraphpackage/manifest.plist": {
+        "mode": 33188,
+        "size": 978,
+        "mtime_ns": 1792134204559371352,
+        "inode": 229239,
+        "sha256": "071a7a8294a62456e45f62f6aa6dbc507406ac052cbe2d7a5e5ce2a442594ad5"
+      },
+      "analysis/metalfx/Resources/sacneh.mtlpackage/library.mpsgraphpackage/resources.bin": {
+        "mode": 33188,
+        "size": 78,
+        "mtime_ns": 1792134204559519768,
+        "inode": 229240,
+        "sha256": "cf29c2830a53e90f858cf623f92cf173dd365a67d7ced7a41b212ce43dfe7c12"
+      },
+      "analysis/metalfx/Resources/brnet.mtlpackage/library.mpsgraphpackage": {
+        "mode": 16877,
+        "size": 224,
+        "mtime_ns": 1792134204564549327,
+        "inode": 229246
+      },
+      "analysis/metalfx/Resources/brnet.mtlpackage/manifest.json": {
+        "mode": 33188,
+        "size": 211,
+        "mtime_ns": 1792134204562558651,
+        "inode": 229245,
+        "sha256": "1c4f0636584179fdaa2c5b22dd9c3d2f5572aa7d770f6a48b1b2ef93c540da33"
+      },
+      "analysis/metalfx/Resources/brnet.mtlpackage/library.mpsgraphpackage/model_0.mpsgraph": {
+        "mode": 33188,
+        "size": 7116,
+        "mtime_ns": 1792134204562910914,
+        "inode": 229247,
+        "sha256": "fd80588ae54efa4391833d0f3fb24076b1a298b2134b3c5b390b1ffc9c1a5ac8"
+      },
+      "analysis/metalfx/Resources/brnet.mtlpackage/library.mpsgraphpackage/model_1.mpsgraph": {
+        "mode": 33188,
+        "size": 7689,
+        "mtime_ns": 1792134204563138127,
+        "inode": 229248,
+        "sha256": "7216f636bd0013e07160473d7b335ad3d314161a78bcf4ae363b7c2954ea9645"
+      },
+      "analysis/metalfx/Resources/brnet.mtlpackage/library.mpsgraphpackage/reflection.fb": {
+        "mode": 33188,
+        "size": 212,
+        "mtime_ns": 1792134204563355923,
+        "inode": 229249,
+        "sha256": "79a57d73b5a34e0d5288464aaeb788a35f61aef825f359863b7cd9b36b6e5b8c"
+      },
+      "analysis/metalfx/Resources/brnet.mtlpackage/library.mpsgraphpackage/manifest.plist": {
+        "mode": 33188,
+        "size": 8483,
+        "mtime_ns": 1792134204564464331,
+        "inode": 229250,
+        "sha256": "58a22b621afb745b97b8265b62df4acc1c8cd03c5ff7761994d5927998318879"
+      },
+      "analysis/metalfx/Resources/brnet.mtlpackage/library.mpsgraphpackage/resources.bin": {
+        "mode": 33188,
+        "size": 494960,
+        "mtime_ns": 1792134204566340089,
+        "inode": 229251,
+        "sha256": "f30d9f9ad32740da5cb84d805330d7acca8c38276ac6add1ecbdbc43e713f23f"
+      },
+      "analysis/metalfx/Resources/ubf.mtlpackage/library.mpsgraphpackage": {
+        "mode": 16877,
+        "size": 192,
+        "mtime_ns": 1792134204567544460,
+        "inode": 229256
+      },
+      "analysis/metalfx/Resources/ubf.mtlpackage/manifest.json": {
+        "mode": 33188,
+        "size": 211,
+        "mtime_ns": 1792134204567018747,
+        "inode": 229255,
+        "sha256": "1c4f0636584179fdaa2c5b22dd9c3d2f5572aa7d770f6a48b1b2ef93c540da33"
+      },
+      "analysis/metalfx/Resources/ubf.mtlpackage/library.mpsgraphpackage/model_0.mpsgraph": {
+        "mode": 33188,
+        "size": 4154,
+        "mtime_ns": 1792134204567196131,
+        "inode": 229257,
+        "sha256": "485d4b34f4d45f280bb1226174cb547abdf2c7bc59612e87a5c80c825ead5195"
+      },
+      "analysis/metalfx/Resources/ubf.mtlpackage/library.mpsgraphpackage/reflection.fb": {
+        "mode": 33188,
+        "size": 212,
+        "mtime_ns": 1792134204567324996,
+        "inode": 229258,
+        "sha256": "e2da96e786251e2f5c4ddb6fbf160a1ccdf3c76a426f06ea4586221af010ef4a"
+      },
+      "analysis/metalfx/Resources/ubf.mtlpackage/library.mpsgraphpackage/manifest.plist": {
+        "mode": 33188,
+        "size": 2524,
+        "mtime_ns": 1792134204567460060,
+        "inode": 229259,
+        "sha256": "cf6da8c54d50b1643e2db2da52d156712aceec0580e710e17231d5c46df30923"
+      },
+      "analysis/metalfx/Resources/ubf.mtlpackage/library.mpsgraphpackage/resources.bin": {
+        "mode": 33188,
+        "size": 304860,
+        "mtime_ns": 1792134204568812490,
+        "inode": 229260,
+        "sha256": "892d06105957f395c414a99ed3b017f5a327f8a1c87bb31cb5b1b30cdd8130e0"
+      }
+    }
+  },
+  "protected_unchanged": true,
+  "remaining_authorized_targets": [],
+  "finished_unix": 1794639111.970782
+}

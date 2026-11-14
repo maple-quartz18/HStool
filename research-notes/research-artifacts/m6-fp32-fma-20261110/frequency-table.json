@@ -1,0 +1,62 @@
+{
+  "node": "IODeviceTree:/arm-io/sgx@80000000",
+  "interpretation": "little endian uint32 frequency Hz + uint32 second field; second field units not verified",
+  "states": [
+    {
+      "frequency_Hz": 0,
+      "second_field_raw": 125
+    },
+    {
+      "frequency_Hz": 502000000,
+      "second_field_raw": 660
+    },
+    {
+      "frequency_Hz": 669000000,
+      "second_field_raw": 690
+    },
+    {
+      "frequency_Hz": 834000000,
+      "second_field_raw": 705
+    },
+    {
+      "frequency_Hz": 1002000000,
+      "second_field_raw": 740
+    },
+    {
+      "frequency_Hz": 1090000000,
+      "second_field_raw": 765
+    },
+    {
+      "frequency_Hz": 1178000000,
+      "second_field_raw": 795
+    },
+    {
+      "frequency_Hz": 1266000000,
+      "second_field_raw": 820
+    },
+    {
+      "frequency_Hz": 1354000000,
+      "second_field_raw": 830
+    },
+    {
+      "frequency_Hz": 1442000000,
+      "second_field_raw": 870
+    },
+    {
+      "frequency_Hz": 1530000000,
+      "second_field_raw": 895
+    },
+    {
+      "frequency_Hz": 1620000000,
+      "second_field_raw": 935
+    },
+    {
+      "frequency_Hz": 1680000000,
+      "second_field_raw": 950
+    },
+    {
+      "frequency_Hz": 1735000000,
+      "second_field_raw": 980
+    }
+  ]
+}

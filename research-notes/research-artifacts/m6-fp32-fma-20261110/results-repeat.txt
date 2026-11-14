@@ -1,0 +1,217 @@
+device=Apple M6; FP32 scalar fma; FMA=2 FLOPs; fastMath=NO
+sample chains=8 threads=32768 iterations=512 tg=64 run=0 GPU_seconds=0.001492542 FLOPs=2147483648 TFLOPS=1.438810
+sample chains=8 threads=32768 iterations=512 tg=64 run=1 GPU_seconds=0.001492250 FLOPs=2147483648 TFLOPS=1.439091
+sample chains=8 threads=32768 iterations=512 tg=64 run=2 GPU_seconds=0.001502625 FLOPs=2147483648 TFLOPS=1.429155
+sample chains=8 threads=32768 iterations=512 tg=64 run=3 GPU_seconds=0.001602917 FLOPs=2147483648 TFLOPS=1.339735
+sample chains=8 threads=32768 iterations=512 tg=64 run=4 GPU_seconds=0.001495583 FLOPs=2147483648 TFLOPS=1.435884
+sample chains=8 threads=32768 iterations=512 tg=64 run=5 GPU_seconds=0.001491583 FLOPs=2147483648 TFLOPS=1.439734
+sample chains=8 threads=32768 iterations=512 tg=64 run=6 GPU_seconds=0.001077167 FLOPs=2147483648 TFLOPS=1.993641
+sample chains=8 threads=32768 iterations=512 tg=64 run=7 GPU_seconds=0.000463250 FLOPs=2147483648 TFLOPS=4.635691
+chains=8 threads=32768 iterations=512 unroll=8 tg=64 mean_TFLOPS=1.9590 best_TFLOPS=4.6357 check=PASS
+sample chains=8 threads=32768 iterations=512 tg=256 run=0 GPU_seconds=0.000467375 FLOPs=2147483648 TFLOPS=4.594776
+sample chains=8 threads=32768 iterations=512 tg=256 run=1 GPU_seconds=0.000483917 FLOPs=2147483648 TFLOPS=4.437714
+sample chains=8 threads=32768 iterations=512 tg=256 run=2 GPU_seconds=0.000483375 FLOPs=2147483648 TFLOPS=4.442687
+sample chains=8 threads=32768 iterations=512 tg=256 run=3 GPU_seconds=0.000450333 FLOPs=2147483648 TFLOPS=4.768654
+sample chains=8 threads=32768 iterations=512 tg=256 run=4 GPU_seconds=0.000450833 FLOPs=2147483648 TFLOPS=4.763365
+sample chains=8 threads=32768 iterations=512 tg=256 run=5 GPU_seconds=0.000464500 FLOPs=2147483648 TFLOPS=4.623216
+sample chains=8 threads=32768 iterations=512 tg=256 run=6 GPU_seconds=0.000450750 FLOPs=2147483648 TFLOPS=4.764245
+sample chains=8 threads=32768 iterations=512 tg=256 run=7 GPU_seconds=0.000450917 FLOPs=2147483648 TFLOPS=4.762485
+chains=8 threads=32768 iterations=512 unroll=8 tg=256 mean_TFLOPS=4.6518 best_TFLOPS=4.7687 check=PASS
+sample chains=8 threads=32768 iterations=2048 tg=64 run=0 GPU_seconds=0.001777375 FLOPs=8589934592 TFLOPS=4.832933
+sample chains=8 threads=32768 iterations=2048 tg=64 run=1 GPU_seconds=0.001821000 FLOPs=8589934592 TFLOPS=4.717152
+sample chains=8 threads=32768 iterations=2048 tg=64 run=2 GPU_seconds=0.001872958 FLOPs=8589934592 TFLOPS=4.586292
+sample chains=8 threads=32768 iterations=2048 tg=64 run=3 GPU_seconds=0.001855208 FLOPs=8589934592 TFLOPS=4.630172
+sample chains=8 threads=32768 iterations=2048 tg=64 run=4 GPU_seconds=0.001778000 FLOPs=8589934592 TFLOPS=4.831234
+sample chains=8 threads=32768 iterations=2048 tg=64 run=5 GPU_seconds=0.001758375 FLOPs=8589934592 TFLOPS=4.885155
+sample chains=8 threads=32768 iterations=2048 tg=64 run=6 GPU_seconds=0.001773042 FLOPs=8589934592 TFLOPS=4.844745
+sample chains=8 threads=32768 iterations=2048 tg=64 run=7 GPU_seconds=0.001734833 FLOPs=8589934592 TFLOPS=4.951447
+chains=8 threads=32768 iterations=2048 unroll=8 tg=64 mean_TFLOPS=4.7780 best_TFLOPS=4.9514 check=PASS
+sample chains=8 threads=32768 iterations=2048 tg=256 run=0 GPU_seconds=0.001762500 FLOPs=8589934592 TFLOPS=4.873722
+sample chains=8 threads=32768 iterations=2048 tg=256 run=1 GPU_seconds=0.001775417 FLOPs=8589934592 TFLOPS=4.838264
+sample chains=8 threads=32768 iterations=2048 tg=256 run=2 GPU_seconds=0.001815167 FLOPs=8589934592 TFLOPS=4.732312
+sample chains=8 threads=32768 iterations=2048 tg=256 run=3 GPU_seconds=0.001762083 FLOPs=8589934592 TFLOPS=4.874874
+sample chains=8 threads=32768 iterations=2048 tg=256 run=4 GPU_seconds=0.001755833 FLOPs=8589934592 TFLOPS=4.892227
+sample chains=8 threads=32768 iterations=2048 tg=256 run=5 GPU_seconds=0.001775917 FLOPs=8589934592 TFLOPS=4.836902
+sample chains=8 threads=32768 iterations=2048 tg=256 run=6 GPU_seconds=0.001771417 FLOPs=8589934592 TFLOPS=4.849189
+sample chains=8 threads=32768 iterations=2048 tg=256 run=7 GPU_seconds=0.001872250 FLOPs=8589934592 TFLOPS=4.588028
+chains=8 threads=32768 iterations=2048 unroll=8 tg=256 mean_TFLOPS=4.8017 best_TFLOPS=4.8922 check=PASS
+sample chains=8 threads=131072 iterations=512 tg=64 run=0 GPU_seconds=0.001678917 FLOPs=8589934592 TFLOPS=5.116356
+sample chains=8 threads=131072 iterations=512 tg=64 run=1 GPU_seconds=0.001679000 FLOPs=8589934592 TFLOPS=5.116102
+sample chains=8 threads=131072 iterations=512 tg=64 run=2 GPU_seconds=0.001678125 FLOPs=8589934592 TFLOPS=5.118769
+sample chains=8 threads=131072 iterations=512 tg=64 run=3 GPU_seconds=0.001682667 FLOPs=8589934592 TFLOPS=5.104953
+sample chains=8 threads=131072 iterations=512 tg=64 run=4 GPU_seconds=0.001682125 FLOPs=8589934592 TFLOPS=5.106597
+sample chains=8 threads=131072 iterations=512 tg=64 run=5 GPU_seconds=0.001678917 FLOPs=8589934592 TFLOPS=5.116356
+sample chains=8 threads=131072 iterations=512 tg=64 run=6 GPU_seconds=0.001678333 FLOPs=8589934592 TFLOPS=5.118134
+sample chains=8 threads=131072 iterations=512 tg=64 run=7 GPU_seconds=0.001680042 FLOPs=8589934592 TFLOPS=5.112929
+chains=8 threads=131072 iterations=512 unroll=8 tg=64 mean_TFLOPS=5.1134 best_TFLOPS=5.1188 check=PASS
+sample chains=8 threads=131072 iterations=512 tg=256 run=0 GPU_seconds=0.001694625 FLOPs=8589934592 TFLOPS=5.068929
+sample chains=8 threads=131072 iterations=512 tg=256 run=1 GPU_seconds=0.001684875 FLOPs=8589934592 TFLOPS=5.098262
+sample chains=8 threads=131072 iterations=512 tg=256 run=2 GPU_seconds=0.001683708 FLOPs=8589934592 TFLOPS=5.101795
+sample chains=8 threads=131072 iterations=512 tg=256 run=3 GPU_seconds=0.001684000 FLOPs=8589934592 TFLOPS=5.100911
+sample chains=8 threads=131072 iterations=512 tg=256 run=4 GPU_seconds=0.001735167 FLOPs=8589934592 TFLOPS=4.950495
+sample chains=8 threads=131072 iterations=512 tg=256 run=5 GPU_seconds=0.001741667 FLOPs=8589934592 TFLOPS=4.932020
+sample chains=8 threads=131072 iterations=512 tg=256 run=6 GPU_seconds=0.001684958 FLOPs=8589934592 TFLOPS=5.098010
+sample chains=8 threads=131072 iterations=512 tg=256 run=7 GPU_seconds=0.001684333 FLOPs=8589934592 TFLOPS=5.099902
+chains=8 threads=131072 iterations=512 unroll=8 tg=256 mean_TFLOPS=5.0545 best_TFLOPS=5.1018 check=PASS
+sample chains=8 threads=131072 iterations=2048 tg=64 run=0 GPU_seconds=0.006756208 FLOPs=34359738368 TFLOPS=5.085654
+sample chains=8 threads=131072 iterations=2048 tg=64 run=1 GPU_seconds=0.006976042 FLOPs=34359738368 TFLOPS=4.925392
+sample chains=8 threads=131072 iterations=2048 tg=64 run=2 GPU_seconds=0.006983625 FLOPs=34359738368 TFLOPS=4.920043
+sample chains=8 threads=131072 iterations=2048 tg=64 run=3 GPU_seconds=0.006758333 FLOPs=34359738368 TFLOPS=5.084055
+sample chains=8 threads=131072 iterations=2048 tg=64 run=4 GPU_seconds=0.006792917 FLOPs=34359738368 TFLOPS=5.058172
+sample chains=8 threads=131072 iterations=2048 tg=64 run=5 GPU_seconds=0.006766667 FLOPs=34359738368 TFLOPS=5.077794
+sample chains=8 threads=131072 iterations=2048 tg=64 run=6 GPU_seconds=0.006818542 FLOPs=34359738368 TFLOPS=5.039162
+sample chains=8 threads=131072 iterations=2048 tg=64 run=7 GPU_seconds=0.006757042 FLOPs=34359738368 TFLOPS=5.085027
+chains=8 threads=131072 iterations=2048 unroll=8 tg=64 mean_TFLOPS=5.0271 best_TFLOPS=5.0850 check=PASS
+sample chains=8 threads=131072 iterations=2048 tg=256 run=0 GPU_seconds=0.007142750 FLOPs=34359738368 TFLOPS=4.810436
+sample chains=8 threads=131072 iterations=2048 tg=256 run=1 GPU_seconds=0.006926500 FLOPs=34359738368 TFLOPS=4.960621
+sample chains=8 threads=131072 iterations=2048 tg=256 run=2 GPU_seconds=0.006862958 FLOPs=34359738368 TFLOPS=5.006549
+sample chains=8 threads=131072 iterations=2048 tg=256 run=3 GPU_seconds=0.007027125 FLOPs=34359738368 TFLOPS=4.889587
+sample chains=8 threads=131072 iterations=2048 tg=256 run=4 GPU_seconds=0.006941750 FLOPs=34359738368 TFLOPS=4.949723
+sample chains=8 threads=131072 iterations=2048 tg=256 run=5 GPU_seconds=0.006964333 FLOPs=34359738368 TFLOPS=4.933672
+sample chains=8 threads=131072 iterations=2048 tg=256 run=6 GPU_seconds=0.007061375 FLOPs=34359738368 TFLOPS=4.865871
+sample chains=8 threads=131072 iterations=2048 tg=256 run=7 GPU_seconds=0.006875708 FLOPs=34359738368 TFLOPS=4.997265
+chains=8 threads=131072 iterations=2048 unroll=8 tg=256 mean_TFLOPS=4.9433 best_TFLOPS=5.0065 check=PASS
+sample chains=16 threads=32768 iterations=512 tg=64 run=0 GPU_seconds=0.000853458 FLOPs=4294967296 TFLOPS=5.032428
+sample chains=16 threads=32768 iterations=512 tg=64 run=1 GPU_seconds=0.000853875 FLOPs=4294967296 TFLOPS=5.029972
+sample chains=16 threads=32768 iterations=512 tg=64 run=2 GPU_seconds=0.000852625 FLOPs=4294967296 TFLOPS=5.037346
+sample chains=16 threads=32768 iterations=512 tg=64 run=3 GPU_seconds=0.000854000 FLOPs=4294967296 TFLOPS=5.029236
+sample chains=16 threads=32768 iterations=512 tg=64 run=4 GPU_seconds=0.000890292 FLOPs=4294967296 TFLOPS=4.824225
+sample chains=16 threads=32768 iterations=512 tg=64 run=5 GPU_seconds=0.000854250 FLOPs=4294967296 TFLOPS=5.027764
+sample chains=16 threads=32768 iterations=512 tg=64 run=6 GPU_seconds=0.000863708 FLOPs=4294967296 TFLOPS=4.972706
+sample chains=16 threads=32768 iterations=512 tg=64 run=7 GPU_seconds=0.000855125 FLOPs=4294967296 TFLOPS=5.022619
+chains=16 threads=32768 iterations=512 unroll=8 tg=64 mean_TFLOPS=4.9920 best_TFLOPS=5.0373 check=PASS
+sample chains=16 threads=32768 iterations=512 tg=256 run=0 GPU_seconds=0.000871000 FLOPs=4294967296 TFLOPS=4.931076
+sample chains=16 threads=32768 iterations=512 tg=256 run=1 GPU_seconds=0.000867375 FLOPs=4294967296 TFLOPS=4.951684
+sample chains=16 threads=32768 iterations=512 tg=256 run=2 GPU_seconds=0.000873375 FLOPs=4294967296 TFLOPS=4.917667
+sample chains=16 threads=32768 iterations=512 tg=256 run=3 GPU_seconds=0.000893000 FLOPs=4294967296 TFLOPS=4.809594
+sample chains=16 threads=32768 iterations=512 tg=256 run=4 GPU_seconds=0.000870500 FLOPs=4294967296 TFLOPS=4.933908
+sample chains=16 threads=32768 iterations=512 tg=256 run=5 GPU_seconds=0.000872125 FLOPs=4294967296 TFLOPS=4.924715
+sample chains=16 threads=32768 iterations=512 tg=256 run=6 GPU_seconds=0.000883417 FLOPs=4294967296 TFLOPS=4.861768
+sample chains=16 threads=32768 iterations=512 tg=256 run=7 GPU_seconds=0.000873917 FLOPs=4294967296 TFLOPS=4.914619
+chains=16 threads=32768 iterations=512 unroll=8 tg=256 mean_TFLOPS=4.9020 best_TFLOPS=4.9517 check=PASS
+sample chains=16 threads=32768 iterations=2048 tg=64 run=0 GPU_seconds=0.003392667 FLOPs=17179869184 TFLOPS=5.063825
+sample chains=16 threads=32768 iterations=2048 tg=64 run=1 GPU_seconds=0.003503125 FLOPs=17179869184 TFLOPS=4.904155
+sample chains=16 threads=32768 iterations=2048 tg=64 run=2 GPU_seconds=0.003390542 FLOPs=17179869184 TFLOPS=5.066998
+sample chains=16 threads=32768 iterations=2048 tg=64 run=3 GPU_seconds=0.003466750 FLOPs=17179869184 TFLOPS=4.955612
+sample chains=16 threads=32768 iterations=2048 tg=64 run=4 GPU_seconds=0.003437083 FLOPs=17179869184 TFLOPS=4.998386
+sample chains=16 threads=32768 iterations=2048 tg=64 run=5 GPU_seconds=0.003507250 FLOPs=17179869184 TFLOPS=4.898387
+sample chains=16 threads=32768 iterations=2048 tg=64 run=6 GPU_seconds=0.003473167 FLOPs=17179869184 TFLOPS=4.946457
+sample chains=16 threads=32768 iterations=2048 tg=64 run=7 GPU_seconds=0.003391500 FLOPs=17179869184 TFLOPS=5.065567
+chains=16 threads=32768 iterations=2048 unroll=8 tg=64 mean_TFLOPS=4.9765 best_TFLOPS=5.0670 check=PASS
+sample chains=16 threads=32768 iterations=2048 tg=256 run=0 GPU_seconds=0.003549750 FLOPs=17179869184 TFLOPS=4.839741
+sample chains=16 threads=32768 iterations=2048 tg=256 run=1 GPU_seconds=0.003470500 FLOPs=17179869184 TFLOPS=4.950258
+sample chains=16 threads=32768 iterations=2048 tg=256 run=2 GPU_seconds=0.003856667 FLOPs=17179869184 TFLOPS=4.454590
+sample chains=16 threads=32768 iterations=2048 tg=256 run=3 GPU_seconds=0.003486833 FLOPs=17179869184 TFLOPS=4.927069
+sample chains=16 threads=32768 iterations=2048 tg=256 run=4 GPU_seconds=0.003653625 FLOPs=17179869184 TFLOPS=4.702144
+sample chains=16 threads=32768 iterations=2048 tg=256 run=5 GPU_seconds=0.003466250 FLOPs=17179869184 TFLOPS=4.956327
+sample chains=16 threads=32768 iterations=2048 tg=256 run=6 GPU_seconds=0.003540250 FLOPs=17179869184 TFLOPS=4.852728
+sample chains=16 threads=32768 iterations=2048 tg=256 run=7 GPU_seconds=0.003521000 FLOPs=17179869184 TFLOPS=4.879258
+chains=16 threads=32768 iterations=2048 unroll=8 tg=256 mean_TFLOPS=4.8175 best_TFLOPS=4.9563 check=PASS
+sample chains=16 threads=131072 iterations=512 tg=64 run=0 GPU_seconds=0.003449833 FLOPs=17179869184 TFLOPS=4.979913
+sample chains=16 threads=131072 iterations=512 tg=64 run=1 GPU_seconds=0.003329083 FLOPs=17179869184 TFLOPS=5.160540
+sample chains=16 threads=131072 iterations=512 tg=64 run=2 GPU_seconds=0.003413792 FLOPs=17179869184 TFLOPS=5.032489
+sample chains=16 threads=131072 iterations=512 tg=64 run=3 GPU_seconds=0.003343917 FLOPs=17179869184 TFLOPS=5.137649
+sample chains=16 threads=131072 iterations=512 tg=64 run=4 GPU_seconds=0.003306875 FLOPs=17179869184 TFLOPS=5.195198
+sample chains=16 threads=131072 iterations=512 tg=64 run=5 GPU_seconds=0.003692208 FLOPs=17179869184 TFLOPS=4.653006
+sample chains=16 threads=131072 iterations=512 tg=64 run=6 GPU_seconds=0.003307167 FLOPs=17179869184 TFLOPS=5.194739
+sample chains=16 threads=131072 iterations=512 tg=64 run=7 GPU_seconds=0.003350667 FLOPs=17179869184 TFLOPS=5.127299
+chains=16 threads=131072 iterations=512 unroll=8 tg=64 mean_TFLOPS=5.0716 best_TFLOPS=5.1952 check=PASS
+sample chains=16 threads=131072 iterations=512 tg=256 run=0 GPU_seconds=0.003410917 FLOPs=17179869184 TFLOPS=5.036731
+sample chains=16 threads=131072 iterations=512 tg=256 run=1 GPU_seconds=0.003351417 FLOPs=17179869184 TFLOPS=5.126151
+sample chains=16 threads=131072 iterations=512 tg=256 run=2 GPU_seconds=0.003454000 FLOPs=17179869184 TFLOPS=4.973905
+sample chains=16 threads=131072 iterations=512 tg=256 run=3 GPU_seconds=0.003325667 FLOPs=17179869184 TFLOPS=5.165842
+sample chains=16 threads=131072 iterations=512 tg=256 run=4 GPU_seconds=0.003405208 FLOPs=17179869184 TFLOPS=5.045174
+sample chains=16 threads=131072 iterations=512 tg=256 run=5 GPU_seconds=0.003325875 FLOPs=17179869184 TFLOPS=5.165519
+sample chains=16 threads=131072 iterations=512 tg=256 run=6 GPU_seconds=0.003359292 FLOPs=17179869184 TFLOPS=5.114134
+sample chains=16 threads=131072 iterations=512 tg=256 run=7 GPU_seconds=0.003375125 FLOPs=17179869184 TFLOPS=5.090143
+chains=16 threads=131072 iterations=512 unroll=8 tg=256 mean_TFLOPS=5.0973 best_TFLOPS=5.1658 check=PASS
+sample chains=16 threads=131072 iterations=2048 tg=64 run=0 GPU_seconds=0.013498375 FLOPs=68719476736 TFLOPS=5.090944
+sample chains=16 threads=131072 iterations=2048 tg=64 run=1 GPU_seconds=0.013457875 FLOPs=68719476736 TFLOPS=5.106265
+sample chains=16 threads=131072 iterations=2048 tg=64 run=2 GPU_seconds=0.013653875 FLOPs=68719476736 TFLOPS=5.032965
+sample chains=16 threads=131072 iterations=2048 tg=64 run=3 GPU_seconds=0.013496958 FLOPs=68719476736 TFLOPS=5.091479
+sample chains=16 threads=131072 iterations=2048 tg=64 run=4 GPU_seconds=0.013482250 FLOPs=68719476736 TFLOPS=5.097033
+sample chains=16 threads=131072 iterations=2048 tg=64 run=5 GPU_seconds=0.013626417 FLOPs=68719476736 TFLOPS=5.043107
+sample chains=16 threads=131072 iterations=2048 tg=64 run=6 GPU_seconds=0.013399208 FLOPs=68719476736 TFLOPS=5.128622
+sample chains=16 threads=131072 iterations=2048 tg=64 run=7 GPU_seconds=0.013482875 FLOPs=68719476736 TFLOPS=5.096797
+chains=16 threads=131072 iterations=2048 unroll=8 tg=64 mean_TFLOPS=5.0852 best_TFLOPS=5.1286 check=PASS
+sample chains=16 threads=131072 iterations=2048 tg=256 run=0 GPU_seconds=0.013801375 FLOPs=68719476736 TFLOPS=4.979176
+sample chains=16 threads=131072 iterations=2048 tg=256 run=1 GPU_seconds=0.014067292 FLOPs=68719476736 TFLOPS=4.885054
+sample chains=16 threads=131072 iterations=2048 tg=256 run=2 GPU_seconds=0.014524667 FLOPs=68719476736 TFLOPS=4.731226
+sample chains=16 threads=131072 iterations=2048 tg=256 run=3 GPU_seconds=0.013801792 FLOPs=68719476736 TFLOPS=4.979026
+sample chains=16 threads=131072 iterations=2048 tg=256 run=4 GPU_seconds=0.013680417 FLOPs=68719476736 TFLOPS=5.023201
+sample chains=16 threads=131072 iterations=2048 tg=256 run=5 GPU_seconds=0.013510125 FLOPs=68719476736 TFLOPS=5.086517
+sample chains=16 threads=131072 iterations=2048 tg=256 run=6 GPU_seconds=0.013714875 FLOPs=68719476736 TFLOPS=5.010580
+sample chains=16 threads=131072 iterations=2048 tg=256 run=7 GPU_seconds=0.013991000 FLOPs=68719476736 TFLOPS=4.911692
+chains=16 threads=131072 iterations=2048 unroll=8 tg=256 mean_TFLOPS=4.9468 best_TFLOPS=5.0865 check=PASS
+sample chains=32 threads=32768 iterations=512 tg=64 run=0 GPU_seconds=0.001689375 FLOPs=8589934592 TFLOPS=5.084682
+sample chains=32 threads=32768 iterations=512 tg=64 run=1 GPU_seconds=0.001686375 FLOPs=8589934592 TFLOPS=5.093727
+sample chains=32 threads=32768 iterations=512 tg=64 run=2 GPU_seconds=0.001800417 FLOPs=8589934592 TFLOPS=4.771081
+sample chains=32 threads=32768 iterations=512 tg=64 run=3 GPU_seconds=0.001768375 FLOPs=8589934592 TFLOPS=4.857530
+sample chains=32 threads=32768 iterations=512 tg=64 run=4 GPU_seconds=0.001686500 FLOPs=8589934592 TFLOPS=5.093350
+sample chains=32 threads=32768 iterations=512 tg=64 run=5 GPU_seconds=0.001686292 FLOPs=8589934592 TFLOPS=5.093979
+sample chains=32 threads=32768 iterations=512 tg=64 run=6 GPU_seconds=0.001702583 FLOPs=8589934592 TFLOPS=5.045236
+sample chains=32 threads=32768 iterations=512 tg=64 run=7 GPU_seconds=0.001686875 FLOPs=8589934592 TFLOPS=5.092218
+chains=32 threads=32768 iterations=512 unroll=8 tg=64 mean_TFLOPS=5.0067 best_TFLOPS=5.0940 check=PASS
+sample chains=32 threads=32768 iterations=512 tg=256 run=0 GPU_seconds=0.001697708 FLOPs=8589934592 TFLOPS=5.059723
+sample chains=32 threads=32768 iterations=512 tg=256 run=1 GPU_seconds=0.001697917 FLOPs=8589934592 TFLOPS=5.059103
+sample chains=32 threads=32768 iterations=512 tg=256 run=2 GPU_seconds=0.001716250 FLOPs=8589934592 TFLOPS=5.005060
+sample chains=32 threads=32768 iterations=512 tg=256 run=3 GPU_seconds=0.001700000 FLOPs=8589934592 TFLOPS=5.052903
+sample chains=32 threads=32768 iterations=512 tg=256 run=4 GPU_seconds=0.001766833 FLOPs=8589934592 TFLOPS=4.861768
+sample chains=32 threads=32768 iterations=512 tg=256 run=5 GPU_seconds=0.001704750 FLOPs=8589934592 TFLOPS=5.038824
+sample chains=32 threads=32768 iterations=512 tg=256 run=6 GPU_seconds=0.001714750 FLOPs=8589934592 TFLOPS=5.009438
+sample chains=32 threads=32768 iterations=512 tg=256 run=7 GPU_seconds=0.001917083 FLOPs=8589934592 TFLOPS=4.480731
+chains=32 threads=32768 iterations=512 unroll=8 tg=256 mean_TFLOPS=4.9297 best_TFLOPS=5.0591 check=PASS
+sample chains=32 threads=32768 iterations=2048 tg=64 run=0 GPU_seconds=0.006832000 FLOPs=34359738368 TFLOPS=5.029236
+sample chains=32 threads=32768 iterations=2048 tg=64 run=1 GPU_seconds=0.006957875 FLOPs=34359738368 TFLOPS=4.938252
+sample chains=32 threads=32768 iterations=2048 tg=64 run=2 GPU_seconds=0.007125333 FLOPs=34359738368 TFLOPS=4.822194
+sample chains=32 threads=32768 iterations=2048 tg=64 run=3 GPU_seconds=0.007160042 FLOPs=34359738368 TFLOPS=4.798818
+sample chains=32 threads=32768 iterations=2048 tg=64 run=4 GPU_seconds=0.006902250 FLOPs=34359738368 TFLOPS=4.978049
+sample chains=32 threads=32768 iterations=2048 tg=64 run=5 GPU_seconds=0.006900292 FLOPs=34359738368 TFLOPS=4.979462
+sample chains=32 threads=32768 iterations=2048 tg=64 run=6 GPU_seconds=0.006810833 FLOPs=34359738368 TFLOPS=5.044866
+sample chains=32 threads=32768 iterations=2048 tg=64 run=7 GPU_seconds=0.006791958 FLOPs=34359738368 TFLOPS=5.058885
+chains=32 threads=32768 iterations=2048 unroll=8 tg=64 mean_TFLOPS=4.9458 best_TFLOPS=5.0589 check=PASS
+sample chains=32 threads=32768 iterations=2048 tg=256 run=0 GPU_seconds=0.006941208 FLOPs=34359738368 TFLOPS=4.950109
+sample chains=32 threads=32768 iterations=2048 tg=256 run=1 GPU_seconds=0.007231458 FLOPs=34359738368 TFLOPS=4.751426
+sample chains=32 threads=32768 iterations=2048 tg=256 run=2 GPU_seconds=0.007048083 FLOPs=34359738368 TFLOPS=4.875047
+sample chains=32 threads=32768 iterations=2048 tg=256 run=3 GPU_seconds=0.007047125 FLOPs=34359738368 TFLOPS=4.875710
+sample chains=32 threads=32768 iterations=2048 tg=256 run=4 GPU_seconds=0.006999250 FLOPs=34359738368 TFLOPS=4.909060
+sample chains=32 threads=32768 iterations=2048 tg=256 run=5 GPU_seconds=0.007139500 FLOPs=34359738368 TFLOPS=4.812625
+sample chains=32 threads=32768 iterations=2048 tg=256 run=6 GPU_seconds=0.007022250 FLOPs=34359738368 TFLOPS=4.892981
+sample chains=32 threads=32768 iterations=2048 tg=256 run=7 GPU_seconds=0.007087208 FLOPs=34359738368 TFLOPS=4.848134
+chains=32 threads=32768 iterations=2048 unroll=8 tg=256 mean_TFLOPS=4.8521 best_TFLOPS=4.9091 check=PASS
+sample chains=32 threads=131072 iterations=512 tg=64 run=0 GPU_seconds=0.006776500 FLOPs=34359738368 TFLOPS=5.070425
+sample chains=32 threads=131072 iterations=512 tg=64 run=1 GPU_seconds=0.006633750 FLOPs=34359738368 TFLOPS=5.179535
+sample chains=32 threads=131072 iterations=512 tg=64 run=2 GPU_seconds=0.006609625 FLOPs=34359738368 TFLOPS=5.198440
+sample chains=32 threads=131072 iterations=512 tg=64 run=3 GPU_seconds=0.006784042 FLOPs=34359738368 TFLOPS=5.064789
+sample chains=32 threads=131072 iterations=512 tg=64 run=4 GPU_seconds=0.006840333 FLOPs=34359738368 TFLOPS=5.023109
+sample chains=32 threads=131072 iterations=512 tg=64 run=5 GPU_seconds=0.006846750 FLOPs=34359738368 TFLOPS=5.018401
+sample chains=32 threads=131072 iterations=512 tg=64 run=6 GPU_seconds=0.006665458 FLOPs=34359738368 TFLOPS=5.154895
+sample chains=32 threads=131072 iterations=512 tg=64 run=7 GPU_seconds=0.006646292 FLOPs=34359738368 TFLOPS=5.169761
+chains=32 threads=131072 iterations=512 unroll=8 tg=64 mean_TFLOPS=5.1156 best_TFLOPS=5.1984 check=PASS
+sample chains=32 threads=131072 iterations=512 tg=256 run=0 GPU_seconds=0.006649875 FLOPs=34359738368 TFLOPS=5.166975
+sample chains=32 threads=131072 iterations=512 tg=256 run=1 GPU_seconds=0.007241542 FLOPs=34359738368 TFLOPS=4.744810
+sample chains=32 threads=131072 iterations=512 tg=256 run=2 GPU_seconds=0.006893792 FLOPs=34359738368 TFLOPS=4.984157
+sample chains=32 threads=131072 iterations=512 tg=256 run=3 GPU_seconds=0.006641125 FLOPs=34359738368 TFLOPS=5.173783
+sample chains=32 threads=131072 iterations=512 tg=256 run=4 GPU_seconds=0.006649583 FLOPs=34359738368 TFLOPS=5.167202
+sample chains=32 threads=131072 iterations=512 tg=256 run=5 GPU_seconds=0.006716875 FLOPs=34359738368 TFLOPS=5.115435
+sample chains=32 threads=131072 iterations=512 tg=256 run=6 GPU_seconds=0.006782917 FLOPs=34359738368 TFLOPS=5.065629
+sample chains=32 threads=131072 iterations=512 tg=256 run=7 GPU_seconds=0.007013000 FLOPs=34359738368 TFLOPS=4.899435
+chains=32 threads=131072 iterations=512 unroll=8 tg=256 mean_TFLOPS=5.0215 best_TFLOPS=5.1738 check=PASS
+sample chains=32 threads=131072 iterations=2048 tg=64 run=0 GPU_seconds=0.027429000 FLOPs=137438953472 TFLOPS=5.010717
+sample chains=32 threads=131072 iterations=2048 tg=64 run=1 GPU_seconds=0.027264208 FLOPs=137438953472 TFLOPS=5.041003
+sample chains=32 threads=131072 iterations=2048 tg=64 run=2 GPU_seconds=0.028620750 FLOPs=137438953472 TFLOPS=4.802074
+sample chains=32 threads=131072 iterations=2048 tg=64 run=3 GPU_seconds=0.028092417 FLOPs=137438953472 TFLOPS=4.892386
+sample chains=32 threads=131072 iterations=2048 tg=64 run=4 GPU_seconds=0.027488583 FLOPs=137438953472 TFLOPS=4.999856
+sample chains=32 threads=131072 iterations=2048 tg=64 run=5 GPU_seconds=0.028376542 FLOPs=137438953472 TFLOPS=4.843400
+sample chains=32 threads=131072 iterations=2048 tg=64 run=6 GPU_seconds=0.027945375 FLOPs=137438953472 TFLOPS=4.918129
+sample chains=32 threads=131072 iterations=2048 tg=64 run=7 GPU_seconds=0.027754167 FLOPs=137438953472 TFLOPS=4.952012
+chains=32 threads=131072 iterations=2048 unroll=8 tg=64 mean_TFLOPS=4.9213 best_TFLOPS=5.0410 check=PASS
+sample chains=32 threads=131072 iterations=2048 tg=256 run=0 GPU_seconds=0.028252750 FLOPs=137438953472 TFLOPS=4.864622
+sample chains=32 threads=131072 iterations=2048 tg=256 run=1 GPU_seconds=0.027422125 FLOPs=137438953472 TFLOPS=5.011973
+sample chains=32 threads=131072 iterations=2048 tg=256 run=2 GPU_seconds=0.027881583 FLOPs=137438953472 TFLOPS=4.929381
+sample chains=32 threads=131072 iterations=2048 tg=256 run=3 GPU_seconds=0.027534417 FLOPs=137438953472 TFLOPS=4.991533
+sample chains=32 threads=131072 iterations=2048 tg=256 run=4 GPU_seconds=0.027135250 FLOPs=137438953472 TFLOPS=5.064960
+sample chains=32 threads=131072 iterations=2048 tg=256 run=5 GPU_seconds=0.027629750 FLOPs=137438953472 TFLOPS=4.974310
+sample chains=32 threads=131072 iterations=2048 tg=256 run=6 GPU_seconds=0.027425875 FLOPs=137438953472 TFLOPS=5.011288
+sample chains=32 threads=131072 iterations=2048 tg=256 run=7 GPU_seconds=0.027249292 FLOPs=137438953472 TFLOPS=5.043762
+chains=32 threads=131072 iterations=2048 unroll=8 tg=256 mean_TFLOPS=5.0039 best_TFLOPS=5.0650 check=PASS

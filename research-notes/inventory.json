@@ -1,0 +1,67 @@
+{
+  "files": [
+    {
+      "path": "research-history.md",
+      "sha256": "5a71e11afad8e2635831bcce2f0c08423da6d76e44b777239f8f985846fa6414",
+      "sanitized": true
+    },
+    {
+      "path": "MIGRATION.json",
+      "sha256": "e5c27565f911de866c317bc12cf82e49a8919d681145f5d68bf2267f0e268efb",
+      "sanitized": true
+    },
+    {
+      "path": "research-artifacts/research-cleanup-20261114.json",
+      "sha256": "ff691660206e7b631aadf6cdf3ffa575e4a2671aeff7dd279966f460026213b3",
+      "sanitized": false
+    },
+    {
+      "path": "research-artifacts/m6-fp32-fma-20261110/agx.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sanitized": false
+    },
+    {
+      "path": "research-artifacts/m6-fp32-fma-20261110/frequency-table.json",
+      "sha256": "5a7bbf5ea67b37b02139c3225fe0e1b3e8705a48e6d593fe823d385fc2a55f84",
+      "sanitized": false
+    },
+    {
+      "path": "research-artifacts/m6-fp32-fma-20261110/powermetrics.txt",
+      "sha256": "58cea823138d49f3f4bbc000526aedbc2ba812e754d96218346779abbe3a1fa6",
+      "sanitized": false
+    },
+    {
+      "path": "research-artifacts/m6-fp32-fma-20261110/results-repeat.txt",
+      "sha256": "e2be40f2195fc5b72269e03f2a80c24815c8f5320266570dc12a2d4fb3fc6744",
+      "sanitized": false
+    },
+    {
+      "path": "research-artifacts/m6-fp32-fma-20261110/results-with-frequency.txt",
+      "sha256": "c0ed089b75671af3582c0ad96ba1d4409d95b12b0d9e037674999aa34d120ecb",
+      "sanitized": false
+    },
+    {
+      "path": "research-artifacts/m6-fp32-fma-20261110/results.txt",
+      "sha256": "88998718a57d94eaa72edccdfd087e94ebbba4d29aca9dece873d550599b2e69",
+      "sanitized": false
+    },
+    {
+      "path": "research-artifacts/ane-stop-diagnostic-023935.log",
+      "sha256": "03774cd5ab4a0c7d0a1a918b81e967c73b1048e32a1f28ff322a097d101d1c33",
+      "sanitized": false
+    },
+    {
+      "path": "research-artifacts/coreml-stop-diagnostic-023952.log",
+      "sha256": "d1c23c4cd9add1706dbd9e4804d021d1844adcc88a3b03d09ec0dc6bd37f861e",
+      "sanitized": false
+    }
+  ],
+  "excluded": [
+    "native-artifacts: system libraries/models/shader IR",
+    "local-binaries",
+    "migrated-bytecode",
+    "raw device tree/ioreg dumps",
+    "system strings/disassembly artifact collection"
+  ],
+  "original_private_files_unchanged": true
+}
